@@ -166,7 +166,10 @@ def validate_typed_value(fact, attrs):
     """Ontology-level check: typed value kind must fit the attribute data_type."""
     val = fact.get("value")
     if val is None:
-        return []
+        if fact.get("normalized_value") is None:
+            return []
+        rec = attrs.get(fact.get("attribute_id")) or {}
+        return [] if rec.get("value_type") in ("Decimal", "Integer") else ["ONTOLOGY_TYPE_MISMATCH"]
     rec = attrs.get(fact.get("attribute_id")) or {}
     data_type = rec.get("value_type")
     allowed = {
@@ -181,6 +184,19 @@ def validate_typed_value(fact, attrs):
     if t in ("BOOLEAN", "RANGE", "SET"):
         return ["ONTOLOGY_TYPE_MISMATCH"]
     return []
+
+
+def normalize_fact(fact):
+    """Single canonical entry: typed DECIMAL supplies normalized_value when the legacy field is absent.
+
+    All downstream consumers (gate conflicts, unit checks, scoring) must read the
+    normalized view so old-field and typed-value representations cannot diverge.
+    """
+    out = dict(fact)
+    val = out.get("value")
+    if isinstance(val, dict) and val.get("type") == "DECIMAL" and out.get("normalized_value") is None:
+        out["normalized_value"] = val.get("decimal")
+    return out
 
 
 CONVERSION_FACTORS = {

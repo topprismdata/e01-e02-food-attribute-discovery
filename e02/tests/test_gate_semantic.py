@@ -211,5 +211,43 @@ class TestGateSemantic(unittest.TestCase):
         self.assertIn("food.ingredients", review_attrs)
         self.assertTrue(tiers["block"])
 
+    def test_tampered_flavor_cannot_publish(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Drink",
+                 "description": "Strawberry flavor drink", "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        tampered = copy.deepcopy(facts)
+        flavor = [f for f in tampered if f["attribute_id"] == "food.flavor"]
+        self.assertTrue(flavor)
+        for f in flavor:
+            f["value"] = {"type": "ENUM", "canonical_id": "mango"}
+        tiers = gate_tiers(tampered, ev, snap["source_records"],
+                           subjects=snap["subjects"], attrs=attrs)
+        self.assertNotIn("food.flavor", {f["attribute_id"] for f in tiers["publish"]})
+        self.assertIn("food.flavor", {r["fact"]["attribute_id"] for r in tiers["review"]})
+
+    def test_typed_decimal_conflict_without_normalized(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk 500g and 600g",
+                 "description": "", "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        base = [f for f in facts if f["attribute_id"] == "food.net_mass"][0]
+        tampered = copy.deepcopy(facts)
+        title_rec = [r for r in snap["source_records"] if r["source_field"] == "title"][0]
+        start600 = title_rec["raw_text"].index("500g")
+        ev2 = dict(ev[0]); ev2["evidence_id"] = "EV-TYPED"
+        ev2["start"] = start600; ev2["end"] = start600 + len("500g"); ev2["quote"] = "500g"
+        ev = list(ev) + [ev2]
+        dup = copy.deepcopy(base)
+        dup["fact_id"] = "FA-TYPED"
+        dup["normalized_value"] = None
+        dup["value"] = {"type": "DECIMAL", "decimal": "500"}
+        dup["evidence_ids"] = ["EV-TYPED"]
+        dup["evidence_links"] = [{"evidence_id": "EV-TYPED", "relation": "SUPPORTS"}]
+        tampered.append(dup)
+        kept, rejected = gate_facts(tampered, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        rej = {r["fact_id"]: r["reasons"] for r in rejected}
+        self.assertIn("CONFLICT_VALUE", rej.get(base["fact_id"], []))
+        self.assertIn("CONFLICT_VALUE", rej.get("FA-TYPED", []))
+
 if __name__ == "__main__":
     unittest.main()

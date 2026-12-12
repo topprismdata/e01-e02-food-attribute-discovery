@@ -29,6 +29,43 @@ def _first_number(text):
     return value, (_UNIT_NORM.get(unit.lower(), unit) if unit else None)
 
 
+def _norm_unit(u):
+    if not u:
+        return None
+    return _UNIT_NORM.get(str(u).lower(), u)
+
+
+def _numeric_equal(fn, fu, gn, gu):
+    fu = _norm_unit(fu)
+    gu = _norm_unit(gu)
+    try:
+        fd = Decimal(str(fn))
+        gd = Decimal(str(gn))
+    except (InvalidOperation, ValueError):
+        return False
+    if fu is None or gu is None:
+        return fd == gd
+    if fu == gu:
+        return fd == gd
+    dim = DIMENSION_BY_UNIT.get(gu) or DIMENSION_BY_UNIT.get(fu)
+    if dim is None:
+        return False
+    conv, err = convert(fd, fu, gu, dim)
+    return err is None and conv is not None and Decimal(str(conv)) == gd
+
+
+def _slug_tokens(s):
+    return [t for t in re.sub(r"[^a-z0-9]+", "-", str(s or "").lower()).split("-") if t]
+
+
+def _slug_match(canon, span):
+    c = _slug_tokens(canon)
+    s = _slug_tokens(span)
+    if not c or not s or len(s) > len(c) + 1 or len(c) > len(s):
+        return False
+    return any(s[i:i + len(c)] == c for i in range(len(s) - len(c) + 1))
+
+
 def _compatible(fact, gold, attrs):
     if fact.get("product_id") != gold.get("product_id"):
         return False
@@ -55,19 +92,20 @@ def _compatible(fact, gold, attrs):
     if isinstance(val, dict):
         t = val.get("type")
         if t == "ENUM" and val.get("canonical_id"):
-            return str(val["canonical_id"]).lower() in low
+            return _slug_match(val["canonical_id"], span)
         if t == "ENTITY_REF" and val.get("entity_id"):
-            return str(val["entity_id"]).lower() in low
+            return _slug_match(val["entity_id"], span)
         if t == "TEXT":
             return str(val.get("text") or "") == str(span or "")
     raw = fact.get("raw_value")
     fn_norm = fact.get("normalized_value")
     gn_norm = gold.get("normalized_value")
-    if fn_norm is not None and gn_norm is not None:
-        try:
-            return Decimal(str(fn_norm)) == Decimal(str(gn_norm))
-        except (InvalidOperation, ValueError):
-            return False
+    _eff_fn = fn_norm
+    if _eff_fn is None and isinstance(val, dict) and val.get("type") == "DECIMAL":
+        _eff_fn = val.get("decimal")
+    if _eff_fn is not None and gn_norm is not None:
+        _gu = gold.get("unit") or _first_number(span)[1]
+        return _numeric_equal(_eff_fn, fact.get("unit"), gn_norm, _gu)
     if fn_norm is None and raw is not None and span is not None and str(raw) == str(span):
         return True
     gn, gu = _first_number(span)

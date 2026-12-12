@@ -82,5 +82,13 @@ class TestTypedValues(unittest.TestCase):
         self.assertTrue(flavor)
         self.assertEqual(flavor[0]["status"], "PARTIAL")
 
+    def test_implied_decimal_from_normalized_only(self):
+        from ontology import validate_typed_value
+        attrs = adapt_ontology(load_ontology(REFN, FREEZE))
+        brand = {"attribute_id": "food.brand", "normalized_value": "500", "value": None}
+        self.assertIn("ONTOLOGY_TYPE_MISMATCH", validate_typed_value(brand, attrs))
+        prot = {"attribute_id": "food.protein", "normalized_value": "3", "value": None}
+        self.assertEqual(validate_typed_value(prot, attrs), [])
+
 if __name__ == "__main__":
     unittest.main()

@@ -44,6 +44,24 @@ class TestExecutor(unittest.TestCase):
             self.assertEqual(m1["arms"]["A"]["facts_sha256"], m2["arms"]["A"]["facts_sha256"])
             self.assertEqual(m1["arms"]["B"]["facts_sha256"], m2["arms"]["B"]["facts_sha256"])
 
+    def test_executor_seals_raw_outputs_and_rejections(self):
+        class BadProvider:
+            def __call__(self, messages):
+                return '[{"attribute_id": "food.net_mass"}]'
+        with tempfile.TemporaryDirectory() as td:
+            manifest = run_executor(self.snap, self.attrs,
+                                    providers={"B": BadProvider(), "C": DemoLocalProvider()},
+                                    out_dir=td)
+            self.assertEqual(manifest["arms"]["B"]["raw_outputs"], 2)
+            self.assertEqual(manifest["arms"]["B"]["rejected"], 2)
+            raw = open(os.path.join(td, "arm_b_raw_outputs.jsonl"), encoding="utf-8").read()
+            self.assertIn("food.net_mass", raw)
+            self.assertTrue(os.path.exists(os.path.join(td, "arm_b_rejected.jsonl")))
+            self.assertTrue(verify_sealed(manifest, td))
+            with open(os.path.join(td, "arm_b_raw_outputs.jsonl"), "a", encoding="utf-8") as fh:
+                fh.write("{}\n")
+            self.assertFalse(verify_sealed(manifest, td))
+
     def test_verify_sealed_rejects_empty_arms(self):
         with tempfile.TemporaryDirectory() as td:
             self.assertFalse(verify_sealed({"arms": {}}, td))

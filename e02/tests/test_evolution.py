@@ -88,5 +88,38 @@ class TestEvolution(unittest.TestCase):
         self.assertFalse(result["ok"])
         self.assertEqual(attrs_sha256(self.attrs), self.sha)
 
+    def _approved_modify(self):
+        prop = create_proposal("PX", "MODIFY_ATTRIBUTE",
+                               payload={"attribute_id": "food.net_mass",
+                                        "changes": {"definition": "revised"},
+                                        "new_version": "v2"},
+                               based_on_sha=self.sha, proposer="alice", risk_level="L1")
+        return approve_proposal(prop, "bob", self.sha)["proposal"]
+
+    def test_payload_tamper_after_approval_rejected(self):
+        approved = self._approved_modify()
+        approved["payload"]["changes"]["definition"] = "evil"
+        result = apply_proposal(self.attrs, approved, self.sha)
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["reason"], "PROPOSAL_HASH_MISMATCH")
+
+    def test_forged_current_sha_rejected(self):
+        approved = self._approved_modify()
+        other = copy.deepcopy(self.attrs)
+        other["food.net_mass"]["definition"] = "sneaky"
+        result = apply_proposal(other, approved, self.sha)
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["reason"], "CAS_MISMATCH")
+
+    def test_stale_rollback_rejected(self):
+        approved = self._approved_modify()
+        applied = apply_proposal(self.attrs, approved, self.sha)
+        self.assertTrue(applied["ok"], applied)
+        current = copy.deepcopy(applied["attrs"])
+        current["food.net_mass"]["definition"] = "later change"
+        rolled = rollback_proposal(applied["proposal"], "carol", current_attrs=current)
+        self.assertFalse(rolled["ok"])
+        self.assertEqual(rolled["reason"], "ROLLBACK_STALE_STATE")
+
 if __name__ == "__main__":
     unittest.main()

@@ -60,7 +60,7 @@ class TestEvaluate(unittest.TestCase):
         self.assertEqual(m["tp"], 2)
 
     def test_kt19_empty_pred_is_na_not_pass(self):
-        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         m = evaluate_facts([], ref, self.attrs)
         self.assertIsNone(m["precision"])
         self.assertEqual(m["recall"], 0.0)
@@ -73,7 +73,7 @@ class TestEvaluate(unittest.TestCase):
         self.assertIsNone(m["f1"])
 
     def test_kt19_duplicates_not_double_counted(self):
-        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         dup = copy.deepcopy(self.facts)
         net = [f for f in dup if f["attribute_id"] == "food.net_mass"][0]
         clone = copy.deepcopy(net)
@@ -85,7 +85,7 @@ class TestEvaluate(unittest.TestCase):
     def test_format_failure_excluded_and_counted(self):
         bad = copy.deepcopy(self.facts)
         del bad[0]["fact_id"]
-        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         m = evaluate_facts(bad, ref, self.attrs)
         self.assertEqual(m["format_failures"], 1)
 
@@ -98,7 +98,7 @@ class TestEvaluate(unittest.TestCase):
                 f.pop("value", None)
                 f["normalized_value"] = None
                 f["unknown_reasons"] = ["CLAIM_TEXT_ONLY"]
-        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         m = evaluate_facts(facts, ref, self.attrs)
         self.assertGreaterEqual(m["abstentions"], 1)
         self.assertEqual(m["asserted_pred"], 2)
@@ -148,9 +148,33 @@ class TestEvaluate(unittest.TestCase):
         net = [copy.deepcopy(f) for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
         net["normalized_value"] = "600"
         net["value"] = {"type": "DECIMAL", "decimal": "600"}
-        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         m = evaluate_facts([net], ref, self.attrs)
         self.assertEqual(m["tp"], 0)
+
+    def test_unit_wrong_scale_no_match(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["normalized_value"] = "500"; pred["unit"] = "kg"
+        pred["value"] = {"type": "DECIMAL", "decimal": "500"}
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
+
+    def test_unit_equivalent_conversion_matches(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["normalized_value"] = "0.5"; pred["unit"] = "kg"
+        pred["value"] = {"type": "DECIMAL", "decimal": "0.5"}
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 1)
+
+    def test_unit_wrong_dimension_no_match(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["normalized_value"] = "500"; pred["unit"] = "mL"
+        pred["value"] = {"type": "DECIMAL", "decimal": "500"}
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
 
 if __name__ == "__main__":
     unittest.main()

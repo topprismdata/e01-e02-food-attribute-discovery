@@ -33,26 +33,26 @@ def run_executor(snapshot, attrs, providers=None, out_dir=None, brand_lexicon=No
         if arm == "A":
             facts, evidence, _log = extract_facts(snapshot, attrs, brand_lexicon=brand_lexicon)
             failures = []
+            rejected = []
+            raw_outputs = []
         else:
             result = run_arm(snapshot, attrs, providers[arm], ArmConfig(arm=arm))
             facts, evidence, failures = result["facts"], result["evidence"], result["failures"]
-        info = {
-            "facts": len(facts),
-            "evidence": len(evidence),
-            "failures": len(failures),
-            "outcomes": len(products),
-        }
+            rejected = result.get("rejected", [])
+            raw_outputs = result.get("raw_outputs", [])
+        records = {"facts": facts, "evidence": evidence, "raw_outputs": raw_outputs,
+                   "rejected": rejected, "failures": failures}
+        info = {kind: len(recs) for kind, recs in records.items()}
+        info["outcomes"] = len(products)
         if out_dir:
             os.makedirs(out_dir, exist_ok=True)
-            facts_path = os.path.join(out_dir, "arm_%s_facts.jsonl" % arm.lower())
-            evidence_path = os.path.join(out_dir, "arm_%s_evidence.jsonl" % arm.lower())
-            _write_jsonl(facts_path, facts)
-            _write_jsonl(evidence_path, evidence)
-            info["facts_sha256"] = _sha256(facts_path)
-            info["evidence_sha256"] = _sha256(evidence_path)
+            for kind, recs in records.items():
+                path = os.path.join(out_dir, "arm_%s_%s.jsonl" % (arm.lower(), kind))
+                _write_jsonl(path, recs)
+                info[kind + "_sha256"] = _sha256(path)
         else:
-            info["facts_sha256"] = hashlib.sha256(canonical_json(facts)).hexdigest()
-            info["evidence_sha256"] = hashlib.sha256(canonical_json(evidence)).hexdigest()
+            for kind, recs in records.items():
+                info[kind + "_sha256"] = hashlib.sha256(canonical_json(recs)).hexdigest()
         arms[arm] = info
     manifest = {
         "status": "SEALED_DEMO",
@@ -70,7 +70,7 @@ def verify_sealed(manifest, out_dir, expected_arms=("A", "B", "C")):
     if set(arms.keys()) != set(expected_arms):
         return False
     for arm, info in arms.items():
-        for kind in ("facts", "evidence"):
+        for kind in ("facts", "evidence", "raw_outputs", "rejected", "failures"):
             path = os.path.join(out_dir, "arm_%s_%s.jsonl" % (arm.lower(), kind))
             if not os.path.exists(path):
                 return False

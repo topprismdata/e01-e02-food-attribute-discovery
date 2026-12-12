@@ -5,10 +5,10 @@ from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import DIMENSION_BY_UNIT, convert, validate_typed_value
+    from ontology import DIMENSION_BY_UNIT, convert, normalize_fact, validate_typed_value
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import DIMENSION_BY_UNIT, convert, validate_typed_value
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert, normalize_fact, validate_typed_value
 
 CLAIM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
                "food.lactose_claim", "food.dietary_claim"}
@@ -115,7 +115,7 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 reasons.append("SUBJECT_KIND_MISMATCH")
         if attrs is not None and validate_typed_value(fact, attrs):
             reasons.append("ONTOLOGY_TYPE_MISMATCH")
-        if attrs is not None and fact.get("normalized_value") is not None:
+        if attrs is not None and normalize_fact(fact).get("normalized_value") is not None:
             rec = attrs.get(fact.get("attribute_id")) or {}
             dim = rec.get("dimension")
             unit = fact.get("unit")
@@ -134,7 +134,8 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
             kept.append(fact)
     groups = {}
     for f in kept:
-        if f.get("status") == "ASSERTED" and f.get("normalized_value") is not None:
+        _nf = normalize_fact(f)
+        if f.get("status") == "ASSERTED" and _nf.get("normalized_value") is not None:
             _b = f.get("basis") or {}
             key = (f["product_id"], f["subject_id"], f["attribute_id"],
                    _b.get("kind"), str(_b.get("quantity")), _b.get("unit"),
@@ -142,7 +143,7 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
             groups.setdefault(key, []).append(f)
     conflict_ids = set()
     for key, members in groups.items():
-        values = {_decimal_or_none(f["normalized_value"]) for f in members}
+        values = {_decimal_or_none(normalize_fact(f)["normalized_value"]) for f in members}
         values.discard(None)
         if len(values) > 1:
             for f in members:
@@ -178,6 +179,13 @@ def gate_tiers(facts, evidence_records, source_records, subjects=None, attrs=Non
                     reasons.append("BASIS_CONTEXT_AMBIGUOUS")
                 if fact.get("normalized_value") is not None and re.search(r"\d", ev.get("quote") or "") is None:
                     reasons.append("NUMERIC_SUPPORT_UNPARSEABLE")
+                _val = fact.get("value") if isinstance(fact.get("value"), dict) else {}
+                _canon = _val.get("canonical_id") or _val.get("entity_id") or ""
+                if _val.get("type") in ("ENUM", "ENTITY_REF") and _canon:
+                    _win_tokens = {t for t in re.sub(r"[^a-z0-9]+", " ", window.lower()).split() if t}
+                    _canon_tokens = {t for t in re.sub(r"[^a-z0-9]+", " ", str(_canon).lower()).split() if t}
+                    if not _canon_tokens or not _canon_tokens.issubset(_win_tokens):
+                        reasons.append("SEMANTIC_SUPPORT_UNVERIFIED")
         if reasons:
             review.append({"fact": fact, "reasons": sorted(set(reasons))})
         else:

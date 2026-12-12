@@ -34,7 +34,7 @@ class DemoLocalProvider:
         return "[]"
 
 
-def build_messages(texts, attrs, view):
+def build_messages(texts, attrs, view, subjects=None):
     if view == "minimal":
         view_data = {
             aid: {"value_type": rec.get("value_type"),
@@ -46,11 +46,12 @@ def build_messages(texts, attrs, view):
         view_data = attrs
     instruction = (
         "Extract food attribute facts from the product texts. "
-        "Reply with a JSON list of complete fact objects with fields: attribute_id, subject_id, subject_kind, raw_value, normalized_value, unit, basis, product_state, qualifier, assertion_kind, status, derivation_ref, evidence{source_field, quote}. No defaults will be filled for missing fields."
+        "Reply with a JSON list of complete fact objects with fields: attribute_id, subject_id, subject_kind, raw_value, normalized_value, unit, basis, product_state, qualifier, assertion_kind, status, derivation_ref, value{type,decimal|canonical_id|text}, evidence{source_field, quote, occurrence}. Choose subject_id only from the provided subjects list; occurrence is the 0-based index of the quote occurrence in that source field. No defaults will be filled for missing fields."
     )
     return [
         {"role": "system", "content": instruction + "\n" + json.dumps(view_data, sort_keys=True, ensure_ascii=False)},
-        {"role": "user", "content": json.dumps(texts, sort_keys=True, ensure_ascii=False)},
+        {"role": "user", "content": json.dumps({"texts": texts, "subjects": subjects or []},
+                                               sort_keys=True, ensure_ascii=False)},
     ]
 
 
@@ -60,6 +61,7 @@ def run_arm(snapshot, attrs, provider, config):
     evidence = []
     failures = []
     rejected = []
+    raw_outputs = []
     calls = 0
     retries = 0
     for product in snapshot.get("products", []):
@@ -68,7 +70,9 @@ def run_arm(snapshot, attrs, provider, config):
         for field in ("title", "description", "specifications"):
             srec = by_field.get((pid, field))
             texts[field] = srec["raw_text"] if srec else ""
-        messages = build_messages(texts, attrs, config.view)
+        messages = build_messages(
+            texts, attrs, config.view,
+            subjects=[s for s in snapshot.get("subjects", []) if s.get("product_id") == pid])
         input_chars = len(json.dumps(messages, ensure_ascii=False))
         if input_chars > config.max_input_chars:
             failures.append({"product_id": pid, "reason": "BUDGET_EXCEEDED", "attempts": 0})
@@ -80,7 +84,10 @@ def run_arm(snapshot, attrs, provider, config):
             calls += 1
             try:
                 raw_out = provider(messages)
-            except Exception:
+                raw_outputs.append({"product_id": pid, "attempt": attempts, "raw_out": raw_out})
+            except Exception as _exc:
+                raw_outputs.append({"product_id": pid, "attempt": attempts,
+                                    "raw_out": None, "error": str(_exc)})
                 if attempts > config.max_retries:
                     failures.append({"product_id": pid, "reason": "PROVIDER_ERROR", "attempts": attempts})
                     break
@@ -104,7 +111,7 @@ def run_arm(snapshot, attrs, provider, config):
         REQUIRED_MODEL_FIELDS = ("attribute_id", "subject_id", "subject_kind", "raw_value",
                                  "normalized_value", "unit", "basis", "product_state",
                                  "qualifier", "assertion_kind", "status",
-                                 "derivation_ref", "evidence")
+                                 "derivation_ref", "value", "evidence")
         for item in parsed:
             if not isinstance(item, dict):
                 rejected.append({"product_id": pid, "reason": "ITEM_NOT_OBJECT"})
@@ -132,7 +139,17 @@ def run_arm(snapshot, attrs, provider, config):
             if srec is None or not isinstance(ev_quote, str) or not ev_quote or not isinstance(raw_value, str):
                 rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNBOUND_RAW_VALUE"})
                 continue
-            qidx = srec["raw_text"].find(ev_quote)
+            _occ = ev_model.get("occurrence", 0)
+            if isinstance(_occ, bool) or not isinstance(_occ, int) or _occ != abs(_occ):
+                _occ = -1
+            qidx = -1
+            _pos = 0
+            if _occ != -1:
+                for _ in range(_occ + 1):
+                    qidx = srec["raw_text"].find(ev_quote, _pos)
+                    if qidx == -1:
+                        break
+                    _pos = qidx + len(ev_quote)
             if qidx < 0 or raw_value not in srec["raw_text"]:
                 rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNBOUND_RAW_VALUE"})
                 continue
@@ -198,6 +215,7 @@ def run_arm(snapshot, attrs, provider, config):
         "evidence": evidence,
         "failures": failures,
         "rejected": rejected,
+        "raw_outputs": raw_outputs,
         "log": {"arm": config.arm, "model_id": config.model_id, "view": config.view,
                 "provider_calls": calls, "retries": retries},
     }

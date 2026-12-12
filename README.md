@@ -2,7 +2,7 @@
 
 从 Lazada AutoPKG 商品数据出发，完成食品筛选、本体规范（REF-N）、可观察参考集（REF-O）构建，并在此之上建成确定性可复现的二期演示系统（E02-F）：快照 → 本体适配 → 三臂事实抽取 → 证据门禁 → 独立评分 → 统计区间 → 可视化报告。
 
-状态：演示口径 DEV_NOT_FORMAL。正式评价 HOLD——差 REF-N 具名专家复核与负责人签核（WP08）两项真人输入，其余机器侧工作已完成并有自动门禁守护。
+状态：演示口径 DEV_NOT_FORMAL。正式评价 HOLD——E01 A1 收口差 REF-N 具名专家复核与负责人签核（WP08）两项真人输入；E02 正式实验前置工作（独立 REF-F、正式分层统计引擎、真实模型四臂运行）仍有机器侧未完成项。演示链由自动门禁守护（verify_all）。
 
 ## 快速启动
 
@@ -47,7 +47,7 @@ flowchart LR
 
 - 配对层：TP=235 pred=310 gold=345，P=0.7581 R=0.6812 F1=0.7176（Round 3 后；Round 4 后以 demo/metrics.json 为准）
 - 历史里程：Round 4 扩增后 TP=262，P=0.7443 R=0.7594 F1=0.7518
-- 当前完整事实口径：ASSERTED TP=119 pred=242 gold_units=350，P=0.4917 R=0.3400 F1=0.4020；门禁三态 PUBLISH 242 / REVIEW 173 / BLOCK 0（旧 45.03% 为评分器修复前口径，已撤回）
+- 当前完整事实口径：ASSERTED TP=95 pred=238 gold_units=350，P=0.3992 R=0.2714 F1=0.3231；门禁三态 PUBLISH 238 / REVIEW 177 / BLOCK 0（旧 45.03% 为评分器修复前口径，已撤回；40.20% 为单位/词元边界收紧前口径）
 - Bootstrap 95% CI、逐属性表、门禁三态与完整事实评分、品牌词典 SHA256：见 `e02/reports/demo/metrics.json` 与 `e02/DEMO_MANUAL.html`
 
 ## 边界

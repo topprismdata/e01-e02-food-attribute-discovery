@@ -66,5 +66,17 @@ class TestImpact(unittest.TestCase):
         view = build_channel_view(scored, facts)
         self.assertEqual(view["P1"]["food.net_mass"], "500")
 
+    def test_unit_only_change_detected_semantically(self):
+        before = attrs_before()
+        after = copy.deepcopy(before)
+        after["food.net_mass"]["canonical_unit"] = "kg"
+        after["food.net_mass"]["version"] = "v2"
+        products = [{"product_id": "P1", "product_type": "dairy"}]
+        facts = {"P1": [{"attribute_id": "food.net_mass", "normalized_value": "500"}]}
+        report = analyze_impact(before, after, products, facts)
+        self.assertTrue(report["incremental_equals_full"])
+        self.assertIn("P1", report["semantic_changed_products"])
+        self.assertTrue(report["semantic_equals_full"])
+
 if __name__ == "__main__":
     unittest.main()

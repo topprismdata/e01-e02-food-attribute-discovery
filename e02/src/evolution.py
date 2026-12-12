@@ -50,6 +50,14 @@ def match_decision(entries, candidate):
     return {"decision": "NEW_CONCEPT", "matched_attribute_id": None, "score": best_score}
 
 
+def _proposal_hash(prop):
+    body = {k: prop.get(k) for k in ("proposal_id", "kind", "payload", "based_on_sha",
+                                     "proposer", "risk_level", "rollback_ref", "evidence_refs")}
+    payload = json.dumps(body, sort_keys=True, separators=(",", ":"),
+                         ensure_ascii=False).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
 def create_proposal(proposal_id, kind, payload, based_on_sha, proposer,
                     risk_level, rollback_ref=None, evidence_refs=None):
     if kind not in KINDS:
@@ -60,7 +68,7 @@ def create_proposal(proposal_id, kind, payload, based_on_sha, proposer,
         raise ValueError("proposer required")
     if not _SHA_RE.match(str(based_on_sha or "")):
         raise ValueError("based_on_sha must be 64 hex chars")
-    return {
+    prop = {
         "proposal_id": proposal_id,
         "kind": kind,
         "payload": copy.deepcopy(payload),
@@ -75,6 +83,8 @@ def create_proposal(proposal_id, kind, payload, based_on_sha, proposer,
         "applied_sha": None,
         "preimage_sha": None,
     }
+    prop["proposal_hash"] = _proposal_hash(prop)
+    return prop
 
 
 def approve_proposal(proposal, approver, expected_sha):
@@ -93,17 +103,24 @@ def approve_proposal(proposal, approver, expected_sha):
         return fail("INVALID_STATE")
     if prop.get("risk_level") == "L2" and not prop.get("rollback_ref"):
         return fail("L2_ROLLBACK_PLAN_REQUIRED")
+    if prop.get("proposal_hash") is not None and prop.get("proposal_hash") != _proposal_hash(prop):
+        return fail("PROPOSAL_HASH_MISMATCH")
     prop["status"] = "APPROVED"
     prop["approved_by"] = approver
     prop["approval_sha"] = expected_sha
+    prop["approved_proposal_hash"] = _proposal_hash(prop)
     return {"ok": True, "reason": None, "proposal": prop}
 
 
 def apply_proposal(attrs, proposal, current_sha):
     if proposal.get("status") != "APPROVED":
         return {"ok": False, "reason": "NOT_APPROVED"}
-    if current_sha != proposal.get("based_on_sha") or current_sha != proposal.get("approval_sha"):
+    actual_sha = attrs_sha256(attrs)
+    if actual_sha != proposal.get("based_on_sha") or current_sha != actual_sha:
         return {"ok": False, "reason": "CAS_MISMATCH"}
+    _approved_hash = proposal.get("approved_proposal_hash") or proposal.get("proposal_hash")
+    if _approved_hash is not None and _approved_hash != _proposal_hash(proposal):
+        return {"ok": False, "reason": "PROPOSAL_HASH_MISMATCH"}
     new_attrs = copy.deepcopy(attrs)
     kind = proposal.get("kind")
     payload = proposal.get("payload") or {}
@@ -140,12 +157,14 @@ def apply_proposal(attrs, proposal, current_sha):
     return {"ok": True, "reason": None, "attrs": new_attrs, "proposal": applied}
 
 
-def rollback_proposal(proposal, approver):
+def rollback_proposal(proposal, approver, current_attrs=None):
     prop = copy.deepcopy(proposal)
     if not str(approver or "").strip():
         return {"ok": False, "reason": "APPROVER_REQUIRED", "proposal": prop}
     if prop.get("status") != "APPLIED":
         return {"ok": False, "reason": "INVALID_STATE", "proposal": prop}
+    if current_attrs is not None and attrs_sha256(current_attrs) != prop.get("applied_sha"):
+        return {"ok": False, "reason": "ROLLBACK_STALE_STATE", "proposal": prop}
     if "_rollback_attrs" not in prop:
         return {"ok": False, "reason": "ROLLBACK_SNAPSHOT_MISSING", "proposal": prop}
     restored = copy.deepcopy(prop["_rollback_attrs"])

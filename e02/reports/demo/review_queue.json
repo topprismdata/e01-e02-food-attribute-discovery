@@ -815,6 +815,21 @@
   "verdict": null
  },
  {
+  "attribute_id": "food.brand",
+  "candidate_fact": null,
+  "kind": "FALSE_NEGATIVE",
+  "minutes": null,
+  "product_id": "2044205910.SG",
+  "product_texts": {
+   "description": "KOREA [Mitte] Hot Chocolate Mild (300g, 30 g x 10 ea). Sweet Taste Choco Drink Shipping 1. All products are shipped From Korea. 2. Delivery takes 10~15 days. Looking for the other products - If you want to purchase other products we don't have, please contact us by chat. If you have any questions, please send a message on chat. We are trying to reply as soon as possible ^ ^",
+   "specifications": "{brand=[Mitte], model=[hot chocolate], dietary_needs=[none]}",
+   "title": "KOREA [Mitte] Hot Chocolate  Mild (300g 30 g x 10 ea). Sweet Taste Choco Drink"
+  },
+  "reviewer": null,
+  "task_id": "RQ-4cf172070f9f",
+  "verdict": null
+ },
+ {
   "attribute_id": "food.packaging_type",
   "candidate_fact": null,
   "kind": "FALSE_NEGATIVE",
@@ -1645,6 +1660,21 @@
   "verdict": null
  },
  {
+  "attribute_id": "food.sugar_claim",
+  "candidate_fact": null,
+  "kind": "FALSE_NEGATIVE",
+  "minutes": null,
+  "product_id": "3206745077.SG",
+  "product_texts": {
+   "description": "null",
+   "specifications": "{flavor=[红豆枸杞红枣薏米粉500g【含糖】, 红豆枸杞红枣薏米粉500g【无糖】]}",
+   "title": "【500g】Jobs tears powder 熟红豆薏米枸杞粉红枣粉代餐粉粥粉薏仁粉早餐食品冲饮代餐粉"
+  },
+  "reviewer": null,
+  "task_id": "RQ-75bbd7d4b6ae",
+  "verdict": null
+ },
+ {
   "attribute_id": "food.flavor",
   "candidate_fact": {
    "fact_id": "FA-27d24d32f7b0030d",
@@ -1832,6 +1862,21 @@
   },
   "reviewer": null,
   "task_id": "RQ-7a1c4c32ab0b",
+  "verdict": null
+ },
+ {
+  "attribute_id": "food.sugar_claim",
+  "candidate_fact": null,
+  "kind": "FALSE_NEGATIVE",
+  "minutes": null,
+  "product_id": "3495326728.SG",
+  "product_texts": {
+   "description": "Product Name: Pure Turmeric Tea (Sugar-free) 产品名称：纯姜黄茶 (无糖) Net Weight: 2g x 30 tea bags 净重：2g x 30袋 Benefits 好处 : Turmeric contains curcumin, an active ingredient with powerful anti-inflammatory and antioxidant. 姜黃素，具有強大抗炎和抗氧化作用的活性成份。 Helps control blood sugar, relieve joint pain and inflammation caused by arthritis. 有助于控制血糖，缓解关节炎引起的关节疼痛和炎症。 It can be good combination with green tea, ginger and lime will blend beautifully. Will restore your energy, boost immunity and detoxify. 可以完美搭配绿茶，生姜和酸橙一起饮用，将更好地恢复能量，增强免疫力和排毒。 *100% Pure 纯正",
+   "specifications": "{model=[Tea bag], brand=[ZTP]}",
+   "title": "【💛 NEW ARRIVAL 】 ZTP 100% Pure Turmeric Tea l Sugar-Free"
+  },
+  "reviewer": null,
+  "task_id": "RQ-41a9472033db",
   "verdict": null
  },
  {

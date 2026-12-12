@@ -46,6 +46,21 @@ def oracle_scored(attrs, facts_by_product):
     return out
 
 
+def _semantic_tuple(attrs, aid):
+    import json as _json
+    rec = attrs.get(aid) or {}
+    return (aid, rec.get("version"), rec.get("canonical_unit"), rec.get("value_type"),
+            rec.get("status"),
+            _json.dumps(rec.get("evidence_policy") or rec.get("state_policy") or {}, sort_keys=True))
+
+
+def oracle_semantic(attrs, facts_by_product):
+    """Full semantic recomputation: attribute identity plus version/unit/type/policy per product."""
+    scored = oracle_scored(attrs, facts_by_product)
+    return {pid: sorted(_semantic_tuple(attrs, aid) for aid in aids)
+            for pid, aids in scored.items()}
+
+
 def production_scored(facts_by_product):
     out = {}
     for pid in sorted(facts_by_product):
@@ -91,6 +106,14 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
     prod_after = production_scored(facts_by_product)
     for pid in affected:
         incremental[pid] = prod_after.get(pid, [])
+    sem_after = oracle_semantic(attrs_after, facts_by_product)
+    sem_before = oracle_semantic(attrs_before, facts_by_product)
+    sem_incremental = dict(sem_before)
+    for pid in affected:
+        sem_incremental[pid] = sem_after.get(pid, [])
+    semantic_changed = sorted(
+        pid for pid in set(sem_before) | set(sem_after)
+        if sem_before.get(pid) != sem_after.get(pid))
     channel_before = build_channel_view(previous, facts_by_product)
     channel_after = build_channel_view(oracle, facts_by_product)
     channel_changed = sorted(
@@ -103,6 +126,10 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
         "oracle_scored": oracle,
         "incremental_scored": incremental,
         "incremental_equals_full": incremental == oracle,
+        "semantic_oracle": sem_after,
+        "semantic_incremental": sem_incremental,
+        "semantic_equals_full": sem_incremental == sem_after,
+        "semantic_changed_products": semantic_changed,
         "channel_changed_products": channel_changed,
         "channel_before": channel_before,
         "channel_after": channel_after,

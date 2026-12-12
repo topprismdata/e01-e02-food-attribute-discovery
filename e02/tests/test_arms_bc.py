@@ -21,7 +21,8 @@ def full_item(**kw):
             "product_state": "UNKNOWN", "qualifier": "EXACT",
             "assertion_kind": "SOURCE", "status": "ASSERTED",
             "derivation_ref": None,
-            "evidence": {"source_field": "title", "quote": "500g"}}
+            "value": {"type": "DECIMAL", "decimal": "500"},
+            "evidence": {"source_field": "title", "quote": "500g", "occurrence": 0}}
     item.update(kw)
     return item
 
@@ -98,6 +99,34 @@ class TestArmsBC(unittest.TestCase):
         result = run_arm(self.snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
         self.assertEqual(result["facts"], [])
         self.assertEqual(result["rejected"][0]["reason"], "SUBJECT_UNKNOWN")
+
+    def test_subject_graph_visible_to_model(self):
+        provider = FakeProvider()
+        run_arm(self.snap, self.attrs, provider, ArmConfig(arm="B"))
+        blob = json.dumps(provider.calls[0], ensure_ascii=False)
+        self.assertIn("P1.PH:PRODUCT", blob)
+
+    def test_evidence_occurrence_binds_nth_match(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Milk 500g pack 500g",
+                 "description": "", "specifications": ""}]
+        snap = build_snapshot(rows)
+        item = full_item(evidence={"source_field": "title", "quote": "500g", "occurrence": 1})
+        result = run_arm(snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
+        self.assertEqual(len(result["facts"]), 1)
+        ev = result["evidence"][0]
+        self.assertEqual(ev["start"], "Milk 500g pack 500g".rindex("500g"))
+
+    def test_evidence_occurrence_out_of_range_rejected(self):
+        item = full_item(evidence={"source_field": "title", "quote": "500g", "occurrence": 5})
+        result = run_arm(self.snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
+        self.assertEqual(result["facts"], [])
+        self.assertEqual(result["rejected"][0]["reason"], "UNBOUND_RAW_VALUE")
+
+    def test_raw_outputs_recorded(self):
+        result = run_arm(self.snap, self.attrs, FakeProvider(), ArmConfig(arm="B"))
+        self.assertEqual(len(result["raw_outputs"]), 1)
+        self.assertEqual(result["raw_outputs"][0]["product_id"], "P1.PH")
+        self.assertIn("food.net_mass", result["raw_outputs"][0]["raw_out"])
 
     def test_demo_provider_empty_output_is_valid(self):
         result = run_arm(self.snap, self.attrs, DemoLocalProvider(), ArmConfig(arm="C"))
