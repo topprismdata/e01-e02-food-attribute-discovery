@@ -54,7 +54,10 @@ class TestCoreInvariants(unittest.TestCase):
         tiers = gate_tiers([item, item2], result["evidence"], snap["source_records"],
                            subjects=snap["subjects"], attrs=attrs)
         published = {f["candidate_id"] for f in tiers["publish"]}
-        self.assertEqual(published, {item["candidate_id"], "CAND-SECOND"})
+        # identity: distinct candidates never merge; support: PER_SERVING has no serving
+        # evidence in the title, so it must route to REVIEW, not PUBLISH (R6-03).
+        self.assertEqual(published, {item["candidate_id"]})
+        self.assertIn("CAND-SECOND", {r["fact"]["candidate_id"] for r in tiers["review"]})
         self.assertNotEqual(item["candidate_id"], item2["candidate_id"])
 
     def test_g2_typed_and_legacy_representations_agree(self):

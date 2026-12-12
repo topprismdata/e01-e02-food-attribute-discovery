@@ -153,6 +153,7 @@
         "fact_id": {"type": "string"},
         "candidate_id": {"type": "string"},
         "semantic_fact_key": {"type": "string"},
+        "duplicate_candidate_ids": {"type": "array", "items": {"type": "string"}},
         "product_id": {"type": "string"},
         "subject_id": {"type": "string"},
         "subject_kind": {"enum": ["PRODUCT", "VARIANT", "PACKAGE", "INGREDIENT"]},

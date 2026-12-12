@@ -39,7 +39,7 @@ ENUMS = {
 OPTIONAL = {
     "source_record": {"source_uri"},
     "subject": {"parent_id"},
-    "candidate_fact": {"value", "candidate_id", "semantic_fact_key"},
+    "candidate_fact": {"value", "candidate_id", "semantic_fact_key", "duplicate_candidate_ids"},
 }
 
 

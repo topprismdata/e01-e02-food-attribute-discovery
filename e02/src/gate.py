@@ -5,10 +5,10 @@ from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import DIMENSION_BY_UNIT, convert, normalize_fact, validate_typed_value
+    from ontology import DIMENSION_BY_UNIT, convert, normalize_fact, semantic_proposition_key, validate_typed_value
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import DIMENSION_BY_UNIT, convert, normalize_fact, validate_typed_value
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert, normalize_fact, semantic_proposition_key, validate_typed_value
 
 CLAIM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
                "food.lactose_claim", "food.dietary_claim"}
@@ -80,8 +80,16 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 if attr == "food.milk_ingredient" and "coconut" in window:
                     if not any(tok in window for tok in DAIRY_TOKENS):
                         reasons.append("MILK_SOURCE_UNRESOLVED")
-                if attr in CLAIM_ATTRS and ("does not contain" in window or "不含" in window):
-                    reasons.append("NEGATED_CLAIM")
+                if attr in CLAIM_ATTRS:
+                    _cval = fact.get("value") if isinstance(fact.get("value"), dict) else {}
+                    _ccanon = str(_cval.get("canonical_id") or _cval.get("entity_id") or "").lower()
+                    _ctoks = [t for t in re.sub(r"[^a-z0-9]+", " ", _ccanon).split() if t]
+                    _cpos = window.find(_ctoks[0]) if _ctoks else -1
+                    _cseg = window if _cpos == -1 else window[:_cpos]
+                    _cstart = max(_cseg.rfind(c) for c in ",.;)\n[]")
+                    _cseg = _cseg[_cstart + 1:] if _cstart >= 0 else _cseg
+                    if "does not contain" in _cseg or "不含" in _cseg:
+                        reasons.append("NEGATED_CLAIM")
                 _gval = fact.get("value") if isinstance(fact.get("value"), dict) else {}
                 _gcanon = _gval.get("canonical_id") or _gval.get("entity_id") or ""
                 if _gval.get("type") in ("ENUM", "ENTITY_REF") and _gcanon:
@@ -138,6 +146,8 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 reasons.append("SUBJECT_KIND_MISMATCH")
         if attrs is not None and validate_typed_value(fact, attrs):
             reasons.append("ONTOLOGY_TYPE_MISMATCH")
+        if normalize_fact(fact, attrs).get("_value_conflict"):
+            reasons.append("VALUE_CONFLICT")
         if attrs is not None and normalize_fact(fact).get("normalized_value") is not None:
             rec = attrs.get(fact.get("attribute_id")) or {}
             dim = rec.get("dimension")
@@ -145,23 +155,37 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
             if dim not in (None, "NONE", "UNKNOWN") and unit:
                 if DIMENSION_BY_UNIT.get(unit) != dim:
                     reasons.append("UNIT_DIMENSION_MISMATCH")
-        _nf_dup = normalize_fact(fact)
-        _bd = fact.get("basis") or {}
-        _vd = fact.get("value") if isinstance(fact.get("value"), dict) else {}
-        dup_key = (fact.get("product_id"), fact.get("subject_id"), fact.get("attribute_id"),
-                   _bd.get("kind"), str(_bd.get("quantity")), _bd.get("unit"),
-                   fact.get("product_state"), fact.get("qualifier"),
-                   str(_nf_dup.get("normalized_value")),
-                   str(_vd.get("canonical_id") or _vd.get("entity_id") or ""))
-        if dup_key in seen_keys:
-            reasons.append("DUPLICATE_FACT")
-        seen_keys.add(dup_key)
+        pass  # dedup runs after per-candidate validation (NF06/NF07): invalid candidates never claim a proposition
         if reasons:
             rejected.append({"fact_id": fact.get("fact_id"),
                              "candidate_id": fact.get("candidate_id"),
                              "reasons": sorted(set(reasons))})
         else:
             kept.append(fact)
+    _seen_prop = {}
+    _deduped = []
+    for f in kept:
+        _pk = semantic_proposition_key(f, attrs)
+        if _pk in _seen_prop:
+            _primary = _seen_prop[_pk]
+            _eids = _primary.setdefault("evidence_ids", [])
+            for _eid in f.get("evidence_ids") or []:
+                if _eid not in _eids:
+                    _eids.append(_eid)
+            _links = _primary.setdefault("evidence_links", [])
+            _known = {l.get("evidence_id") for l in _links}
+            for _l in f.get("evidence_links") or []:
+                if _l.get("evidence_id") not in _known:
+                    _links.append(dict(_l))
+            if f.get("candidate_id"):
+                _primary.setdefault("duplicate_candidate_ids", []).append(f["candidate_id"])
+            rejected.append({"fact_id": f.get("fact_id"),
+                             "candidate_id": f.get("candidate_id"),
+                             "reasons": ["DUPLICATE_FACT"]})
+        else:
+            _seen_prop[_pk] = f
+            _deduped.append(f)
+    kept = _deduped
     groups = {}
     for f in kept:
         _nf = normalize_fact(f)
@@ -209,6 +233,8 @@ def gate_tiers(facts, evidence_records, source_records, subjects=None, attrs=Non
                     reasons.append("BASIS_CONTEXT_AMBIGUOUS")
                 if "per serving" in window and basis.get("kind") == "PER_100G_OR_100ML":
                     reasons.append("BASIS_CONTEXT_AMBIGUOUS")
+                if basis.get("kind") == "PER_SERVING" and not re.search(r"per serving|serving|份", window):
+                    reasons.append("BASIS_UNSUPPORTED")
                 if fact.get("normalized_value") is not None and re.search(r"\d", ev.get("quote") or "") is None:
                     reasons.append("NUMERIC_SUPPORT_UNPARSEABLE")
                 if re.search(r"also available in|also comes in|also sold as|other (flavors|flavours|variants)", window):

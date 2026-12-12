@@ -186,17 +186,55 @@ def validate_typed_value(fact, attrs):
     return []
 
 
-def normalize_fact(fact):
-    """Single canonical entry: typed DECIMAL supplies normalized_value when the legacy field is absent.
+def normalize_fact(fact, attrs=None):
+    """Canonical Fact IR entry (NF01/NF02): the single semantic view every consumer must use.
 
-    All downstream consumers (gate conflicts, unit checks, scoring) must read the
-    normalized view so old-field and typed-value representations cannot diverge.
+    - typed DECIMAL and legacy normalized_value must agree; contradiction is flagged
+      (_value_conflict) instead of silently picking one representation;
+    - effective value is converted to the attribute canonical unit when attrs is given;
+    - attribute_version is carried for identity/migration binding.
     """
     out = dict(fact)
-    val = out.get("value")
-    if isinstance(val, dict) and val.get("type") == "DECIMAL" and out.get("normalized_value") is None:
-        out["normalized_value"] = val.get("decimal")
+    val = out.get("value") if isinstance(out.get("value"), dict) else {}
+    typed_dec = val.get("decimal") if val.get("type") == "DECIMAL" else None
+    legacy = out.get("normalized_value")
+    if typed_dec is not None and legacy is not None:
+        try:
+            if Decimal(str(typed_dec)) != Decimal(str(legacy)):
+                out["_value_conflict"] = True
+        except (InvalidOperation, ValueError):
+            out["_value_conflict"] = True
+    elif typed_dec is not None:
+        out["normalized_value"] = typed_dec
+    rec = (attrs or {}).get(out.get("attribute_id")) or {}
+    out["attribute_version"] = rec.get("version")
+    unit = out.get("unit")
+    canon_unit = rec.get("canonical_unit")
+    eff = out.get("normalized_value")
+    out["canonical_value"] = eff
+    out["canonical_unit_effective"] = unit or canon_unit
+    if eff is not None and canon_unit and unit and unit != canon_unit:
+        dim = DIMENSION_BY_UNIT.get(canon_unit) or DIMENSION_BY_UNIT.get(unit)
+        if dim is not None:
+            conv, err = convert(str(eff), unit, canon_unit, dim)
+            if conv is not None:
+                out["canonical_value"] = conv
+                out["canonical_unit_effective"] = canon_unit
     return out
+
+
+def semantic_proposition_key(fact, attrs=None):
+    """The one proposition identity used by dedup, conflicts and migration (NF02-NF05)."""
+    nf = normalize_fact(fact, attrs)
+    b = nf.get("basis") or {}
+    v = nf.get("value") if isinstance(nf.get("value"), dict) else {}
+    value_repr = nf.get("canonical_value")
+    if value_repr is None:
+        value_repr = v.get("canonical_id") or v.get("entity_id") or v.get("text") or ""
+    return (nf.get("product_id"), nf.get("subject_id"), nf.get("attribute_id"),
+            nf.get("attribute_version"), b.get("kind"), str(b.get("quantity")), b.get("unit"),
+            nf.get("product_state"), nf.get("qualifier"),
+            str(value_repr), str(nf.get("canonical_unit_effective") or ""))
 
 
 CONVERSION_FACTORS = {

@@ -58,6 +58,36 @@ def _proposal_hash(prop):
     return hashlib.sha256(payload).hexdigest()
 
 
+def _approval_record_hash(record):
+    body = {k: record.get(k) for k in ("proposal_id", "proposal_hash", "approved_by", "approval_sha")}
+    payload = json.dumps(body, sort_keys=True, separators=(",", ":"),
+                         ensure_ascii=False).encode("utf-8")
+    return hashlib.sha256(payload).hexdigest()
+
+
+def _validate_attrs_contract(attrs):
+    for aid, rec in attrs.items():
+        if rec.get("attribute_id") != aid:
+            return "KEY_ID_MISMATCH"
+        for f in ("attribute_id", "definition", "version"):
+            if not rec.get(f):
+                return "MISSING_FIELD:" + f
+    for aid in attrs:
+        seen = set()
+        cur = aid
+        while cur in attrs and cur not in seen:
+            seen.add(cur)
+            nxt = None
+            for rel in attrs[cur].get("relations") or []:
+                if isinstance(rel, dict) and rel.get("relation") in ("IS_A", "PART_OF", "PARENT"):
+                    nxt = rel.get("target_attribute_id")
+                    break
+            cur = nxt
+        if cur in seen:
+            return "RELATION_CYCLE"
+    return None
+
+
 def create_proposal(proposal_id, kind, payload, based_on_sha, proposer,
                     risk_level, rollback_ref=None, evidence_refs=None):
     if kind not in KINDS:
@@ -109,7 +139,12 @@ def approve_proposal(proposal, approver, expected_sha):
     prop["approved_by"] = approver
     prop["approval_sha"] = expected_sha
     prop["approved_proposal_hash"] = _proposal_hash(prop)
-    return {"ok": True, "reason": None, "proposal": prop}
+    _record = {"proposal_id": prop.get("proposal_id"),
+               "proposal_hash": prop["approved_proposal_hash"],
+               "approved_by": approver, "approval_sha": expected_sha}
+    _record["record_hash"] = _approval_record_hash(_record)
+    prop["approval_record"] = _record
+    return {"ok": True, "reason": None, "proposal": prop, "approval_record": _record}
 
 
 def apply_proposal(attrs, proposal, current_sha):
@@ -123,6 +158,13 @@ def apply_proposal(attrs, proposal, current_sha):
         return {"ok": False, "reason": "PROPOSAL_HASH_MISSING"}
     if _approved_hash != _proposal_hash(proposal):
         return {"ok": False, "reason": "PROPOSAL_HASH_MISMATCH"}
+    _rec = proposal.get("approval_record")
+    if not _rec:
+        return {"ok": False, "reason": "APPROVAL_RECORD_REQUIRED"}
+    if (_rec.get("proposal_hash") != _approved_hash
+            or _rec.get("proposal_id") != proposal.get("proposal_id")
+            or _rec.get("record_hash") != _approval_record_hash(_rec)):
+        return {"ok": False, "reason": "APPROVAL_RECORD_MISMATCH"}
     new_attrs = copy.deepcopy(attrs)
     kind = proposal.get("kind")
     payload = proposal.get("payload") or {}
@@ -138,6 +180,8 @@ def apply_proposal(attrs, proposal, current_sha):
             return {"ok": False, "reason": "TARGET_MISSING"}
         if not payload.get("new_version"):
             return {"ok": False, "reason": "VERSION_REQUIRED"}
+        if payload["new_version"] == new_attrs[aid].get("version"):
+            return {"ok": False, "reason": "VERSION_POLICY_VIOLATION"}
         for field, value in (payload.get("changes") or {}).items():
             new_attrs[aid][field] = copy.deepcopy(value)
         new_attrs[aid]["version"] = payload["new_version"]
@@ -147,10 +191,15 @@ def apply_proposal(attrs, proposal, current_sha):
             return {"ok": False, "reason": "TARGET_MISSING"}
         if not payload.get("new_version"):
             return {"ok": False, "reason": "VERSION_REQUIRED"}
+        if payload["new_version"] == new_attrs[aid].get("version"):
+            return {"ok": False, "reason": "VERSION_POLICY_VIOLATION"}
         new_attrs[aid]["status"] = "RETIRED"
         new_attrs[aid]["version"] = payload["new_version"]
     else:
         return {"ok": False, "reason": "UNKNOWN_KIND"}
+    _contract_err = _validate_attrs_contract(new_attrs)
+    if _contract_err:
+        return {"ok": False, "reason": "CONTRACT_VIOLATION", "detail": _contract_err}
     applied = copy.deepcopy(proposal)
     applied["status"] = "APPLIED"
     applied["applied_sha"] = attrs_sha256(new_attrs)

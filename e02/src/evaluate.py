@@ -4,10 +4,10 @@ from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import DIMENSION_BY_UNIT, convert, scored_attribute_ids
+    from ontology import DIMENSION_BY_UNIT, convert, normalize_fact, scored_attribute_ids
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import DIMENSION_BY_UNIT, convert, scored_attribute_ids
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert, normalize_fact, scored_attribute_ids
 
 _NUM_RE = re.compile(r"(\d+(?:\.\d+)?)\s*([A-Za-z%]+)?")
 _UNIT_NORM = {"g": "g", "kg": "kg", "mg": "mg", "ml": "mL", "l": "L",
@@ -69,6 +69,8 @@ def _slug_match(canon, span):
 
 
 def _compatible(fact, gold, attrs):
+    if normalize_fact(fact, attrs).get("_value_conflict"):
+        return False
     if fact.get("product_id") != gold.get("product_id"):
         return False
     if fact.get("attribute_id") != gold.get("attribute_id"):

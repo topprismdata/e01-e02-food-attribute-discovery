@@ -73,7 +73,7 @@ def migrate_facts(facts_by_product, attrs_before, attrs_after):
                 continue
             f = _nf
             aid = f.get("attribute_id")
-            ub = (attrs_before.get(aid) or {}).get("canonical_unit")
+            ub = f.get("unit") or (attrs_before.get(aid) or {}).get("canonical_unit")
             ua = (attrs_after.get(aid) or {}).get("canonical_unit")
             if not ub or not ua or ub == ua:
                 continue
@@ -90,7 +90,9 @@ def migrate_facts(facts_by_product, attrs_before, attrs_after):
                 verified = False
             migrated.append({"product_id": pid, "fact_id": f.get("fact_id"),
                              "attribute_id": aid, "from_value": str(f["normalized_value"]),
-                             "to_value": str(conv), "to_unit": ua})
+                             "from_unit": ub,
+                             "to_value": str(conv), "to_unit": ua,
+                             "attribute_version_after": (attrs_after.get(aid) or {}).get("version")})
     return migrated, verified
 
 
@@ -107,11 +109,13 @@ def republish_facts(facts_by_product, attrs_before, attrs_after):
             ep_a = (attrs_after.get(aid) or {}).get("evidence_policy")
             if sp_b == sp_a and ep_b == ep_a:
                 continue
-            status_after = "REVIEW" if (((sp_a or {}).get("publish") == "review_all")
-                                        or ((ep_a or {}).get("publish") == "review_all")) else f.get("status")
+            decision_after = "REVIEW" if (((sp_a or {}).get("publish") == "review_all")
+                                          or ((ep_a or {}).get("publish") == "review_all")) else "PUBLISH"
+            status_after = f.get("status")
             out.append({"product_id": pid, "fact_id": f.get("fact_id"), "attribute_id": aid,
-                        "status_before": f.get("status"), "status_after": status_after})
-            if status_after != f.get("status"):
+                        "status_before": f.get("status"), "status_after": status_after,
+                        "decision_after": decision_after})
+            if decision_after != "PUBLISH":
                 changed.add(pid)
     return out, sorted(changed)
 
@@ -129,8 +133,10 @@ def build_channel_view(scored_by_product, facts_by_product):
     for pid in sorted(scored_by_product):
         by_attr = {}
         for f in sorted(facts_by_product.get(pid, []), key=lambda x: str(x.get("fact_id") or "")):
+            if f.get("_decision") not in (None, "PUBLISH"):
+                continue
             by_attr.setdefault(f["attribute_id"], f.get("normalized_value"))
-        view[pid] = {aid: by_attr.get(aid) for aid in scored_by_product[pid]}
+        view[pid] = {aid: by_attr.get(aid) for aid in scored_by_product[pid] if aid in by_attr}
     return view
 
 
@@ -183,14 +189,27 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
             if _m:
                 _g["normalized_value"] = _m["to_value"]
                 _g["unit"] = _m["to_unit"]
+                _g["attribute_version"] = _m.get("attribute_version_after")
                 if isinstance(_g.get("value"), dict) and _g["value"].get("type") == "DECIMAL":
                     _g["value"] = dict(_g["value"], decimal=_m["to_value"])
             _r = _repub_by_fact.get((_pid, _f.get("fact_id")))
             if _r:
-                _g["status"] = _r["status_after"]
+                _g["_decision"] = _r.get("decision_after", "PUBLISH")
             _view.append(_g)
         facts_after_view[_pid] = _view
     channel_after = build_channel_view(oracle, facts_after_view)
+    channel_after_detailed = {}
+    for _pid, _fl in facts_after_view.items():
+        _det = {}
+        for _f in _fl:
+            if _f.get("_decision") not in (None, "PUBLISH"):
+                continue
+            _det.setdefault(_f["attribute_id"], []).append({
+                "subject_id": _f.get("subject_id"), "basis": _f.get("basis"),
+                "value": _f.get("normalized_value"), "unit": _f.get("unit"),
+                "attribute_version": _f.get("attribute_version"),
+                "decision": _f.get("_decision") or "PUBLISH"})
+        channel_after_detailed[_pid] = _det
     channel_changed = sorted(
         pid for pid in set(channel_before) | set(channel_after)
         if channel_before.get(pid) != channel_after.get(pid))
@@ -213,6 +232,7 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
         "channel_changed_products": channel_changed,
         "channel_before": channel_before,
         "channel_after": channel_after,
+        "channel_after_detailed": channel_after_detailed,
         "change_evidence": {
             "changed_attrs": changed,
             "affected_product_count": len(affected),

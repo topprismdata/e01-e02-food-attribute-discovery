@@ -56,7 +56,7 @@
   "gated_precision": 0.8106796116504854,
   "gated_recall": 0.48405797101449277,
   "kept": 214,
-  "rejected": 53,
+  "rejected": 39,
   "rejections_sample": [
    {
     "candidate_id": "EVA-14d2c26bbba6",
@@ -75,13 +75,6 @@
    {
     "candidate_id": "EVA-83e0cb99a57e",
     "fact_id": "FA-cd029f9a2fefc76c",
-    "reasons": [
-     "DUPLICATE_FACT"
-    ]
-   },
-   {
-    "candidate_id": "EVA-5cfa4c132511",
-    "fact_id": "FA-8a95f773ded90ba0",
     "reasons": [
      "DUPLICATE_FACT"
     ]
@@ -122,17 +115,24 @@
     ]
    },
    {
-    "candidate_id": "EVA-5f7547dc56e7",
-    "fact_id": "FA-506c05d7c1e75597",
+    "candidate_id": "EVA-6fa89e7923fb",
+    "fact_id": "FA-b3b5fea84c5cc127",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-1cb798468e1a",
+    "fact_id": "FA-f1cb59eccd2bbaee",
     "reasons": [
      "DUPLICATE_FACT"
     ]
    }
   ],
   "tiers": {
-   "block": 53,
+   "block": 39,
    "publish": 214,
-   "review": 148
+   "review": 162
   }
  },
  "gold_pairs": 345,

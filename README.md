@@ -47,7 +47,7 @@ flowchart LR
 
 - 配对层：TP=235 pred=310 gold=345，P=0.7581 R=0.6812 F1=0.7176（Round 3 后；Round 4 后以 demo/metrics.json 为准）
 - 历史里程：Round 4 扩增后 TP=262，P=0.7443 R=0.7594 F1=0.7518
-- 当前完整事实口径：ASSERTED TP=95 pred=214 gold_units=350，P=0.4439 R=0.2714 F1=0.3369；门禁三态 PUBLISH 214 / REVIEW 148 / BLOCK 53（BLOCK 53 为门禁语义去重拦截的同命题重复候选；旧 45.03% 为评分器修复前口径，已撤回）
+- 当前完整事实口径：ASSERTED TP=95 pred=214 gold_units=350，P=0.4439 R=0.2714 F1=0.3369；门禁三态 PUBLISH 214 / REVIEW 162 / BLOCK 39（BLOCK 为门禁语义去重拦截的同命题重复候选，证据已聚合至主候选；旧 45.03% 为评分器修复前口径，已撤回）
 - Bootstrap 95% CI、逐属性表、门禁三态与完整事实评分、品牌词典 SHA256：见 `e02/reports/demo/metrics.json` 与 `e02/DEMO_MANUAL.html`
 
 ## 边界

@@ -106,7 +106,8 @@ class TestImpact(unittest.TestCase):
         report = analyze_impact(before, after, products, facts)
         self.assertIn("P1", report["publishability_changed_products"])
         repub = [f for f in report["republished_facts"] if f["attribute_id"] == "food.net_mass"]
-        self.assertEqual(repub[0]["status_after"], "REVIEW")
+        self.assertEqual(repub[0]["decision_after"], "REVIEW")
+        self.assertEqual(repub[0]["status_after"], "ASSERTED")
 
     def test_channel_after_consumes_migrated_values(self):
         before = attrs_before()
