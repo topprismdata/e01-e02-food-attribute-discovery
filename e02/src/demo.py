@@ -12,6 +12,7 @@ try:
     from ontology import adapt_ontology, load_ontology, scored_attribute_ids
     from run_arms import run_executor, verify_sealed
     from evaluate import evaluate_facts
+    from review_queue import build_review_queue
     from stats_bootstrap import bootstrap_ci
 except ImportError:  # package run as e02.src.demo
     from e02.src.arm_a import extract_facts
@@ -19,6 +20,7 @@ except ImportError:  # package run as e02.src.demo
     from e02.src.ontology import adapt_ontology, load_ontology, scored_attribute_ids
     from e02.src.run_arms import run_executor, verify_sealed
     from e02.src.evaluate import evaluate_facts
+    from e02.src.review_queue import build_review_queue
     from e02.src.stats_bootstrap import bootstrap_ci
 
 _SRC_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -161,6 +163,12 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
     }
     metrics["bootstrap"] = bootstrap_ci(_scored_pairs(facts), _scored_pairs(ref_rows))
     metrics["evaluate_asserted"] = evaluate_facts(gated, ref_rows, attrs)
+    review_queue = build_review_queue(gated, ref_rows, snapshot)
+    metrics["review_queue"] = {
+        "total": len(review_queue),
+        "false_positive": sum(1 for t in review_queue if t["kind"] == "FALSE_POSITIVE"),
+        "false_negative": sum(1 for t in review_queue if t["kind"] == "FALSE_NEGATIVE"),
+    }
     metrics["brand_lexicon_size"] = len(lexicon) if lexicon else 0
     metrics["brand_lexicon_missing"] = lexicon is None
     snapshot["snapshot_id"] = snapshot_id
@@ -179,6 +187,8 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
     _write_jsonl(os.path.join(out_dir, "evidence_arm_a.jsonl"), evidence)
     with open(os.path.join(out_dir, "metrics.json"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(metrics, sort_keys=True, ensure_ascii=False, indent=1) + "\n")
+    with open(os.path.join(out_dir, "review_queue.json"), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(review_queue, sort_keys=True, ensure_ascii=False, indent=1) + "\n")
     lines = [
         "# E02-F Demo Report (DEV_NOT_FORMAL)",
         "",
@@ -202,6 +212,9 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
         "- executor sealing: A facts=%d B facts=%d C facts=%d sealed_ok=%s" % (
             metrics["executor"]["arms"]["A"]["facts"], metrics["executor"]["arms"]["B"]["facts"],
             metrics["executor"]["arms"]["C"]["facts"], metrics["executor"]["sealed_ok"]),
+        "- review queue (blind): total=%d FP=%d FN=%d (verdict/reviewer/minutes intentionally empty)" % (
+            metrics["review_queue"]["total"], metrics["review_queue"]["false_positive"],
+            metrics["review_queue"]["false_negative"]),
         "",
         "| attribute | tp | pred | gold | precision | recall |",
         "|---|---|---|---|---|---|",

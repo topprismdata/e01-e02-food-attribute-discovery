@@ -11,6 +11,7 @@ Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). De
 - value-level: TP=134 P=0.3807 R=0.3884 F1=0.3845
 - bootstrap CI (1000x product-cluster): P [0.698, 0.789] R [0.698, 0.818] F1 [0.710, 0.790]
 - executor sealing: A facts=415 B facts=0 C facts=0 sealed_ok=True
+- review queue (blind): total=173 FP=90 FN=83 (verdict/reviewer/minutes intentionally empty)
 
 | attribute | tp | pred | gold | precision | recall |
 |---|---|---|---|---|---|

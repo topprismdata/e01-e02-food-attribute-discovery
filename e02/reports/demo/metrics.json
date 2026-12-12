@@ -295,6 +295,11 @@
  "precision": 0.7443181818181818,
  "pred_pairs": 352,
  "recall": 0.7594202898550725,
+ "review_queue": {
+  "false_negative": 83,
+  "false_positive": 90,
+  "total": 173
+ },
  "ruleset_version": "arm-a-rules-v1",
  "snapshot_id": "84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff",
  "tp": 262,
