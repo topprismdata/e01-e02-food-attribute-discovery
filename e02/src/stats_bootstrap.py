@@ -1,4 +1,5 @@
 """Cluster bootstrap (by product) for demo P/R/F1 confidence intervals."""
+import math
 import random
 
 
@@ -12,7 +13,7 @@ def bootstrap_ci(pred_pairs, gold_pairs, iterations=1000, seed=20261212):
     products = sorted(set(by_pred) | set(by_gold))
     if not products:
         return {"iterations": iterations, "seed": seed,
-                "precision_ci": [0.0, 0.0], "recall_ci": [0.0, 0.0], "f1_ci": [0.0, 0.0]}
+                "precision_ci": [None, None], "recall_ci": [None, None], "f1_ci": [None, None]}
     rng = random.Random(seed)
     ps, rs, fs = [], [], []
     for _ in range(iterations):
@@ -38,3 +39,59 @@ def bootstrap_ci(pred_pairs, gold_pairs, iterations=1000, seed=20261212):
 
     return {"iterations": iterations, "seed": seed,
             "precision_ci": ci(ps), "recall_ci": ci(rs), "f1_ci": ci(fs)}
+
+
+def rare_event_upper(k, n):
+    """Clopper-Pearson 95% upper bound for k events in n trials (None if n==0)."""
+    if n == 0:
+        return None
+    if k == 0:
+        return 1 - 0.05 ** (1 / n)
+    if k >= n:
+        return 1.0
+    lo, hi = 0.0, 1.0
+    for _ in range(80):
+        mid = (lo + hi) / 2
+        cdf = sum(math.comb(n, i) * mid ** i * (1 - mid) ** (n - i) for i in range(k + 1))
+        if cdf > 0.025:
+            lo = mid
+        else:
+            hi = mid
+    return hi
+
+
+def _f1_of(pred, gold):
+    tp = len(pred.intersection(gold))
+    prec = tp / len(pred) if pred else 0.0
+    rec = tp / len(gold) if gold else 0.0
+    if prec + rec == 0:
+        return 0.0
+    return 2 * prec * rec / (prec + rec)
+
+
+def paired_f1_diff_ci(pred_a, pred_b, gold, iterations=1000, seed=20261212):
+    by_a, by_b, by_g = {}, {}, {}
+    for pid, aid in pred_a:
+        by_a.setdefault(pid, set()).add(aid)
+    for pid, aid in pred_b:
+        by_b.setdefault(pid, set()).add(aid)
+    for pid, aid in gold:
+        by_g.setdefault(pid, set()).add(aid)
+    products = sorted(set(by_a) | set(by_b) | set(by_g))
+    point = _f1_of(pred_a, gold) - _f1_of(pred_b, gold)
+    if not products:
+        return {"iterations": iterations, "seed": seed, "point_diff": point, "diff_ci": [None, None]}
+    rng = random.Random(seed)
+    diffs = []
+    for _ in range(iterations):
+        pa, pb, pg = set(), set(), set()
+        for _i in range(len(products)):
+            pid = rng.choice(products)
+            pa.update((pid, a) for a in by_a.get(pid, set()))
+            pb.update((pid, a) for a in by_b.get(pid, set()))
+            pg.update((pid, a) for a in by_g.get(pid, set()))
+        diffs.append(_f1_of(pa, pg) - _f1_of(pb, pg))
+    ordered = sorted(diffs)
+    n = len(ordered)
+    ci = [ordered[int(0.025 * n)], ordered[min(n - 1, int(0.975 * n))]]
+    return {"iterations": iterations, "seed": seed, "point_diff": point, "diff_ci": ci}

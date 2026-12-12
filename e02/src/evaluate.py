@@ -29,11 +29,45 @@ def _first_number(text):
     return value, (_UNIT_NORM.get(unit.lower(), unit) if unit else None)
 
 
-def _compatible(fact, gold_row, attrs):
+def _compatible(fact, gold, attrs):
+    if fact.get("attribute_id") != gold.get("attribute_id"):
+        return False
+    if gold.get("subject_id") and fact.get("subject_id") != gold.get("subject_id"):
+        return False
+    if gold.get("qualifier") and fact.get("qualifier") != gold.get("qualifier"):
+        return False
+    if gold.get("product_state") and fact.get("product_state") != gold.get("product_state"):
+        return False
+    fb = fact.get("basis") or {}
+    gb = gold.get("basis")
+    if isinstance(gb, dict):
+        if (fb.get("kind"), str(fb.get("quantity")), fb.get("unit")) != (gb.get("kind"), str(gb.get("quantity")), gb.get("unit")):
+            return False
+    span = gold.get("source_span")
+    low = str(span or "").lower()
+    if "per 100" in low and fb.get("kind") != "PER_100G_OR_100ML":
+        return False
+    if "per serving" in low and fb.get("kind") != "PER_SERVING":
+        return False
+    val = fact.get("value")
+    if isinstance(val, dict):
+        t = val.get("type")
+        if t == "ENUM" and val.get("canonical_id"):
+            return str(val["canonical_id"]).lower() in low
+        if t == "ENTITY_REF" and val.get("entity_id"):
+            return str(val["entity_id"]).lower() in low
+        if t == "TEXT":
+            return str(val.get("text") or "") == str(span or "")
     raw = fact.get("raw_value")
-    span = gold_row.get("source_span")
     if raw is not None and span is not None and str(raw) == str(span):
         return True
+    fn_norm = fact.get("normalized_value")
+    gn_norm = gold.get("normalized_value")
+    if fn_norm is not None and gn_norm is not None:
+        try:
+            return Decimal(str(fn_norm)) == Decimal(str(gn_norm))
+        except (InvalidOperation, ValueError):
+            return False
     fn, fu = _first_number(raw)
     gn, gu = _first_number(span)
     if fn is None or gn is None:
@@ -98,24 +132,39 @@ def evaluate_facts(facts, ref_rows, attrs=None):
     gold = _scored_rows([r for r in ref_rows or [] if isinstance(r, dict)])
     asserted = [f for f in valid if f.get("status") == "ASSERTED"]
     abstentions = len(valid) - len(asserted)
-    pred_by_pair = {}
-    for f in asserted:
-        pred_by_pair.setdefault((f["product_id"], f["attribute_id"]), []).append(f)
-    gold_by_pair = {}
+    def _gold_value_key(row):
+        nv = row.get("normalized_value")
+        if nv is not None:
+            try:
+                return ("DEC", str(Decimal(str(nv)).normalize()))
+            except (InvalidOperation, ValueError):
+                pass  # non-decimal normalized value: fall through to span parsing below
+        n, u = _first_number(row.get("source_span"))
+        if n is not None:
+            if attrs and u:
+                rec = attrs.get(row.get("attribute_id")) or {}
+                if rec.get("canonical_unit") and rec.get("dimension"):
+                    conv, _r = convert(str(n), u, rec["canonical_unit"], rec["dimension"])
+                    if conv is not None:
+                        return ("DEC", str(Decimal(conv).normalize()))
+            return ("NUM", str(n.normalize()), u)
+        return ("TXT", str(row.get("source_span") or "").strip().lower())
+
+    units_map = {}
     for r in gold:
-        gold_by_pair.setdefault((r["product_id"], r["attribute_id"]), []).append(r)
-    tp = 0
-    for pair, left in pred_by_pair.items():
-        right = gold_by_pair.get(pair)
-        if not right:
-            continue
-        left_sorted = sorted(left, key=lambda f: str(f.get("fact_id") or ""))
-        right_sorted = sorted(right, key=lambda r: (str(r.get("source_span") or ""), r.get("span_start") or 0))
-        if _max_matching_size(left_sorted, right_sorted, attrs) >= 1:
-            tp += 1
-    gold_pairs = len(gold_by_pair)
+        key = (r["product_id"], r["attribute_id"], _gold_value_key(r))
+        units_map.setdefault(key, []).append(r)
+    unit_reps = []
+    for key in sorted(units_map, key=lambda k: (k[0], k[1], str(k[2]))):
+        rows_sorted = sorted(units_map[key],
+                             key=lambda r: (str(r.get("source_span") or ""), r.get("span_start") or 0))
+        unit_reps.append(rows_sorted[0])
+    gold_units = len(unit_reps)
+    gold_pairs = len({(p, a) for p, a, _v in units_map})
+    left_sorted = sorted(asserted, key=lambda f: str(f.get("fact_id") or ""))
+    tp = _max_matching_size(left_sorted, unit_reps, attrs)
     precision = tp / len(asserted) if asserted else None
-    recall = tp / gold_pairs if gold_pairs else None
+    recall = tp / gold_units if gold_units else None
     if precision is None or recall is None:
         f1 = None
     elif precision + recall == 0:
@@ -125,6 +174,7 @@ def evaluate_facts(facts, ref_rows, attrs=None):
     return {
         "tp": tp,
         "gold_pairs": gold_pairs,
+        "gold_units": gold_units,
         "asserted_pred": len(asserted),
         "abstentions": abstentions,
         "format_failures": format_failures,

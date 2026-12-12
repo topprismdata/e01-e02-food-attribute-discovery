@@ -111,6 +111,19 @@ class _FakeMatch:
         return self._end
 
 
+CLAIM_ENUM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
+                    "food.lactose_claim", "food.dietary_claim",
+                    "food.flavor", "food.milk_flavor"}
+
+
+def _claim_value(attr_id, match):
+    text = match.group(0)
+    slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "present"
+    if attr_id in CLAIM_ENUM_ATTRS:
+        return {"type": "ENUM", "canonical_id": slug}
+    return {"type": "TEXT", "text": text}
+
+
 def extract_facts(snapshot, attrs, brand_lexicon=None):
     by_field = {}
     for rec in snapshot.get("source_records", []):
@@ -125,7 +138,7 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             if parts:
                 brand_index.setdefault(parts[0], []).append(str(name))
 
-    def emit(pid, field, attr_id, match, normalized, unit_out, reasons):
+    def emit(pid, field, attr_id, match, normalized, unit_out, reasons, value=None):
         key = (pid, attr_id, field)
         if key in seen:
             return
@@ -148,7 +161,7 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "discovery_method": "arm_a:" + RULESET_VERSION,
             "source_group": "snapshot",
         })
-        status = "ASSERTED" if normalized is not None else "PARTIAL"
+        status = "ASSERTED" if normalized is not None or value is not None else "PARTIAL"
         facts.append({
             "schema_version": "e02-draft-0.1",
             "created_version": RULESET_VERSION,
@@ -172,7 +185,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "source_assertor": "arm_a",
             "valid_time": None,
             "status": status,
-            "unknown_reasons": reasons,
+            "unknown_reasons": [] if value is not None else reasons,
+            "value": value,
             "evidence_links": [{"evidence_id": evid, "relation": "SUPPORTS"}],
         })
 
@@ -199,14 +213,16 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
                                                   attrs[attr_id].get("dimension"))
                                           if canonical_mp else (None, "NO_CANONICAL_UNIT"))
                     emit(pid, field, attr_id, m, conv_mp, canonical_mp,
-                         [] if conv_mp else [reason_mp or "UNIT_UNKNOWN"])
+                         [] if conv_mp else [reason_mp or "UNIT_UNKNOWN"],
+                         value={"type": "DECIMAL", "decimal": conv_mp} if conv_mp else None)
                     continue
                 value = m.group(1)
                 unit_raw = m.group(2) if m.lastindex and m.lastindex >= 2 else None
                 if attr_id == "food.net_count":
                     normalized = value
                     unit_out = attrs[attr_id].get("canonical_unit") or "items"
-                    emit(pid, field, attr_id, m, normalized, unit_out, [])
+                    emit(pid, field, attr_id, m, normalized, unit_out, [],
+                         value={"type": "DECIMAL", "decimal": normalized})
                     continue
                 unit_norm = _UNIT_NORM.get((unit_raw or "").lower(), unit_raw or DEFAULT_UNIT.get(attr_id, ""))
                 canonical = attrs[attr_id].get("canonical_unit")
@@ -215,7 +231,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
                     conv, reason = convert(value, unit_norm, canonical, dimension)
                 else:
                     conv, reason = None, "NO_CANONICAL_UNIT"
-                emit(pid, field, attr_id, m, conv, canonical, [] if conv else [reason or "UNIT_UNKNOWN"])
+                emit(pid, field, attr_id, m, conv, canonical, [] if conv else [reason or "UNIT_UNKNOWN"],
+                     value={"type": "DECIMAL", "decimal": conv} if conv else None)
         for attr_id, (fields, patterns) in CLAIM_RULES.items():
             if attr_id not in attrs:
                 continue
@@ -226,7 +243,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
                 for pat in patterns:
                     m = re.search(pat, srec["raw_text"], re.IGNORECASE)
                     if m is not None:
-                        emit(pid, field, attr_id, m, None, None, ["CLAIM_TEXT_ONLY"])
+                        emit(pid, field, attr_id, m, None, None, ["CLAIM_TEXT_ONLY"],
+                             value=_claim_value(attr_id, m))
                         break
         if brand_lexicon and "food.brand" in attrs:
             found_brand = None
@@ -248,7 +266,9 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
                     found_brand = (fld, _FakeMatch(text[idx:idx + len(nm)], idx, idx + len(nm)))
                     break
             if found_brand is not None:
-                emit(pid, found_brand[0], "food.brand", found_brand[1], None, None, ["CLAIM_TEXT_ONLY"])
+                emit(pid, found_brand[0], "food.brand", found_brand[1], None, None, [],
+                     value={"type": "ENTITY_REF", "entity_type": "BRAND",
+                            "entity_id": found_brand[1].group(0)})
     facts.sort(key=lambda f: (f["product_id"], f["attribute_id"], f["fact_id"]))
     evidence.sort(key=lambda e: e["evidence_id"])
     by_attr = {}

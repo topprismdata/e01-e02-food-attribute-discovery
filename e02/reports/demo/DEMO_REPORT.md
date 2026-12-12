@@ -4,7 +4,7 @@ Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). De
 
 - snapshot_id: 84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff
 - ruleset: arm-a-rules-v1
-- facts: 415 (partial: 350)
+- facts: 415 (partial: 1)
 - gate: kept 415 rejected 0 (gated P=0.7443 R=0.7594 F1=0.7518)
 - TP=262 pred_pairs=352 gold_pairs=345
 - precision=0.7443 recall=0.7594 F1=0.7518
@@ -52,14 +52,14 @@ Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). De
 
 | product | attribute | value | unit | status |
 |---|---|---|---|---|
-| 1360999954.VN | food.brand | None | None | PARTIAL |
-| 1360999954.VN | food.grain_type | None | None | PARTIAL |
-| 1360999954.VN | food.grain_type | None | None | PARTIAL |
+| 1360999954.VN | food.brand | None | None | ASSERTED |
+| 1360999954.VN | food.grain_type | None | None | ASSERTED |
+| 1360999954.VN | food.grain_type | None | None | ASSERTED |
 | 1360999954.VN | food.net_mass | 1000 | g | ASSERTED |
-| 1360999954.VN | food.origin_country | None | None | PARTIAL |
-| 1360999954.VN | food.preparation_method | None | None | PARTIAL |
-| 1360999954.VN | food.preparation_method | None | None | PARTIAL |
-| 1360999954.VN | food.storage_conditions | None | None | PARTIAL |
-| 1392788557.PH | food.brand | None | None | PARTIAL |
-| 1392788557.PH | food.flavor | None | None | PARTIAL |
+| 1360999954.VN | food.origin_country | None | None | ASSERTED |
+| 1360999954.VN | food.preparation_method | None | None | ASSERTED |
+| 1360999954.VN | food.preparation_method | None | None | ASSERTED |
+| 1360999954.VN | food.storage_conditions | None | None | ASSERTED |
+| 1392788557.PH | food.brand | None | None | ASSERTED |
+| 1392788557.PH | food.flavor | None | None | ASSERTED |
 

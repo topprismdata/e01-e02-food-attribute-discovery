@@ -75,9 +75,20 @@ class TestGateSemantic(unittest.TestCase):
         snap, attrs, facts, ev = extract(rows)
         self.assertTrue(facts)
         tampered = copy.deepcopy(facts)
+        title_rec = [r for r in snap["source_records"] if r["source_field"] == "title"][0]
+        start500 = title_rec["raw_text"].index("500g")
+        ev2 = dict(ev[0])
+        ev2["evidence_id"] = "EV-DUP"
+        ev2["start"] = start500
+        ev2["end"] = start500 + len("500g")
+        ev2["quote"] = "500g"
+        ev = list(ev) + [ev2]
         dup = copy.deepcopy(tampered[0])
         dup["fact_id"] = "FA-DUP"
-        dup["normalized_value"] = "700"
+        dup["normalized_value"] = "500"
+        dup["value"] = {"type": "DECIMAL", "decimal": "500"}
+        dup["evidence_ids"] = ["EV-DUP"]
+        dup["evidence_links"] = [{"evidence_id": "EV-DUP", "relation": "SUPPORTS"}]
         tampered.append(dup)
         kept, rejected = gate_facts(tampered, ev, snap["source_records"],
                                     subjects=snap["subjects"], attrs=attrs)
@@ -117,6 +128,45 @@ class TestGateSemantic(unittest.TestCase):
         self.assertEqual(facts, before)
         self.assertTrue({f["fact_id"] for f in kept} | {r["fact_id"] for r in rejected}
                         == {f["fact_id"] for f in facts})
+
+    def test_conflict_context_separated_by_basis(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                 "description": "", "specifications": "Protein 3.2g per 100g, Protein 8g per serving"}]
+        snap, attrs, facts, ev = extract(rows)
+        prot = [f for f in facts if f["attribute_id"] == "food.protein"]
+        self.assertTrue(prot)
+        specs_rec = [r for r in snap["source_records"] if r["source_field"] == "specifications"][0]
+        start8 = specs_rec["raw_text"].index("Protein 8g")
+        ev2 = dict(ev[0])
+        ev2["evidence_id"] = "EV2"
+        ev2["start"] = start8
+        ev2["end"] = start8 + len("Protein 8g")
+        ev2["quote"] = "Protein 8g"
+        ev = list(ev) + [ev2]
+        other = copy.deepcopy(prot[0])
+        other["fact_id"] = "FA-OTHER"
+        other["normalized_value"] = "8"
+        other["value"] = {"type": "DECIMAL", "decimal": "8"}
+        other["basis"] = {"kind": "PER_SERVING", "quantity": "1", "unit": "serving"}
+        other["evidence_ids"] = ["EV2"]
+        other["evidence_links"] = [{"evidence_id": "EV2", "relation": "SUPPORTS"}]
+        kept, rejected = gate_facts(facts + [other], ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        kept_ids = {f["fact_id"] for f in kept}
+        self.assertIn(prot[0]["fact_id"], kept_ids)
+        self.assertIn("FA-OTHER", kept_ids)
+
+    def test_e2_numeric_support_required(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                 "description": "", "specifications": "Protein 3g"}]
+        snap, attrs, facts, ev = extract(rows)
+        tampered = copy.deepcopy(facts)
+        for f in tampered:
+            if f["attribute_id"] == "food.protein":
+                f["normalized_value"] = "30"
+        kept, rejected = gate_facts(tampered, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        self.assertTrue(any("VALUE_UNSUPPORTED" in str(r["reasons"]) for r in rejected))
 
     def test_kt02_coconut_not_dairy_source(self):
         rows = [{"product_id": "P1.PH", "product_name": "Coconut Milk Powder 500g",

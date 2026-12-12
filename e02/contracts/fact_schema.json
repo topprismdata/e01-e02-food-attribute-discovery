@@ -158,6 +158,7 @@
         "attribute_version": {"type": "string"},
         "raw_value": {"type": ["string", "null"]},
         "normalized_value": {"anyOf": [{"$ref": "#/$defs/decimal_string"}, {"type": "null"}]},
+        "value": {"type": ["object", "null"]},
         "unit": {"type": ["string", "null"]},
         "basis": {"$ref": "#/$defs/basis"},
         "product_state": {"type": "string"},

@@ -12,12 +12,23 @@ ROWS = [
      "description": "Fresh milk drink", "specifications": "12 bags"},
 ]
 
+def full_item(**kw):
+    item = {"attribute_id": "food.net_mass", "subject_id": "P1.PH:PRODUCT",
+            "subject_kind": "PRODUCT", "raw_value": "500g",
+            "normalized_value": "500", "unit": "g",
+            "basis": {"kind": "PER_PACKAGE", "quantity": "1", "unit": "package"},
+            "product_state": "UNKNOWN", "qualifier": "EXACT",
+            "assertion_kind": "SOURCE", "status": "ASSERTED",
+            "derivation_ref": None,
+            "evidence": {"source_field": "title", "quote": "500g"}}
+    item.update(kw)
+    return item
+
 class FakeProvider:
     def __init__(self, fail_times=0, payload=None):
         self.calls = []
         self.fail_times = fail_times
-        self.payload = payload if payload is not None else [
-            {"attribute_id": "food.net_mass", "raw_value": "500g"}]
+        self.payload = payload if payload is not None else [full_item()]
     def __call__(self, messages):
         self.calls.append(messages)
         if len(self.calls) > self.fail_times:
@@ -67,6 +78,25 @@ class TestArmsBC(unittest.TestCase):
     def test_no_ref_parameter(self):
         params = list(inspect.signature(run_arm).parameters)
         self.assertFalse(any("ref" in p for p in params))
+
+    def test_missing_contract_field_rejected(self):
+        item = full_item()
+        del item["basis"]
+        result = run_arm(self.snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
+        self.assertEqual(result["facts"], [])
+        self.assertEqual(result["rejected"][0]["reason"], "MISSING_CONTRACT_FIELD")
+
+    def test_wrong_field_evidence_rejected(self):
+        item = full_item(evidence={"source_field": "specifications", "quote": "500g"})
+        result = run_arm(self.snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="C"))
+        self.assertEqual(result["facts"], [])
+        self.assertEqual(result["rejected"][0]["reason"], "UNBOUND_RAW_VALUE")
+
+    def test_unknown_subject_rejected(self):
+        item = full_item(subject_id="P1.PH:NOPE")
+        result = run_arm(self.snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
+        self.assertEqual(result["facts"], [])
+        self.assertEqual(result["rejected"][0]["reason"], "SUBJECT_UNKNOWN")
 
     def test_demo_provider_empty_output_is_valid(self):
         result = run_arm(self.snap, self.attrs, DemoLocalProvider(), ArmConfig(arm="C"))

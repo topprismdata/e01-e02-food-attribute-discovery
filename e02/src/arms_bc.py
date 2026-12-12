@@ -4,8 +4,10 @@ import json
 import re
 
 try:
+    from contract_validator import validate_record
     from ontology import convert
 except ImportError:
+    from e02.src.contract_validator import validate_record
     from e02.src.ontology import convert
 
 IMPORT_RECORDED_TIME = "2026-12-12T00:00:00Z"
@@ -44,7 +46,7 @@ def build_messages(texts, attrs, view):
         view_data = attrs
     instruction = (
         "Extract food attribute facts from the product texts. "
-        "Reply with a JSON list of {attribute_id, raw_value} objects only."
+        "Reply with a JSON list of complete fact objects with fields: attribute_id, subject_id, subject_kind, raw_value, normalized_value, unit, basis, product_state, qualifier, assertion_kind, status, derivation_ref, evidence{source_field, quote}. No defaults will be filled for missing fields."
     )
     return [
         {"role": "system", "content": instruction + "\n" + json.dumps(view_data, sort_keys=True, ensure_ascii=False)},
@@ -98,32 +100,46 @@ def run_arm(snapshot, attrs, provider, config):
             break
         if parsed is None:
             continue
+        subject_index = {s["subject_id"]: s for s in snapshot.get("subjects", [])}
+        REQUIRED_MODEL_FIELDS = ("attribute_id", "subject_id", "subject_kind", "raw_value",
+                                 "normalized_value", "unit", "basis", "product_state",
+                                 "qualifier", "assertion_kind", "status",
+                                 "derivation_ref", "evidence")
         for item in parsed:
             if not isinstance(item, dict):
                 rejected.append({"product_id": pid, "reason": "ITEM_NOT_OBJECT"})
+                continue
+            missing = [f for f in REQUIRED_MODEL_FIELDS if f not in item]
+            if missing:
+                rejected.append({"product_id": pid, "reason": "MISSING_CONTRACT_FIELD", "missing": missing})
                 continue
             attr_id = item.get("attribute_id")
             raw_value = item.get("raw_value")
             if attr_id not in attrs:
                 rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNKNOWN_ATTRIBUTE"})
                 continue
-            if not isinstance(raw_value, str) or not raw_value:
-                rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "RAW_VALUE_INVALID"})
+            subj = subject_index.get(item.get("subject_id"))
+            if subj is None or subj.get("product_id") != pid:
+                rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "SUBJECT_UNKNOWN"})
                 continue
-            bound = None
-            for field in ("title", "description", "specifications"):
-                idx = texts[field].find(raw_value)
-                if idx >= 0:
-                    bound = (field, idx, idx + len(raw_value))
-                    break
-            if bound is None:
+            if subj.get("subject_kind") != item.get("subject_kind"):
+                rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "SUBJECT_KIND_MISMATCH"})
+                continue
+            ev_model = item.get("evidence") or {}
+            ev_field = ev_model.get("source_field")
+            ev_quote = ev_model.get("quote")
+            srec = by_field.get((pid, ev_field)) if ev_field else None
+            if srec is None or not isinstance(ev_quote, str) or not ev_quote or not isinstance(raw_value, str):
                 rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNBOUND_RAW_VALUE"})
                 continue
-            field, start, end = bound
-            srec = by_field[(pid, field)]
-            digest = hashlib.sha256(("%s|%s|%d|%d|%s" % (pid, field, start, end, raw_value)).encode("utf-8")).hexdigest()
+            qidx = srec["raw_text"].find(ev_quote)
+            if qidx < 0 or raw_value not in srec["raw_text"]:
+                rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNBOUND_RAW_VALUE"})
+                continue
+            start, end = qidx, qidx + len(ev_quote)
+            digest = hashlib.sha256(("%s|%s|%d|%d|%s" % (pid, ev_field, start, end, ev_quote)).encode("utf-8")).hexdigest()
             evid = "EV%s-%s" % (config.arm, digest[:12])
-            evidence.append({
+            ev_record = {
                 "schema_version": "e02-draft-0.1",
                 "created_version": config.model_id,
                 "recorded_time": IMPORT_RECORDED_TIME,
@@ -133,27 +149,13 @@ def run_arm(snapshot, attrs, provider, config):
                 "source_sha256": srec["sha256"],
                 "start": start,
                 "end": end,
-                "quote": raw_value,
+                "quote": ev_quote,
                 "context_refs": [],
                 "discovery_method": "arm_%s:%s" % (config.arm.lower(), config.model_id),
                 "source_group": "snapshot",
-            })
-            canonical = attrs[attr_id].get("canonical_unit")
-            dimension = attrs[attr_id].get("dimension")
-            normalized = None
-            reasons = []
-            nm = _NUM_RE.search(raw_value)
-            if attr_id == "food.net_count" and nm:
-                normalized = nm.group(1)
-            elif nm and nm.group(2) and canonical:
-                unit_norm = _UNIT_NORM.get(nm.group(2).lower(), nm.group(2))
-                conv, reason = convert(nm.group(1), unit_norm, canonical, dimension)
-                normalized = conv
-                if conv is None:
-                    reasons = [reason or "UNIT_UNKNOWN"]
-            else:
-                reasons = ["TEXT_VALUE_ONLY"]
-            facts.append({
+            }
+            status_value = item.get("status")
+            fact = {
                 "schema_version": "e02-draft-0.1",
                 "created_version": config.model_id,
                 "recorded_time": IMPORT_RECORDED_TIME,
@@ -161,25 +163,34 @@ def run_arm(snapshot, attrs, provider, config):
                 "fact_id": "F%s-%s" % (config.arm, hashlib.sha256(
                     ("%s|%s|%s" % (pid, attr_id, evid)).encode("utf-8")).hexdigest()[:16]),
                 "product_id": pid,
-                "subject_id": "%s:PRODUCT" % pid,
-                "subject_kind": "PRODUCT",
+                "subject_id": item.get("subject_id"),
+                "subject_kind": item.get("subject_kind"),
                 "attribute_id": attr_id,
                 "attribute_version": attrs[attr_id].get("version"),
                 "raw_value": raw_value,
-                "normalized_value": normalized,
-                "unit": canonical,
-                "basis": {"kind": "PER_PACKAGE", "quantity": "1", "unit": "package"},
-                "product_state": "UNKNOWN",
-                "qualifier": "EXACT",
-                "assertion_kind": "SOURCE",
+                "normalized_value": item.get("normalized_value"),
+                "unit": item.get("unit"),
+                "basis": item.get("basis"),
+                "product_state": item.get("product_state"),
+                "qualifier": item.get("qualifier"),
+                "assertion_kind": item.get("assertion_kind"),
                 "evidence_ids": [evid],
-                "derivation_ref": None,
+                "derivation_ref": item.get("derivation_ref"),
                 "source_assertor": config.arm,
                 "valid_time": None,
-                "status": "ASSERTED" if normalized is not None else "PARTIAL",
-                "unknown_reasons": reasons,
+                "status": status_value,
+                "unknown_reasons": item.get("unknown_reasons") or ([] if status_value == "ASSERTED" else ["MODEL_PARTIAL"]),
+                "value": item.get("value"),
                 "evidence_links": [{"evidence_id": evid, "relation": "SUPPORTS"}],
-            })
+            }
+            codes = validate_record(fact, "candidate_fact")
+            if codes:
+                rejected.append({"product_id": pid, "attribute_id": attr_id,
+                                 "reason": "T04_INVALID:" + ",".join(sorted(set(codes)))})
+                continue
+            evidence.append(ev_record)
+            facts.append(fact)
+
     facts.sort(key=lambda f: (f["product_id"], f["attribute_id"], f["fact_id"]))
     evidence.sort(key=lambda e: e["evidence_id"])
     return {

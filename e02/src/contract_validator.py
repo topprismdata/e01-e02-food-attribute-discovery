@@ -39,6 +39,7 @@ ENUMS = {
 OPTIONAL = {
     "source_record": {"source_uri"},
     "subject": {"parent_id"},
+    "candidate_fact": {"value"},
 }
 
 
@@ -115,6 +116,58 @@ def validate_record(record, kind):
             derr = check_decimal(nv)
             if derr:
                 errors.append(derr)
+        typed_complete = False
+        val = record.get("value")
+        if val is not None:
+            if not isinstance(val, dict) or "type" not in val:
+                errors.append("E_TYPE")
+            else:
+                t = val.get("type")
+                if t == "DECIMAL":
+                    derr = check_decimal(val.get("decimal"))
+                    if derr:
+                        errors.append(derr)
+                    else:
+                        typed_complete = True
+                        if nv is not None and Decimal(str(nv)) != Decimal(str(val.get("decimal"))):
+                            errors.append("E_CONDITIONAL")
+                elif t == "ENUM":
+                    if isinstance(val.get("canonical_id"), str) and val.get("canonical_id"):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                elif t == "BOOLEAN":
+                    if isinstance(val.get("value"), bool):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                elif t == "TEXT":
+                    if isinstance(val.get("text"), str) and val.get("text"):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                elif t == "ENTITY_REF":
+                    if val.get("entity_id") and val.get("entity_type"):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                elif t == "RANGE":
+                    lo_err = check_decimal(val.get("lower"))
+                    hi_err = check_decimal(val.get("upper"))
+                    if lo_err or hi_err:
+                        errors.append("E_DECIMAL")
+                    elif Decimal(str(val.get("upper"))) >= Decimal(str(val.get("lower"))):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                elif t == "SET":
+                    vals = val.get("values")
+                    if isinstance(vals, list) and vals and all(isinstance(x, str) and x for x in vals):
+                        typed_complete = True
+                    else:
+                        errors.append("E_CONDITIONAL")
+                else:
+                    errors.append("E_ENUM")
         ev_raw = record.get("evidence_ids")
         if not isinstance(ev_raw, list):
             errors.append("E_TYPE")
@@ -134,7 +187,7 @@ def validate_record(record, kind):
         if status == "ASSERTED":
             if not ev_ids:
                 errors.append("E_EVIDENCE_IDS")
-            if nv is None:
+            if nv is None and not typed_complete:
                 errors.append("E_CONDITIONAL")
         if status == "PARTIAL":
             if not ev_ids:

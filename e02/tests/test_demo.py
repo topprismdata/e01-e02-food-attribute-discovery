@@ -70,7 +70,10 @@ class TestDemoScoring(unittest.TestCase):
             facts_path = os.path.join(td, "facts.jsonl")
             expect = hashlib.sha256(open(facts_path, "rb").read()).hexdigest()
             self.assertEqual(man["outputs_sha256"]["facts.jsonl"], expect)
-            self.assertEqual(len(man["code_sha256"]), 7)
+            import glob as _glob
+            src_files = {os.path.basename(p) for p in _glob.glob(os.path.join(
+                os.path.dirname(__file__), "..", "src", "*.py"))}
+            self.assertEqual(set(man["code_sha256"].keys()), src_files)
 
     def test_demo_includes_executor_sealing(self):
         import tempfile

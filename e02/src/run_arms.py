@@ -65,12 +65,19 @@ def run_executor(snapshot, attrs, providers=None, out_dir=None, brand_lexicon=No
     return manifest
 
 
-def verify_sealed(manifest, out_dir):
-    for arm, info in manifest.get("arms", {}).items():
+def verify_sealed(manifest, out_dir, expected_arms=("A", "B", "C")):
+    arms = manifest.get("arms", {})
+    if set(arms.keys()) != set(expected_arms):
+        return False
+    for arm, info in arms.items():
         for kind in ("facts", "evidence"):
             path = os.path.join(out_dir, "arm_%s_%s.jsonl" % (arm.lower(), kind))
             if not os.path.exists(path):
                 return False
             if _sha256(path) != info.get(kind + "_sha256"):
+                return False
+            with open(path, encoding="utf-8") as fh:
+                count = sum(1 for line in fh if line.strip())
+            if count != info.get(kind):
                 return False
     return True

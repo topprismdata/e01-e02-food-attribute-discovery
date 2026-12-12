@@ -1,13 +1,14 @@
 """E02-F T10 deterministic evidence gate: binding + semantic checks (no model calls)."""
+import hashlib
 import re
 from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import DIMENSION_BY_UNIT
+    from ontology import DIMENSION_BY_UNIT, convert
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import DIMENSION_BY_UNIT
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert
 
 CLAIM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
                "food.lactose_claim", "food.dietary_claim"}
@@ -54,6 +55,8 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 reasons.append("PRODUCT_MISMATCH")
             if ev.get("source_sha256") != src["sha256"]:
                 reasons.append("SOURCE_SHA_MISMATCH")
+            if hashlib.sha256(src["raw_text"].encode("utf-8")).hexdigest() != src["sha256"]:
+                reasons.append("SOURCE_SHA_RECOMPUTE_MISMATCH")
             start, end = ev.get("start"), ev.get("end")
             span_ok = (isinstance(start, int) and not isinstance(start, bool)
                        and isinstance(end, int) and not isinstance(end, bool)
@@ -79,6 +82,26 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                         reasons.append("MILK_SOURCE_UNRESOLVED")
                 if attr in CLAIM_ATTRS and ("does not contain" in window or "不含" in window):
                     reasons.append("NEGATED_CLAIM")
+                if fact.get("normalized_value") is not None:
+                    _nm = re.search(r"(\d+(?:\.\d+)?)\s*([A-Za-z%]+)?", ev.get("quote") or "")
+                    if _nm is not None:
+                        _qn = Decimal(_nm.group(1))
+                        _qu_raw = _nm.group(2)
+                        _expected = None
+                        _mp = re.search(r"(\d+)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*([A-Za-z%]+)", ev.get("quote") or "")
+                        if _mp is not None:
+                            _qn = Decimal(_mp.group(1)) * Decimal(_mp.group(2))
+                            _qu_raw = _mp.group(3)
+                        if _qu_raw:
+                            _unit_norm = {"ml": "mL", "l": "L", "kj": "kJ"}.get(_qu_raw.lower(), _qu_raw)
+                            _dim = DIMENSION_BY_UNIT.get(_unit_norm)
+                            if _dim and fact.get("unit"):
+                                _conv, _r = convert(str(_qn), _unit_norm, fact["unit"], _dim)
+                                _expected = Decimal(_conv) if _conv is not None else None
+                        else:
+                            _expected = _qn
+                        if _expected is not None and _expected != Decimal(str(fact["normalized_value"])):
+                            reasons.append("VALUE_UNSUPPORTED")
         if subj_by_id is not None:
             subj = subj_by_id.get(fact.get("subject_id"))
             if subj is None:
@@ -107,7 +130,10 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
     groups = {}
     for f in kept:
         if f.get("status") == "ASSERTED" and f.get("normalized_value") is not None:
-            key = (f["product_id"], f["subject_id"], f["attribute_id"])
+            _b = f.get("basis") or {}
+            key = (f["product_id"], f["subject_id"], f["attribute_id"],
+                   _b.get("kind"), str(_b.get("quantity")), _b.get("unit"),
+                   f.get("product_state"))
             groups.setdefault(key, []).append(f)
     conflict_ids = set()
     for key, members in groups.items():

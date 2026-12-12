@@ -1,6 +1,7 @@
 """E02-F demo vertical: snapshot -> Arm A facts -> demo scoring vs REF-O."""
 import argparse
 import csv
+import glob
 import hashlib
 import json
 import os
@@ -20,8 +21,10 @@ except ImportError:  # package run as e02.src.demo
     from e02.src.evaluate import evaluate_facts
     from e02.src.stats_bootstrap import bootstrap_ci
 
-REFN_PATH = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE_PATH = r"D:/projects/e01/reference_normative_freeze.json"
+_SRC_DIR = os.path.dirname(os.path.abspath(__file__))
+_PROJECTS = os.path.dirname(os.path.dirname(_SRC_DIR))
+REFN_PATH = os.path.join(_PROJECTS, "e01", "reference_normative.jsonl")
+FREEZE_PATH = os.path.join(_PROJECTS, "e01", "reference_normative_freeze.json")
 
 
 def _scored_pairs(rows):
@@ -113,7 +116,7 @@ def _write_jsonl(path, records):
             fh.write(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n")
 
 
-KG_NODES_PATH = r"D:/projects/AutoPKG/data/lazada_autopkg_kg_nodes.csv"
+KG_NODES_PATH = os.path.join(_PROJECTS, "AutoPKG", "data", "lazada_autopkg_kg_nodes.csv")
 
 
 def _load_brand_lexicon(path):
@@ -158,6 +161,8 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
     }
     metrics["bootstrap"] = bootstrap_ci(_scored_pairs(facts), _scored_pairs(ref_rows))
     metrics["evaluate_asserted"] = evaluate_facts(gated, ref_rows, attrs)
+    metrics["brand_lexicon_size"] = len(lexicon) if lexicon else 0
+    metrics["brand_lexicon_missing"] = lexicon is None
     snapshot["snapshot_id"] = snapshot_id
     ex_manifest = run_executor(snapshot, attrs, out_dir=os.path.join(out_dir, "executor"),
                                brand_lexicon=lexicon)
@@ -260,7 +265,7 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
         return hashlib.sha256(open(path, "rb").read()).hexdigest()
 
     src_dir = os.path.dirname(os.path.abspath(__file__))
-    code_files = ["arm_a.py", "ontology.py", "gate.py", "ingest.py", "contract_validator.py", "stats_bootstrap.py", "run_arms.py"]
+    code_files = sorted(os.path.basename(p) for p in glob.glob(os.path.join(src_dir, "*.py")))
     input_hashes = {}
     for name in ("products.jsonl", "source_records.jsonl", "subjects.jsonl",
                  "evidence.jsonl", "snapshot_manifest.json"):
@@ -295,9 +300,9 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="E02-F demo vertical runner")
-    ap.add_argument("--snapshot-dir", default=r"D:/projects/e02/reports/snapshot_cohort80")
-    ap.add_argument("--ref-evidence", default=r"D:/projects/e01/reference_observable_evidence_final.jsonl")
-    ap.add_argument("--out-dir", default=r"D:/projects/e02/reports/demo")
+    ap.add_argument("--snapshot-dir", default=os.path.join(_PROJECTS, "e02", "reports", "snapshot_cohort80"))
+    ap.add_argument("--ref-evidence", default=os.path.join(_PROJECTS, "e01", "reference_observable_evidence_final.jsonl"))
+    ap.add_argument("--out-dir", default=os.path.join(_PROJECTS, "e02", "reports", "demo"))
     args = ap.parse_args(argv)
     run_demo(args.snapshot_dir, args.ref_evidence, args.out_dir)
     return 0

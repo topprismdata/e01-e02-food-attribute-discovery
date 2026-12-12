@@ -1,0 +1,9 @@
+{
+ "dev": [],
+ "eval": [],
+ "excluded_contaminated": [],
+ "families": {},
+ "policy_version": "e02-cohort-v2",
+ "seed": 20261212,
+ "stress": []
+}

@@ -43,5 +43,21 @@ class TestExecutor(unittest.TestCase):
             self.assertEqual(m1["arms"]["A"]["facts_sha256"], m2["arms"]["A"]["facts_sha256"])
             self.assertEqual(m1["arms"]["B"]["facts_sha256"], m2["arms"]["B"]["facts_sha256"])
 
+    def test_verify_sealed_rejects_empty_arms(self):
+        with tempfile.TemporaryDirectory() as td:
+            self.assertFalse(verify_sealed({"arms": {}}, td))
+
+    def test_verify_sealed_rejects_missing_arm(self):
+        with tempfile.TemporaryDirectory() as td:
+            manifest = run_executor(self.snap, self.attrs, out_dir=td)
+            partial = {"arms": {"A": manifest["arms"]["A"]}}
+            self.assertFalse(verify_sealed(partial, td))
+
+    def test_verify_sealed_rejects_count_tamper(self):
+        with tempfile.TemporaryDirectory() as td:
+            manifest = run_executor(self.snap, self.attrs, out_dir=td)
+            manifest["arms"]["A"]["facts"] = manifest["arms"]["A"]["facts"] + 1
+            self.assertFalse(verify_sealed(manifest, td))
+
 if __name__ == "__main__":
     unittest.main()

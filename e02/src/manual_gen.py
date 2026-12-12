@@ -31,7 +31,7 @@ def build_manual(metrics, out_path):
     if boot:
         for _k in ("precision_ci", "recall_ci", "f1_ci"):
             if _k in boot:
-                boot[_k] = [round(float(v), 3) for v in boot[_k]]
+                boot[_k] = [round(float(v), 3) if v is not None else None for v in boot[_k]]
     executor = metrics.get("executor", {})
     per_attr = metrics.get("per_attribute", {})
     attr_rows = [
