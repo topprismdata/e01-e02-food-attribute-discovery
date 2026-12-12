@@ -21,7 +21,7 @@ def _sha256(path):
 def _write_jsonl(path, records):
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         for rec in records:
-            fh.write(json.dumps(rec, sort_keys=True, ensure_ascii=False) + "\n")
+            fh.write(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n")
 
 
 def run_executor(snapshot, attrs, providers=None, out_dir=None, brand_lexicon=None):

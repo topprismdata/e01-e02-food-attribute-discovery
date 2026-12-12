@@ -32,5 +32,10 @@ class TestConvert(unittest.TestCase):
         value, reason = convert("100", "kJ", "kcal", "energy")
         self.assertEqual(Decimal(value), expected)
 
+    def test_large_energy_returns_reason_not_raise(self):
+        value, reason = convert("1e30", "kJ", "kcal", "energy")
+        self.assertIsNone(value)
+        self.assertTrue(reason)
+
 if __name__ == "__main__":
     unittest.main()

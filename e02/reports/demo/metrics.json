@@ -293,7 +293,7 @@
  "pred_pairs": 352,
  "recall": 0.7594202898550725,
  "ruleset_version": "arm-a-rules-v1",
- "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827",
+ "snapshot_id": "84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff",
  "tp": 262,
  "value_f1": 0.3845050215208034,
  "value_precision": 0.3806818181818182,

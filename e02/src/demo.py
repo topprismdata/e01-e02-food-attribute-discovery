@@ -110,7 +110,7 @@ def _load_jsonl(path):
 def _write_jsonl(path, records):
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         for rec in records:
-            fh.write(json.dumps(rec, sort_keys=True, ensure_ascii=False) + "\n")
+            fh.write(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n")
 
 
 KG_NODES_PATH = r"D:/projects/AutoPKG/data/lazada_autopkg_kg_nodes.csv"

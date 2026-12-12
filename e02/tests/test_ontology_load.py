@@ -54,5 +54,23 @@ class TestLoadOntology(unittest.TestCase):
             ont.DIMENSION_BY_UNIT["g"] = old
         self.assertNotEqual(before, after)
 
+    def test_missing_target_version_rejected(self):
+        import hashlib
+        rows = [json.loads(l) for l in open(REFN, encoding="utf-8") if l.strip()]
+        for r in rows:
+            if r["attribute_id"] == "food.net_content":
+                r.pop("reference_version", None)
+        with tempfile.TemporaryDirectory() as td:
+            bad = os.path.join(td, "refn.jsonl")
+            with open(bad, "w", encoding="utf-8") as fh:
+                for r in rows:
+                    fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+            sha = hashlib.sha256(open(bad, "rb").read()).hexdigest()
+            freeze = os.path.join(td, "freeze.json")
+            with open(freeze, "w", encoding="utf-8") as fh:
+                json.dump({"sha256": sha, "entries": len(rows), "expert_review": "PENDING"}, fh)
+            with self.assertRaises(ValueError):
+                load_ontology(bad, freeze)
+
 if __name__ == "__main__":
     unittest.main()

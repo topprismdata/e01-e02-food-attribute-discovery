@@ -222,7 +222,7 @@ def validate_batch(records, kind, graph_checker=None):
         ref_state = "FAIL" if ref_codes else "PASS"
         graph_state = "FAIL" if graph_codes else "PASS"
         not_checked = []
-        combined = list(ref_codes) + list(graph_codes)
+        combined = list(dict.fromkeys(list(ref_codes) + list(graph_codes)))
         if combined:
             errors.append({"index": None, "codes": combined})
     return {"errors": errors, "not_checked": not_checked, "total": len(records),

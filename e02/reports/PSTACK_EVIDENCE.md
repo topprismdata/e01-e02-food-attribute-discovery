@@ -30,3 +30,14 @@ compile: PASS / unittest e02: PASS (Ran 139) / demo determinism: PASS / e01 sha2
 - 工具层尖括号截断问题未根治：靠 verify_all 的 compile 检查兜底，不靠自觉。
 - 平台：仅本机 Windows + Python 3.14 验证；bootstrap 单种子（20261212）单运行，与基线对比依赖存档 metrics.json。
 - 规模：仅 cohort 80；全量 36927 商品的快照与演示未跑。
+- 工具层尖括号截断未根治（见 D3），靠 compile 门禁兜底。
+
+## 4. 冻结批次（终审 Minor 转自动检查）
+
+- convert 大值能量量化溢出：InvalidOperation 改返回 VALUE_INVALID（test_large_energy_returns_reason_not_raise 先红后绿）。
+- load_ontology 目标版本缺失：父关系与语义约束目标版本为空即拒绝（test_missing_target_version_rejected 先红后绿）。
+- validate_batch checker 错误码重复：dict.fromkeys 去重保序（test_validate_batch_dedupes_checker_codes）。
+- 证据编号平局：排序键补 span_end/quote/split（test_evidence_numbering_tiebreakers）；注意此修复使 evidence 编号重排，snapshot_id 由 85c4b6bd 变为 84f88137，计数不变（80/240/80/351）。
+- 别名隔离：build_snapshot 对 extra/candidate/evidence 做 deepcopy（test_snapshot_alias_isolation）。
+- 输出哈希暴露：snapshot 返回 outputs_sha256 且 CLI 清单落盘；三处 JSONL 写入统一 canonical 分隔符。
+- 硬编码快照前缀断言改为动态读取清单（防 D4 复发）。

@@ -1,5 +1,6 @@
 """E02-F T05 deterministic ingest: snapshot builder and subject graph."""
 import argparse
+import copy
 import csv
 import hashlib
 import json
@@ -52,8 +53,8 @@ def build_snapshot(rows, subjects_extra=None, evidence_records=None,
     source_records = []
     products = []
     subjects = []
-    evidence = sorted(evidence_records or [],
-                        key=lambda e: str(e.get("evidence_id") or ""))
+    evidence = [copy.deepcopy(e) for e in sorted(evidence_records or [],
+                        key=lambda e: str(e.get("evidence_id") or ""))]
     for row in ordered:
         pid = str(row.get("product_id") or "")
         source_ids = []
@@ -82,7 +83,7 @@ def build_snapshot(rows, subjects_extra=None, evidence_records=None,
             "identity_evidence_ids": [],
         })
     for extra in subjects_extra or []:
-        subjects.append(dict(extra))
+        subjects.append(copy.deepcopy(extra))
     subjects.sort(key=lambda s: str(s.get("subject_id") or ""))
     record_sets = {
         "products": products,
@@ -116,7 +117,8 @@ def build_snapshot(rows, subjects_extra=None, evidence_records=None,
         "subjects": subjects,
         "evidence": evidence,
         "field_inventory": field_inventory,
-        "candidate_subjects_isolated": [dict(s) for s in (candidate_subjects or [])],
+        "candidate_subjects_isolated": [copy.deepcopy(s) for s in (candidate_subjects or [])],
+        "outputs_sha256": output_hashes,
     }
 
 
@@ -291,6 +293,9 @@ def build_evidence_records(rows, product_ids, source_records=None):
     kept.sort(key=lambda r: (str(r.get("product_id") or ""),
                              str(r.get("source_field") or ""),
                              r.get("span_start") or 0,
+                             r.get("span_end") or 0,
+                             str(r.get("source_span") or ""),
+                             str(r.get("split") or ""),
                              str(r.get("attribute_id") or "")))
     out = []
     for i, r in enumerate(kept, 1):
@@ -320,7 +325,7 @@ def build_evidence_records(rows, product_ids, source_records=None):
 def _write_jsonl(path, records):
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         for rec in records:
-            fh.write(json.dumps(rec, sort_keys=True, ensure_ascii=False) + "\n")
+            fh.write(json.dumps(rec, sort_keys=True, separators=(",", ":"), ensure_ascii=False) + "\n")
 
 
 def main(argv=None):

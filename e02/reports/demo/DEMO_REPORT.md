@@ -2,7 +2,7 @@
 
 Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). Demo scoring compares Arm A rule facts against E01 REF-O at (product, attribute) pair level.
 
-- snapshot_id: 85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827
+- snapshot_id: 84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff
 - ruleset: arm-a-rules-v1
 - facts: 415 (partial: 350)
 - gate: kept 415 rejected 0 (gated P=0.7443 R=0.7594 F1=0.7518)

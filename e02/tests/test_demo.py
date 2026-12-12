@@ -54,7 +54,10 @@ class TestDemoScoring(unittest.TestCase):
                      r"D:/projects/e01/reference_observable_evidence_final.jsonl", td)
             page = open(os.path.join(td, "index.html"), encoding="utf-8").read()
             self.assertIn("DEV_NOT_FORMAL", page)
-            self.assertIn("85c4b6bd", page)
+            import json as _j
+            snap_id = _j.load(open(r"D:/projects/e02/reports/snapshot_cohort80/snapshot_manifest.json",
+                                   encoding="utf-8"))["snapshot_id"]
+            self.assertIn(snap_id[:8], page)
 
     def test_run_manifest_hashes_outputs(self):
         import hashlib, json, tempfile

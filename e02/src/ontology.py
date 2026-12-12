@@ -56,6 +56,8 @@ def load_ontology(refn_path, freeze_path):
     for child, parent in PARENT_MAP.items():
         if child not in attributes or parent not in attributes:
             raise ValueError("parent relation target missing: %s -> %s" % (child, parent))
+        if not attributes[child].get("reference_version") or not attributes[parent].get("reference_version"):
+            raise ValueError("parent relation version missing: %s -> %s" % (child, parent))
     for aid in attributes:
         seen = set()
         cur = aid
@@ -69,6 +71,8 @@ def load_ontology(refn_path, freeze_path):
         for target_id in entry.get("not_equivalent_to") or []:
             if target_id not in attributes:
                 raise ValueError("semantic constraint target missing: %s" % target_id)
+            if not attributes[target_id].get("reference_version"):
+                raise ValueError("semantic constraint target version missing: %s" % target_id)
             semantic_constraints.append({
                 "kind": "NOT_EQUIVALENT",
                 "source_attribute_id": entry["attribute_id"],
@@ -190,7 +194,10 @@ def convert(value, from_unit, to_unit, dimension):
             return None, "COUNT_NOT_POSITIVE_INT"
     result = dec * table[from_unit] / table[to_unit]
     if dimension == "energy":
-        result = result.quantize(QUANTUM, rounding=ROUND_HALF_EVEN)
+        try:
+            result = result.quantize(QUANTUM, rounding=ROUND_HALF_EVEN)
+        except InvalidOperation:
+            return None, "VALUE_INVALID"
     return _norm_decimal(result), None
 
 
