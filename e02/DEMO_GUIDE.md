@@ -12,9 +12,9 @@ flowchart LR
     C --> E[T08 Arm B/C 适配器 本地 stub]
     D --> F[T09 执行器封存]
     E --> F
-    F --> G[T10-lite 证据门禁回验]
-    G --> H[T11-lite 配对+值层评分]
-    H --> I[T12-lite Bootstrap 区间]
+    F --> G[T10 确定性证据门禁 三态裁决]
+    G --> H[T11 独立评分 事实级最大匹配]
+    H --> I[T12 Bootstrap 区间 1000次]
     I --> J[演示报告 MD/HTML + 运行清单]
 ```
 
@@ -39,15 +39,16 @@ python3 -m unittest discover -s e02/tests
 
 ## 当前演示指标（cohort80，Arm A 规则基线）
 
-- 配对层：TP=100 pred=130 gold=345，P=0.7692 R=0.2899 F1=0.4211
-- 值层：value TP=87，P=0.6692 R=0.2522 F1=0.3663
-- Bootstrap 95% CI：P [0.695, 0.837]，R [0.238, 0.348]，F1 [0.361, 0.485]
-- 门禁：138 kept / 0 rejected；三臂封存 sealed_ok=true
+- 配对层：TP=262 pred=352 gold=345，P=0.7443 R=0.7594 F1=0.7518
+- 值层：value TP=134，P=0.3807 R=0.3884 F1=0.3845
+- Bootstrap 95% CI：P [0.698, 0.789]，R [0.698, 0.818]，F1 [0.710, 0.790]
+- 门禁三态：PUBLISH 242 / REVIEW 173 / BLOCK 0；完整事实评分 TP=119 pred=242 gold_units=350，P=0.4917 R=0.3400 F1=0.4020；三臂封存 sealed_ok=true
+- 品牌词典：12810 条，sha256=f8af1ba9…（完整哈希见 metrics.json 的 `brand_lexicon_sha256`）
 
 ## 已知差距（演示口径）
 
-- Arm A 无品牌规则（品牌金标 67，recall 0）；flavor/包装/体积类覆盖低，属词典下一轮扩展点
-- B/C 臂当前为本地 stub 提供方；真实模型接线需 T02 另行授权（默认真实原文不外发）
+- 品牌经 KG 词典连接（12810 条，哈希钉住，缺失时 metrics 显式标记）；flavor/包装/体积类为已知弱项
+- B/C 适配器已要求完整事实契约（主体图可见、证据 occurrence 绑定、T04 校验）；演示提供方仍为本地 stub，真实模型接线需 T02 另行授权（默认真实原文不外发）
 - REF-F 独立参考（T13–T16）与正式四组对照（T17–T19）未启动，依赖 WP08 关闭与数据授权
 
 ## 不变性

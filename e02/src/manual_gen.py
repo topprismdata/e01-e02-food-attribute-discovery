@@ -90,13 +90,23 @@ def build_manual(metrics, out_path):
         ["执行器独立运行", "e02/reports/executor_demo/（三臂封存）"],
     ]))
     parts.append(_tag("h2", "5. 当前演示指标"))
+    _tiers = gate.get("tiers", {})
+    _ev = metrics.get("evaluate_asserted", {})
     parts.append(_tag("p", "配对层 TP=%s pred=%s gold=%s P=%.4f R=%.4f F1=%.4f；"
-                      "值层 TP=%s P=%.4f R=%.4f F1=%.4f；门禁 kept=%s rejected=%s。" % (
+                      "值层 TP=%s P=%.4f R=%.4f F1=%.4f；"
+                      "门禁三态 PUBLISH=%s REVIEW=%s BLOCK=%s；"
+                      "完整事实（ASSERTED）TP=%s pred=%s gold_units=%s P=%.4f R=%.4f F1=%.4f；"
+                      "品牌词典 %s 条（sha256=%s，缺失=%s）。" % (
         metrics.get("tp"), metrics.get("pred_pairs"), metrics.get("gold_pairs"),
         metrics.get("precision", 0), metrics.get("recall", 0), metrics.get("f1", 0),
         metrics.get("value_tp"), metrics.get("value_precision", 0),
         metrics.get("value_recall", 0), metrics.get("value_f1", 0),
-        gate.get("kept"), gate.get("rejected"))))
+        _tiers.get("publish"), _tiers.get("review"), _tiers.get("block"),
+        _ev.get("tp"), _ev.get("asserted_pred"), _ev.get("gold_units"),
+        _ev.get("precision", 0), _ev.get("recall", 0), _ev.get("f1", 0),
+        metrics.get("brand_lexicon_size"),
+        (metrics.get("brand_lexicon_sha256") or "无")[:16] + ("…" if metrics.get("brand_lexicon_sha256") else ""),
+        metrics.get("brand_lexicon_missing"))))
     if boot:
         parts.append(_tag("p", "Bootstrap 95%% CI（1000 次商品聚类重抽样，种子 %s）：P [%s, %s]，R [%s, %s]，F1 [%s, %s]。" % (
             boot.get("seed"), boot.get("precision_ci", [0, 0])[0], boot.get("precision_ci", [0, 0])[1],
@@ -106,7 +116,7 @@ def build_manual(metrics, out_path):
     parts.append(_tag("h2", "6. 边界与已知差距"))
     for item in [
         "正式评价 HOLD：须 REF-N 具名专家结论（42 条工单）+ 负责人签核后，按 WP08 手册收口至 8/8。",
-        "B/C 臂当前为本地 stub 提供方；真实模型接线须另行授权（T02 本地默认：真实原文不外发）。",
+        "B/C 适配器已要求完整事实契约（主体图可见、证据绑定、T04 校验）并逐字节封存原始响应；演示提供方仍为本地 stub，真实模型接线须另行授权（T02 本地默认：真实原文不外发）。",
         "Arm A 已知弱项：net_count 精确率低、preparation_method 召回低；品牌依赖 KG 词表连接。",
         "演示评分金标为 E01 REF-O（负责人确认版），非独立 REF-F（T13–T16 未启动）。",
         "全部输出确定性可复现：同输入同快照哈希，逐件 SHA 封存可验篡改，E01 冻结字节只读。",

@@ -205,8 +205,9 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
         "- snapshot_id: %s" % snapshot_id,
         "- ruleset: %s" % log["ruleset_version"],
         "- facts: %d (partial: %d)" % (log["total_facts"], log["partial_count"]),
-        "- gate: kept %d rejected %d (gated P=%.4f R=%.4f F1=%.4f)" % (
-            metrics["gate"]["kept"], metrics["gate"]["rejected"],
+        "- gate tiers: publish %d review %d block %d (gated P=%.4f R=%.4f F1=%.4f)" % (
+            metrics["gate"]["tiers"]["publish"], metrics["gate"]["tiers"]["review"],
+            metrics["gate"]["tiers"]["block"],
             metrics["gate"]["gated_precision"], metrics["gate"]["gated_recall"],
             metrics["gate"]["gated_f1"]),
         "- TP=%d pred_pairs=%d gold_pairs=%d" % (metrics["tp"], metrics["pred_pairs"], metrics["gold_pairs"]),
@@ -306,7 +307,9 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
                       "DEMO_REPORT.md", "index.html")
         },
         "counts": {"facts": len(facts), "evidence": len(evidence),
-                   "gated": metrics["gate"]["kept"], "rejected": metrics["gate"]["rejected"]},
+                   "publish": metrics["gate"]["tiers"]["publish"],
+                   "review": metrics["gate"]["tiers"]["review"],
+                   "block": metrics["gate"]["tiers"]["block"]},
     }
     with open(os.path.join(out_dir, "run_manifest.json"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(manifest_doc, sort_keys=True, ensure_ascii=False, indent=1) + "\n")

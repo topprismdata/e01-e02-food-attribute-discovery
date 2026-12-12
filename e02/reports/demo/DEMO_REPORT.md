@@ -5,7 +5,7 @@ Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). De
 - snapshot_id: 84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff
 - ruleset: arm-a-rules-v1
 - facts: 415 (partial: 172)
-- gate: kept 242 rejected 0 (gated P=0.8134 R=0.4928 F1=0.6137)
+- gate tiers: publish 242 review 173 block 0 (gated P=0.8134 R=0.4928 F1=0.6137)
 - TP=262 pred_pairs=352 gold_pairs=345
 - precision=0.7443 recall=0.7594 F1=0.7518
 - value-level: TP=134 P=0.3807 R=0.3884 F1=0.3845
