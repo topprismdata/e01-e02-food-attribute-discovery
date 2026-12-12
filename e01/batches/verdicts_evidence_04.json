@@ -1,0 +1,252 @@
+{
+ "1": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Oatmeal明确标识燕麦粮食类型，但不证明具体燕麦品种或含量。"
+ },
+ "2": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Brown Rice明确支持大米粮食类型，其中Brown属于加工特征，应与粮食种类区分。"
+ },
+ "3": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Vanilla Mug Cake Ingredients后列出具体成分及对应营养信息，当前上下文支持商品配料表，正式证据应包含完整列表。"
+ },
+ "4": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Thành phần后主要列出有机酸、维生素及酶等组成成分，无法可靠确认其为商品实际投料配料表。"
+ },
+ "5": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Ingredients标签后明确列出糖、棕榈仁脂、可可粉等商品配料，应保留完整列表。"
+ },
+ "6": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确列出椰奶、麦芽糊精及酪蛋白酸钠，属于当前椰奶粉商品配料表。"
+ },
+ "7": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Thành phần后明确列出巴氏杀菌乳、乳脂奶油、盐及稳定剂等商品配料。"
+ },
+ "8": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Ingredient标签后明确列出蔗糖、有机橙子、果胶及柠檬酸等商品配料。"
+ },
+ "9": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Ingredients明确列出有机乳和有机糖，属于当前炼乳商品配料表。"
+ },
+ "10": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Thành phần明确列出奶粉、糖、纯净水及维生素，应与后续营养信息分开截取。"
+ },
+ "11": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Made from 100% Fresh Coconut明确突出新鲜椰子为关键原料，应扩展至完整声明，不据此认定成品椰子含量为100%。"
+ },
+ "12": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.dietary_claim",
+  "reason": "100% nguồn gốc thực vật表示百分百植物来源，支持植物基饮食声明，但未指明具体关键成分。"
+ },
+ "13": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.milk_ingredient",
+  "reason": "100% từ sữa明确声明商品以乳为原料，适用更具体的乳成分子属性，应补全原文片段，不重复计分。"
+ },
+ "14": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "100% natural仅为天然属性宣传，不是具体成分名称；相邻made with organic tomatoes可另行提取为关键成分证据。"
+ },
+ "15": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "100% Pure Turmeric Tea完整语境明确突出姜黄原料，应扩展片段至Turmeric，不据此独立验证纯度。"
+ },
+ "16": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "100% natural juices属于泛化天然果汁宣传，未明确声明当前商品的具体关键成分。"
+ },
+ "17": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "100% AUTHENTIC描述商家所售韩国商品的真实性，不涉及当前方便面的实际成分。"
+ },
+ "18": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Di buat dari及100%gula asli明确突出使用真正的糖作为原料，不证明糖占成品质量的100%。"
+ },
+ "19": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "không lactose明确声明不含乳糖，仅支持定性乳糖声明，不证明定量乳糖含量。"
+ },
+ "20": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Coconut Milk为植物来源椰奶，不属于牛奶成分；同一配料表中的Sodium Caseinate可另行作为乳成分证据。"
+ },
+ "21": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Soy milk为植物来源豆奶，不能作为牛奶或乳源成分证据。"
+ },
+ "22": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Ingredients: Organic Milk明确将有机乳列为商品实际配料，支持乳成分属性。"
+ },
+ "23": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Made With Fresh Milk明确声明商品使用鲜乳原料，应补全声明片段，不据此推断定量乳成分含量。"
+ },
+ "24": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "4x23.5g明确声明每件谷物棒质量23.5g及组合数量，应保留完整包装层级，归入净质量子属性。"
+ },
+ "25": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "标题1kg为面包糠商品标示质量，适用净质量子属性，不重复计入Net Content。"
+ },
+ "26": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "330ML明确为康普茶商品标示容量，适用净体积子属性。"
+ },
+ "27": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "300g为奶酪商品标示质量，适用净质量子属性，但不能据此推断沥干重量。"
+ },
+ "28": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "220ml明确为每袋牛奶的标示容量，48袋为外层组合数量，应保留单件与整箱层级区别。"
+ },
+ "29": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "220g为当前巧克力商品标示质量，适用净质量子属性。"
+ },
+ "30": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "Net content: 500g明确声明商品净质量，适用净质量子属性。"
+ },
+ "31": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "1L为燕麦奶商品标示容量，适用净体积子属性。"
+ },
+ "32": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "580g为烧烤调味酱商品标示质量，适用净质量子属性，不应换算为体积。"
+ },
+ "33": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "600ML为味醂商品标示容量，适用净体积子属性。"
+ },
+ "34": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "680g明确标示意大利面酱商品质量，与标题24oz并列，应归入净质量子属性。"
+ },
+ "35": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "361g为草莓果酱商品标示质量，适用净质量子属性。"
+ },
+ "36": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "Chai 450G明确表示每瓶辣椒酱标示质量450g，应保留两瓶组合的包装层级。"
+ },
+ "37": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "300ml为杏仁奶商品标示容量，适用净体积子属性。"
+ },
+ "38": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "2KG为大米商品标示质量，适用净质量子属性。"
+ },
+ "39": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "Net Weight: 2g x 30 tea bags明确声明每袋茶净质量2g，应保留完整规格；30袋可另行登记净数量。"
+ },
+ "40": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "180Ml为芒果酸奶饮料商品标示容量，适用净体积子属性。"
+ },
+ "41": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "Total net content=[720g]明确声明商品总净质量，应归入净质量子属性。"
+ },
+ "42": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "525g为谷物早餐商品标示质量，适用净质量子属性。"
+ },
+ "43": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "3L为橙子胡萝卜饮料商品标示容量，适用净体积子属性。"
+ },
+ "44": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "1L为巧克力牛奶商品标示容量，适用净体积子属性。"
+ },
+ "45": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "10PCS仅明确SIZE销售规格数量，无法区分内容物净数量与独立包装数量，不宜直接计入净含量。"
+ },
+ "46": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_count",
+  "reason": "Lollipop Size明确列出10件、2件及6件食品数量选项，支持商品净数量属性，应保留变体范围。"
+ },
+ "47": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "标题800 g明确声明袋装美禄商品标示质量，适用净质量子属性；与其他字段的重量差异应另行核查。"
+ },
+ "48": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Unit: 1 pcs描述单个销售包装单位，不证明包装内实际食品净数量，也不属于净质量或净体积。"
+ },
+ "49": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "净重明确声明米果商品净质量280g，适用净质量子属性。"
+ },
+ "50": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "397g为有机炼乳商品标示质量，适用净质量子属性，不重复计入结构性父属性。"
+ }
+}

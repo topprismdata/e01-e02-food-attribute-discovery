@@ -1,0 +1,38 @@
+{
+ "counts": {
+  "evidence": 351,
+  "products": 80,
+  "source_records": 240,
+  "subjects": 80
+ },
+ "field_inventory": [
+  "product_id",
+  "product_name",
+  "highlight",
+  "description",
+  "specifications",
+  "images",
+  "description_images"
+ ],
+ "field_policy": {
+  "excluded_source_columns": [
+   "highlight",
+   "images",
+   "description_images"
+  ],
+  "included_source_columns": [
+   "product_name",
+   "description",
+   "specifications"
+  ],
+  "note": "excluded columns retained in inventory only; not imported as source_records (media/highlight fields outside T04 source_field enum)"
+ },
+ "file_hashes": {
+  "lazada_autopkg_product_data_file_path.csv": "67301cb78c7f1b3b77855d5c067af84b678f4a620ec2e9d907bd24fce8b1ff40",
+  "reference_observable_evidence_final.jsonl": "ea8272837e24512924b4b7e6d3c75e75945413892d4389b05bc96af496072ed3"
+ },
+ "graph_errors": [],
+ "manifest_sha256": "2238d0a92f3677380e34cc36f3b9e09c019d82d346eb37b9edfe49c9c2c713ac",
+ "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827",
+ "verify_mismatches": []
+}

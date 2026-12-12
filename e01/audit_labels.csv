@@ -1,0 +1,401 @@
+product_id,stratum,human_state,second_state,adjudicated_state,annotator_id,second_annotator_id,minutes,note
+3113795989.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为腌料及酱料组合 | BBQ Marinade + Peanut Sauce + Atchara
+3297485236.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为瓶装蜜桃乌龙茶饮料 | Chapi Peach Oolong Tea (500mL)
+3164963505.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,糙米属于粮食主食类 | Brown Rice 25kg
+2020550119.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为火锅蘸料及调味酱 | Spicy Hot Pot Dipping Sauce
+2409900724.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为烧烤调味酱 | HADAY Barbecue Sauce 230ml
+8692368063.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为原味茶饮料 | Tehbotol Sosro Minuman Teh Original
+5026836620.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,紫米夹心面包属于加工主食 | Purple Rice Bread
+8631732086.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为瓶装非酒精饮料 | MINUMAN BOTOL POCARI SWEAT
+591614682.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,标题明确描述香辣食品酱料 | Spicy Chinese food Sauce
+8226736437.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为瓶装抹茶拿铁饮料 | 2 Botol MaxTea Matcha Latte (200ml)
+8699336984.ID,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,婴儿配方食品是否纳入乳制品边界待定 | Formula Bayi Usia 6-12 Bulan
+1164462684.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为玉米面条加工食品 | Organic Corn Baby Misua Noodle 200gr
+1901518672.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确描述为加工肉类休闲零食 | Lạp Xưởng Đồ Ăn Vặt
+2234553428.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,酸辣罗望子糖属于休闲糖果 | Kẹo me cay 500g
+3723382031.PH,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,儿童配方奶粉与普通乳制品边界待定 | Nido 5+ 2kg (5yrs and up)
+4760110433.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为柠檬青柠碳酸软饮料 | 7-Up Lemon Lime Soft Drink 1.5L
+2917332103.TH,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,明确为食用油但五类是否涵盖食用油待定 | น้ำมันประกอบอาหาร
+5071284435.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,罐装茶叶属于非酒精饮料冲泡产品 | Xianqing Super Yunwu Tea 125g can
+3808478978.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为甜辣调味酱 | Sweet Sili Sauce (Sweet Chili)
+3209571404.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,膨化米属于加工谷物食品 | Indian Style Puffed Rice 150 Gm
+767944585.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为面条类主食 | Mie Medan GOMAK / Mie Lidi Kuning 1kg
+2014881260.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,水磨糯米粉属于加工粮食制品 | Water Mill Glutinous Rice Flour 500g
+519728036.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,袋泡茶属于非酒精饮料冲泡产品 | LIPTON TEA BAG
+4464408698.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为烹饪及蘸食用酱油 | Authentic Flavor Soy Sauce 1.3L
+6225978841.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为松露调味酱 | Salsa Tartufata Truffle Sauce 250gr
+505706982.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,干制意大利面属于加工主食 | เส้นสปาเกตตี้ N7 อบแห้ง 400 กรัม
+893468362.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,香辣调味杏仁属于休闲食品 | Hot & Spicy Almond 210
+3092635676.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为燕麦谷物冲调饮品 | Quaker Original Oat Cereal Drink 29g
+3470526766.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,切片切达奶酪属于乳制品 | Cheddar Cheese Natural Slices 200G
+3341264816.MY,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,儿童增重奶制品与营养补充剂边界存疑 | Baby Milk Increases Weight & Appetite
+7532702872.ID,llm_kept,UNCERTAIN,INCLUDE,EXCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,羊奶粉带疾病缓解宣称，产品定位存疑 | Susu Kambing Etawaku Platinum
+1980278684.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为袋装大米主食 | BERAS SUPER IMPORT - 10KG
+1957010700.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为伍斯特调味酱 | Worcestershire Sauce Halal
+955138109.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,咖啡胶囊属于饮料冲泡产品 | Arissto Italian Premium Coffee Capsule
+6743698132.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为食用竹芋粉加工主食原料 | Tepung Garut organik / Angkrik 250gram
+8719974853.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为奶酪风味休闲零食 | Oishi Snack Rinbee Keju 60 gr
+2563910419.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多种休闲零食组合礼盒 | Hezi Premium Snack Box
+1704548272.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为菜脯蒸鱼调味酱 | 菜脯蒸鱼酱 150g
+3506913065.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为原味酸奶乳制品 | Bifidus Plain Yogurt 125G
+8361984199.ID,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,橄榄油具体用途及目标品类归属待定 | EXTRA VIRGIN OLIVE OIL
+2231397486.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为奶油奶酪乳制品 | cream cheese Zelachi 200g
+2329884147.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,挂耳咖啡属于饮料冲泡产品 | Rainforest (10g x 10 drip bags)
+8261768867.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为添加蜂蜜的苹果醋调味食品 | Apple Cider Vinegar With Honey 500 ml
+7744968020.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为巧克力味燕麦植物饮料 | Oat Milk Chocolate 200ml (12 Pcs)
+2972170789.MY,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,无法确定销售番茄酱还是挤压容器 | Tomato Sauce Squeeze Bottle
+1083348033.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为香草风味咖啡胶囊 | Nespresso Coffee Capsule VANILLA ECLAIR
+2043024826.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,可可米粥组合属于加工谷物主食 | Pure Tablea Cacao + Rice Porridge Kit
+1153752913.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为再制奶酪乳制品 | President Processed Cheese 8 Portion
+2037733243.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,绿豆春卷皮属于加工主食制品 | Gói 30 Lá Bánh Tráng Đậu Xanh
+3062378462.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为家庭食用谷物早餐食品 | Nestle Nestum All Family Cereal Original
+2131740535.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,面包糠属于加工粮食制品 | Nisshin Soft Panko 200g Japan Bread Crumbs
+2437081099.SG,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,婴儿配方食品与普通乳制品边界待定 | Premium Follow-on Formula (800g)
+4150051225.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为混合坚果休闲食品 | Daily nuts mixed nuts 250g/500g
+4386242291.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,松饼预拌粉属于加工粮食制品 | MAYA Original Hotcake Mix
+815014801.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为核桃杏仁黑豆植物饮料 | Sữa Óc Chó Hạnh Nhân Đậu Đen
+3062830036.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为照烧调味酱 | Hinode Yummy Teriyaki Sauce 400ml
+5211185468.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,面包糠属于加工粮食制品 | CJ BREADCRUMBS 450G
+5266830032.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,皮塔面包属于加工主食 | MISSION Premium Plain Pita Bread 400g
+872588802.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为薄荷草本袋泡茶饮品 | Herbal Teas Organic Spearmint
+5773551706.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为芒果风味苏打饮料 | คาลพิส โซดา แมงโก้พาร์เฟ่ต์
+1405296301.VN,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,柠檬叶茶及粉末用途和商品边界不明确 | trà/bột lá chanh 5 - 30g
+3517208222.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为烘烤南瓜籽休闲食品 | Roasted Unsalted Snack
+2261218635.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为袋装番茄调味酱 | Guannong Xinjiang Tomato Sauce
+3536478457.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多口味月饼组合 | Eng Bee Tin Mooncake 4-in-1 Supreme
+3032915032.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,水晶虾饺属于加工面点主食 | 新达记 水晶蝦餃 8pcs 200g±
+3103113231.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为谷物早餐食品 | Kelloggs Just Right Cereal 460g
+4360111825.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,面包糠属于加工粮食制品 | Pak Long Breadcrumbs 180g
+4111136849.MY,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,儿童配方奶粉与普通乳制品边界待定 | Aptamil Kid Step 4 1.2kg
+4613354749.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,甘草橄榄蜜饯属于加工休闲食品 | 甘草橄榄蜜饯果脯
+893488107.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,榛子巧克力夹心威化属于休闲食品 | เวเฟอร์ไส้เฮเซลนัตครีมช็อกโกแลต
+268546700.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为黑豆红豆混合冲泡茶饮产品 | Trà Đậu Đen xanh lồng Đậu đỏ Mix 1kg
+2779101404.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为即冲豆浆粉饮品 | Soybean Breakfast Instant Drink
+3536486425.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为盒装月饼休闲食品 | Eng Bee Tin Mooncake 2-in-1
+1883372465.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为蚝油调味品 | Lee Kum Kee Panda Brand Oyster Sauce
+1908167530.VN,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,植物奶油不一定属于目标乳制品或饮料 | Kem béo thực vật ICEHOT hộp 454gr
+3679527998.PH,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,婴儿配方食品与普通乳制品边界待定 | Lactum for 6-12 Months Old 700g
+304446522.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冷冻香蕉玛芬属于加工糕点食品 | Banana Muffins - Frozen 6x95G
+3132991618.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为海鲜调味酱 | Adabi Seafood Sauce 340ml
+3144829600.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,百奇饼干棒属于休闲食品 | Bánh Que Pocky
+5033235332.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为即食香辣鱼豆腐零食 | Fish Tofu Spicy >35% Fish Content
+3093740050.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为香兰茶冲泡饮品组合 | Combo 10 Gói Trà Sâm Dứa
+4730790127.MY,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,功能型咖啡与营养补充剂定位存疑 | Double Shot Energy Blend for Men and
+3763356119.MY,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,明确为食用油但目标品类归属待定 | Organic Extra Virgin Olive Oil 250ml
+2882223217.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为山药手工切面主食 | Chinese Yam Handmade Sliced Noodles
+4643885832.PH,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,烘焙糖粉属于食品原料但品类归属待定 | baking materials household sugar powder
+2555332534.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冷冻巧克力熔岩蛋糕属于休闲甜点 | Frozen Chocolate Fondant (1pc)
+2233900366.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为蜂蜜风味蛋糕休闲食品 | นางาซากิน้ำผึ้งขนมเค้กรสเดิม
+6169688859.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为红米粮食主食 | Beras Merah Premium 1kg
+3371971256.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为奶与谷物组合冲调食品 | ENERGEN susu & sereal
+1948951052.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确销售巧克力糖果而非酒精饮料 | 14 Piece Chocolate Cocktail Chocolate
+5214477000.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为切片高达奶酪乳制品 | Emborg Gouda Sliced Cheese (150g)
+5258977213.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为黑巧克力休闲食品 | Choco Mucho Dark Chocolate 10s x 30 g
+5155240397.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为干制面条主食 | Mie pangsit/mie kering merek chun
+3496326599.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为菲达奶酪乳制品 | Monoprix Feta AOP (24 percent fat)
+2778900166.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为混合夹心巧克力糖果 | Chocolate Mixed Filling Chocolate Candy
+3382884355.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为综合鲜味调味品 | Maggi Cukup Rasa All in One Seasoning
+5018554592.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多口味芝麻花生麻薯糕点 | kue mochi kacang bertabur wijen
+886288413.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为罐装炼乳食品 | Combo 6 Lon Sữa Đặc La Rosee 1kg
+3470512728.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为块状切达奶酪乳制品 | Cheddar Cheese Block 2Kg/ALBA
+3971015738.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为韩式炸酱面主食 | Jjajang Noodle Samseon
+3936964764.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为芒果味酸奶饮料 | Mill Yoghurt Drink Mango 180Ml
+3005506225.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为即食玉米谷物早餐食品 | Instant Corn Chips Instant Cereal
+815602257.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,伯爵袋泡茶属于饮料冲泡产品 | ชาเอิร์ลเกรย์ 25 ซอง
+1500006362.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为云南红茶冲泡产品 | Loại Hồng Trà Hoang Dã
+3343076129.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,猪肉烧卖属于加工面点主食 | Dimsum Delights Pork Siomai
+2783000544.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,鱿鱼脆片属于加工休闲食品 | KEROPOK SOTONG 500GM
+889680890.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为袋装咖啡冲泡产品 | Cà phê Thượng hạng túi giấy
+2956069161.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,苹果醋和石榴醋属于调味食品 | Organic Vinegar with the Mother
+2856561931.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为三合一泰式速溶茶粉 | 3 in 1 Instant Thai Tea Powder 500g
+8135876818.ID,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,食用砂糖是否纳入目标调味品边界待定 | gula pasir rose brand/gula putih
+5053065387.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为水果味糖果休闲食品 | glucose mints fruit candy
+3118909343.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为蜜桃蜂蜜绿茶饮料 | Trà xanh mật ong LOF Manuka hương đào
+7603786225.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为酸奶饮料 | Cimory Yogurt Drink 200 ml
+3000587839.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多种面条主食组合 | Pan Mee / Kolo Mee (8 packs)
+3285241017.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,菠萝果酱属于涂抹类调味食品 | Pineapple Jam
+3363768019.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为巴斯马蒂大米主食 | BASMATI(No Mixed Grain) RICE 250g
+1359372890.VN,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,发酵鱼制品属于调味品还是鱼肉菜肴待定 | Mắm Cá Mè Vinh Châu Đốc
+3171418338.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为百香果酸奶味蛋糕 | Passion Fruit Yogurt Egg Cake Box 120g
+4277542027.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为方便面主食 | VIT’S INSTANT NOODLE
+356292028.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,黑米属于粮食主食类 | Black Rice 黑米 500g
+301130921.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为墨西哥辣椒蘸酱 | RedMart Deli Jalapeno Dip 180G
+8744642521.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多口味瓶装茶饮料 | Frestea 350 ml lemon flavor
+3755102071.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为榴莲味蛋糕零食 | Fudgee Barr Cake Durian 39g x 10pcs
+5856928236.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,黑芝麻紫米糕属于加工休闲糕点 | ขนมเค้กข้าวงาดำมัลเบอรี่
+5134930879.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为巧克力及威化饼干零食 | chocolate purple candy wafer bald cookies
+3068830184.SG,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,配方奶粉与普通乳制品边界待定 | Meiji Step Formula Milk 800g
+102962894.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为韩式传统豆酱调味品 | Tương Đậu Truyền Thống Hàn Quốc 500g
+3185644326.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,豆类面粉属于加工主食制品 | Alagappas Gram Dhall Flour 500g
+3028465186.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为婴幼儿膨化休闲食品 | Baby Real Puffing Snacks x 2 pack
+7845454621.ID,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,仅有品牌和包装重量无法确定具体商品 | INDOMILK POUCH 545 GRM
+301102837.SG,llm_kept,EXCLUDE,INCLUDE,EXCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,去皮鲜蒜属于生鲜蔬菜而非目标成品 | Peeled Garlic 200G
+7955488908.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为切达奶酪制品 | MEG Cheddar Cream Keju 1 Kg
+1407471681.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,奶茶及水果风味袋装冰品属于零食 | Kem túi vị trà sữa trân châu
+758166203.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为速溶咖啡冲泡产品 | UCC117 กาแฟ ญี่ปุ่น ยูซีซี Instant Coffee
+2856350166.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,珍珠奶茶味冰淇淋属于休闲甜品 | Bubble Milk Tea Ice Cream 473ml Pint
+2594197672.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,酸奶涂层浆果谷物棒属于休闲食品 | Forest Berries Muesli Bar In Yogurt Glaze
+1310838400.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为泰国大米主食 | SongHe Thai New Crop Rice 5kg
+806648002.VN,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,洛神花茶属于非酒精饮料冲泡产品 | Trà Hibiscus Đỏ 300g
+3713849630.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为面向老年人的谷物主食 | MULTI-PROTEIN SENIOR ENERGY RICE 900G
+5308694464.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为披萨风味夹心鱼肉零食 | Pizza Flavour Fish Snack With Cheese
+632092608.MY,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为墨西哥风味辣椒调味酱 | Mexican Spicy Hot Sauce (180ml)
+2843369226.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为三合一巧克力冲调饮品 | Milo 3in1 Chocolate Powder
+3416125840.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为瓶装奶茶饮料 | KIRIN Milk tea ชานมคิรินขวดยักษ์
+2931132815.SG,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,速食汤料属于调味品还是独立汤品待定 | KNORR HOT AND SOUR SOUP MIX
+4503436139.TH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,猪肉馅蒸包属于加工面点主食 | Minced Pork Stuffed Steamed Buns
+1932318341.ID,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为烧烤玉米辣味调味粉 | Bumbu Tabur Rasa Balado Mix Jagung Bakar
+588658142.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为五香腌制调味汁 | Lee Kum Kee Selected Five Spices Marinade
+3089544035.SG,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为多口味冷冻华夫饼 | Cowhead Belgian Waffles
+8021022787.ID,llm_kept,UNCERTAIN,INCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,儿童营养配方粉与普通乳制品边界存疑 | SUSU PEDIASURE 850gr RASA VANILA
+3980869772.PH,llm_kept,INCLUDE,INCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为奶酪风味膨化休闲食品 | Cheetos Crunchy Cheese 8oz
+3185646592.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,酸奶制作设备而非酸奶食品 | TANICA Yogurt maker
+2186016235.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,茶几及电视柜家具组合 | Coffee Table TV Cabinet Combination
+2485999191.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,割草机燃油箱配件 | 260 brush cutter fuel tank
+3135063921.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,数字电压测量仪器 | DTM-AV96 Digital Voltmeter
+2686391503.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,牛仔外套服装 | Áo khoác Denim màu trơn
+2504196479.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,滚筒洗衣机家电 | Mesin Cuci Front Loading Panasonic
+4048481953.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车排气管配件 | TMX 155 CHICKEN PIPE MALUTONG TUNOG
+2978501103.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,休闲鞋及沙滩拖鞋 | Nam Nữ Dép Đi Biển
+2482850658.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,猫用营养零食而非人类食品 | Snack ăn vặt tiêu búi lông
+5150583005.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,滑板运动器材 | type_of_boards=[Skateboard]
+3518090954.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,不锈钢保温咖啡杯器具 | Stainless Steel Office Coffee Cup
+8630020731.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,午餐便携包而非食品 | Smiggle Lunchbag Smiggle Lunch Bag
+3211145957.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,宠物项圈及牵引用品 | Cat Collar Cat Leash
+3554142834.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,咖啡奶泡杯器具 | sharp mouth cup bright silver--350ml
+2431998506.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,日式木制茶几家具 | Japanese Style Coffee Table
+3474436664.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童蕾丝裙服装 | Baby Girls Cake Short Skirt
+7504144599.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,针织背心服装 | CAVALU Knit Korean Tank Top
+733174307.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为促进乳汁分泌的营养补充产品 | mommybee asi booster
+2895721946.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,心形陶瓷碗容器 | material=[Ceramic]
+3523043713.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车整流稳压器配件 | Motorcycle Voltage Regulator
+4706719916.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,纪念饰品及手工制作材料 | Heart Shaped Necklace Pendant
+3124098957.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,小说系列图书套装 | 4 BOOK SET JAMES DASHNER
+7714478780.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,八年级体育健康教育教材 | OLAHRAGA & KESEHATAN KELAS 8
+3537548056.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士内衣服装 | Women Bras Lace Strapless
+3817732948.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士瑜伽运动服装 | New Yoga T Womens T-shirt
+8664340599.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,苏格兰威士忌属于酒精饮料 | Blended Scotch Whisky 700ml
+3197179739.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男士跑步足弓支撑鞋垫 | Arch Support Running Insoles for Men
+6320690740.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,卡西欧男士腕表 | Jam Tangan Pria Merk Casio Edifice
+134648275.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,标题描述手工玩具及礼品 | thủ công quà tặng đồ chơi
+3221992814.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童互动悬浮球玩具 | Đồ chơi bóng nổi bọ rùa
+5833513966.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,网球运动背包 | กระเป๋ากีฬา KOMIU กระเป๋าเทนนิส
+5076297363.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,普通沙丁鱼罐头不属于目标五类食品 | Skinless & Boneless Sardines
+5265534247.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,曲棍球运动训练器材 | ARVOL Regulation Size Hockey Balls
+3472467044.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,便携式电炉烹饪设备 | Single Stove Mini Hotplate
+2131083831.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,春节财神米桶造型装饰品 | CNY Red Felt Hanging Decoration
+8625672392.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,猫用冻干肉类宠物零食 | Cat Freeze Dried Meat Snack Kucing
+5839892478.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童防滑拖鞋 | รองเท้าแตะสำหรับเด็กผู้หญิง
+4721127457.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,香氛豆及芳香配件而非食用食品 | Fragrance Beans Extract Aromatherapy
+7175368699.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士卫生巾用品 | model=[pembalut wanita]
+7339450965.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,进口飞行夹克服装 | jaket bomber import
+2286115897.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车螺柱紧固配件 | Ắc gô xe máy
+4991670919.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男士洗发及头发护理用品 | 男士氨基酸香氛洗发水
+2636001093.MY,llm_rejected,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,羊奶产品带助孕定位，是否营养补充剂存疑 | SET IKHTIAR HAMIL LAZZ SUSUKAMBING
+857982482.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士腕表非食品 | Jam Tangan Wanita Merk Bonia
+3214985605.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,可重复使用的冷藏冰袋用品 | refrigerant ice packs hard to melt
+4734721109.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,便携式扩音器及麦克风设备 | TAKSTAR Voice Amplifier Portable Megaphone
+8220974876.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男童休闲长裤服装 | chinos anak laki-laki
+5039569630.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,户外移动伸缩遮阳棚设备 | Customized outdoor mobile push-pull awning
+7771962134.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士蕾丝连衣裙服装 | Dress Sisy Bahan Brukat
+2569310.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,六杯式酸奶制作设备而非食品 | Máy làm sữa chua 6 cốc
+1991396365.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,观赏鱼养护及防真菌制剂 | Dung Dịch Dưỡng Cá
+1668934607.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,一次性鞋套用品 | combo 100 miếng bọc giày
+5375888184.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,铅笔卷笔刀文具 | PENYERUT PENSIL
+3221580191.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,绒面枕套家居纺织用品 | Milk Velvet Pillowcase
+3127427373.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,办公文件夹文具 | KOKUYO Eyeball clip
+1824399027.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,无酒精须后护理产品 | Luxury Aftershave Alcohol Free
+3150499505.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冰球运动训练器材 | Ice Hockey Puck Hockey Training Puck
+3192088755.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,车辆货物固定棘轮绑带 | Bánh Cóc Thắt Dây Đai
+5537934573.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,硅胶仿真乳房及服装道具 | Susu Palsu Payudara Palsu
+225097423.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,多功能电动煮蛋器设备 | stainless steel boiled egg machine
+1487584897.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,抽取式面巾纸生活用品 | Giấy Lau Mặt Kiểu Rút Ra
+5026368117.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车空气清新剂及香水 | Car Air Freshener Car Perfume
+788084498.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童滑板车及滑板运动用品 | Xe tay ga trẻ em
+5906684323.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车轮胎充气及胎压测量工具 | เครื่องวัดความดันลมยาง
+4160238134.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士泳装服饰 | Women Halterneck Swimsuit
+4871532252.PH,llm_rejected,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,婚礼糖果盒含空盒及巧克力套装选项 | Medium ferrero rocher set 1
+5578063572.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,商店价格展示标签及支架 | Plastic Cubes Price Display Tags
+1594771432.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,家庭医药收纳盒 | Hộp Đựng Thuốc
+1793066222.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,商用不粘烘焙模具及烤盘 | ถาดปิ้งย่างสี่เหลี่ยมผืนผ้า
+3500578040.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车塑料表面清洁翻新剂 | Car Dashboard Cleaner Polish
+8250622890.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女童花形腕表 | JAM TANGAN ANAK PEREMPUAN
+3716553547.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电饭锅及电煮锅设备 | K1 Electric Cooker
+3079982253.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,打印机碳粉补充套装 | Toner Powder 4 Color for Printer
+3191013501.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车辅助后视镜配件 | Rearview Mirror Assist Mirror
+8316616102.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冷冻牛肉饼不属于目标五类食品 | Types_of_Patty=[Beef]
+1517000008.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士指针式腕表 | Jam Tangan Wanita Analog
+118440313.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,生日派对用盘子套装 | ปาร์ตี้แผ่น ปริซึม 22.8 เซนติเมตร
+4644412338.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,面部遮瑕化妆品 | Aztk Concealer
+4749548735.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,不锈钢调味料收纳容器 | Metal Condiment Pot Spice Container
+5101134025.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童休闲短裤服装 | กางเกงขาสั้นเด็ก LIKI KIDS
+4880943088.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,奶茶店等场所使用的收银柜台 | cashier counter bar table
+3032818422.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,智能家用电饭锅设备 | 3L Mini Rice Cooker
+5246034908.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,无线耳机保护壳配件 | AirPods Pro3 Case Protective Cover
+1308357207.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,孕妇专用片剂型初乳营养补充品 | dành cho phụ nữ mang thai (150v)
+3168179605.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车骑行手套 | GK-253 Dial Fit Racing Gloves
+2087652982.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,鸡翅肉类食品不属于目标五类 | Premier First Crispy Middle Wings 1kg
+1173292834.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,中式冬季刺绣靴鞋服饰 | Đế Hanfu Khởi Động
+4716815669.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,高尔夫球杆运动器材 | HONMA golf club U-08
+2742056528.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,圆珠笔替换笔芯文具 | Type_Of_Refills=[Ink Pen Refills]
+2838017106.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,德语课程练习册 | Le Cours intensif : 1 workbook
+2673695351.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,纸质图书而非食品 | The Art of Seduction by Robert Greene
+375448114.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,含早餐的酒店住宿电子凭证 | E-Voucher 2N1Đ
+3049301514.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,婚礼誓言记录本 | Lemary 2PCS Wedding Vow Books
+4614988093.MY,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冷冻腌制鱼片不属于目标五类食品 | Marinated Fish Fillet 500gm
+3527707672.TH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童家具防撞硅胶护角 | ฝาครอบป้องกันมุมป้องกันการชนกัน
+441891212.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,血糖及其他生化指标检测仪器 | Alat GCUH
+5260074412.PH,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,熨斗耐热垫及支架用品 | High Temperature Resistance Ironing Mat
+3257320761.SG,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,车载便携电饭锅设备 | Car-mounted Rice Cooker
+2544469540.VN,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,山地自行车铝合金车架 | Bike_Frame_Material=[Aluminium]
+8748498122.ID,llm_rejected,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,健康食谱类纸质图书 | Original aliqa book 114 menu sshat JSR
+1224419722.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,标题混杂床上用品及猫粮，均不属目标食品 | Thức Ăn Cho Mèo 1.8Kg
+3538932329.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,咖啡机不锈钢过滤篮配件 | Pressurized Filter Basket
+303760630.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,肉类肝酱制品不属于目标五类食品 | Country Pate With Espelette Pepper
+3531974963.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,美甲凝胶指甲油化妆品 | Gel Nail Polish French Nail Manicure
+1947195475.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,玻璃醒酒器及酒具 | Wine Decanter Home Small Liquor Glass
+163059504.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,户外运动便携腰包 | Waist Bag belt outdoor
+5116637161.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女性复合维生素片营养补充剂 | 120 multivitamin VC tablets for women
+5025361349.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,可折叠购物袋用品 | Folding shopping bags
+2040727386.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为含酒精的滋补酒饮料 | Alcoholic Drink Mixed with Fruit Juice
+394084211.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,陶制茶壶及功夫茶具 | Mandy Teapot Clay Pots Tea Cooker
+3134129129.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,针对骨关节问题的胶囊类产品 | formulation_supplement=[Capsules]
+3189197287.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,哑铃转壶铃的健身器材配件 | Kettlebell Handle Convert Dumbbells
+7363640920.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,足部排毒贴护理用品 | Koyo Kaki Detox
+4091265742.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,胶原蛋白及生物素营养补充剂 | Biotin supplement 60 count
+5191129084.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,片剂型非普通食品产品 | Kremil-S (R) Box of 100 Tablets
+4421730002.MY,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,水蛭油类产品不属于目标食品 | GRIIN MOUNTEN LEECH OIL
+3499997151.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,法国葡萄酒精选组合 | brand=[Pop Up Wine]
+4079294208.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,减重乳清蛋白粉及肌酸补充剂 | Whey Protein Powder Lean Muscle Creatine
+3232435210.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为猫用兽医配方宠物食品 | Hepatic Feline Cat Food Dry 2kg
+1124300323.PH,rule_excluded,INCLUDE,EXCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,明确为柠檬冰茶冲调饮品 | Glorious Blend ICED TEA LEMON (360g)
+2869937310.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,带水龙头的大容量饮料容器 | 3.5L Cold Kettle With Faucet
+7582472263.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,针对登革热及伤寒的草本保健制剂 | HERBAL DBD DAN TYPHUS
+2676291532.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,小动物专用乳酸菌营养补充剂 | Supplement for Small Animals 20g
+2114421664.MY,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童户外戏水玩具 | Portable Mini Water Pistols Outdoor
+297628124.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,陶瓷情侣茶杯及茶壶套装 | tea cup teapot porcelain
+4705348898.MY,rule_excluded,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,美容胶原蛋白饮品与营养补充剂边界存疑 | ingredient=[Collagen]
+3205888749.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为促进增重的丸剂产品 | Weight Gain Pills (Box of 100 Pills)
+2860239879.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,鹿胎盘片营养补充剂 | Deer Placenta Tablets (60s)
+5221921060.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为生物素胶原蛋白膳食补充剂 | Dietary Supplement 60 Capsules
+2031592154.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,仿古陶瓷茶具套装 | Bộ ấm trà Bát Tràng
+4704873114.MY,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男性滋补及健身营养补充剂 | 男性补充氨基酸荷尔蒙锌镁补剂
+2289641763.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,黄铜酒架及装饰用品 | Brass Wine Rack Decoration
+3536447479.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,陶瓷盖碗及茶壶茶具 | Ceramic Tea Set with Gaiwan and Teapot
+2494735760.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,风水吉祥物造型酒类产品 | Rượu phong thủy hình linh vật
+1277003993.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,咖啡豆研磨机设备 | Hạt Cà Phê Máy Xay
+5217924406.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,含谷胱甘肽的美白护肤乳液 | Skin Brightening Lotion 300ml
+4261332012.PH,rule_excluded,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,混合代餐美容饮品及咖啡选项，归属不明 | Meal Replacement Drink/Beauty Burst
+7748030186.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为成年犬专用宠物食品 | Dog Food Makanan Anjing
+5188111065.PH,rule_excluded,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,婴幼儿酸奶果泥辅食与目标乳制品边界待定 | Greek yogurt fruit paste
+466744639.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,双温区葡萄酒冷藏柜设备 | Wine Fridge With Glass Door
+2235317637.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,减重用途胶囊类保健产品 | Kẹo Bưởi giảm cân
+7363822121.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,针对高血压的草本提取物胶囊 | 60 Kapsul Ekstrak Mengkudu
+5171022166.PH,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,爬行动物饲养环境装饰用品 | Simulation Stone for Reptiles
+4759658359.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士户外保暖鞋靴 | SLIP ON Shoes Boots Salju
+316970087.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电动真空保鲜包装设备 | Vacuum Machine Fresh Storage
+2054191192.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,羊奶金枪鱼配方猫用湿粮 | Tuna Canned Wet Cat Food
+7877644729.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为减重瘦身产品 | PELANGSING BADAN
+2012752673.VN,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,明确为进口法国白兰地酒 | Brandy XO Nhập Khẩu Pháp
+6754478412.ID,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,药用糖浆产品而非普通饮料 | LAXADINE SIRUP 110ML
+2531165234.SG,rule_excluded,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,湿疹及皮炎用外用乳膏 | DermAid Cream 0.5% 15g
+5800754342.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,文件分类收纳文具 | stationery_filing_type=[Document Box File]
+1486078681.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,水龙头过滤净水设备 | Kitchen Tap Water Filter
+4685336809.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,遥控车电池低电压报警器 | Lipo battery low voltage alarm
+3539228725.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,眼镜防滑鼻托配件 | Glasses Nose Pad Non-slip Nosepads
+304246843.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车应急警示灯设备 | Emergency Warning Car Strobe Light
+7552608482.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,印尼语杂志出版物 | Majalah Tempo Ed 12-18 Juni 2023
+2871175304.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,不锈钢保温摇摇杯及水瓶 | 26oz Shaker Cup Water Bottle
+5058248949.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,DJ控制器表面保护膜 | DJ Controller Disc Player Film
+3759665063.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车启动系统配件 | Starter Battery Pack
+4986467582.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,壁挂式木制钥匙收纳盒 | Wall Wooden Key Storage Box
+8710288685.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车车轴盖配件 | DOP AS RODA UNTUK MOBIL HILUX REVO
+3013746793.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,切配鲜包菜不属于目标食品成品 | Cut Vegetables] D10 Cabbage 包菜
+1353518469.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士高腰西裤服装 | Cạp Cao Quần Tây Nữ
+5240159762.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男童宗教主题角色服装 | BIBLICAL SAINTS COSTUMES FOR BOYS
+5207740032.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,软件及物联网设备定制开发服务 | ERP藍牙app小程序開發定製
+536870698.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,冰球球杆运动器材 | Gậy chơi Khuc Côn Cầu Sân Băng
+3191380944.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,户外导航指南针设备 | SUUNTO Multifunctional Compass
+4405744880.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车车门及内饰拆卸工具 | Car Door Removal Tool
+2591177012.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电脑椅及办公座椅家具 | Student Desk Chair Reclining Office Chair
+3542942025.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,镀金胸针及首饰配件 | Fashion Jewelry Accessories
+2596687864.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车橡胶限位及垫高配件 | WIGO RUBBER STOPPER / LIFTER
+8627120813.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,便签纸及办公文具 | stationery_flag_type=[Sticky Notes]
+3553642207.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,幼童牛仔背带裤服装 | Denim Clothing Overalls Dungarees
+171943212.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电脑USB摄像头设备 | USB 2.0 PC Webcam
+1006322031.SG,not_hit,INCLUDE,EXCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,冻干苹果脆片属于加工休闲食品 | Freeze-Dried - Fruit Crisps Fuji Apples
+114074600.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,解压益智玩具 | Fidget Cube
+2653370278.VN,not_hit,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,洛神花浓缩汁的饮用或加工用途不明 | Nước Cốt Atiso Đỏ 500g
+2500278664.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,辅助行走医用拐杖 | Walking Aid Crutches
+2655337784.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,节日红包及礼品包装用品 | Ramadan Packet Raya Envelope
+5062551692.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,工业拉力试验机夹具 | Tensile testing machine fixture
+4476949972.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车音响安装面框配件 | Car Radio Fascia
+4725333958.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车挡风玻璃拆卸工具 | Windshield Removal Tools Kit
+5274387132.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童滑板车及学步玩具 | childrens scooter can sit and push
+4736880353.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,婴幼儿尿布及护理用品 | Bantalan Popok Sekali Pakai
+3543767917.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电子设备散热风扇及外壳 | Active Cooling PWM Fan
+3460710092.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,韩国米酒制作套装不属目标五类 | Makgeolli Making Kit
+5171830754.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,智能手表替换表带 | Strap for Huawei Watch Fit 3
+3985747289.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电脑独立显卡硬件 | 8GB GDDR6 Graphics Card 3060Ti
+4041899386.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,日抛近视隐形眼镜 | Soft Hydrophilic Contact Lenses
+5114567897.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车导航及行车记录设备 | navigation intelligent car recorder
+5243185182.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,韩式烧烤盘烹饪器具 | Korean Style Stone BBQ Pan
+412296135.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电子烟用充电电池 | 18650 2600mAh 3.7V
+2184951671.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车制动系统维修配件 | Motorcycle Brake Master Repair Kit
+4221186988.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,板球训练球棒运动器材 | SG Cricket Catching Practice Bat
+3211210258.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,便携式折叠蓝牙键盘 | Foldable Bluetooth Keyboard with Touchpad
+481332519.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,手持无线吸尘器设备 | Handheld Wireless Vacuum Cleaner
+258035991.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电子消费券而非具体食品商品 | P300 Worth Voucher (SMS eVoucher)
+103126445.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车制动液非食品 | DOT 3 BRAKE FLUID 500ml
+6393490681.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,卧室照明装饰灯具 | Lampu Modern Minimalis
+163153187.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,射频识别门禁卡用品 | RFID Access Card Tag ID Proximity Card
+2385220693.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,宝可梦集换式卡牌游戏套装 | Pokémon TCG: Scarlet Violet Booster
+4120354826.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,便携游戏机及移动电源设备 | Portable Retro Game Console
+5428116120.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,中泰语言词典图书 | หนังสือ พจนานุกรม จีน ไทย
+2921594802.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车发动机故障诊断仪器 | Engine Failure Scanner OBD2 Scanner
+5247451750.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,木制储蓄盒及家居收纳用品 | Reusable Money Box Wooden Handmade
+8393662186.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,女士刺绣休闲外套服装 | Jazzela Embroidered Outerwear
+1215968731.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,折叠自行车交通用品 | Sepeda Lipat Java Neo 2 Alloy
+4585381034.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,切割绘图机替换刀片配件 | Cutting Plotter Replacement Blades
+2379894377.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,犬用防咬金属嘴套用品 | giỏ kim loại mõm chó
+8284028386.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童及成人万圣节角色服装 | Kostum Maid Helloween Anak dan Dewasa
+567544435.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,游泳训练浮板运动用品 | Swimming Board Safari SP-004 Rabbit
+215557119.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,摩托车及户外运动骑行手套 | Bike Outdoor Sports Gloves
+636740934.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,直流电源适配器 | Adaptor 12v DC 10A
+3448387608.PH,not_hit,UNCERTAIN,EXCLUDE,UNCERTAIN,gpt-chatgpt-llm,screening-llm-subagents,1,明确为食用植物油但目标品类归属待定 | Kirkland Signature Vegetable Oil 2.84L
+6411134010.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,健康研究方法学图书 | Metodologi Penelitian Kesehatan
+8299910255.ID,not_hit,INCLUDE,EXCLUDE,INCLUDE,gpt-chatgpt-llm,screening-llm-subagents,1,明确为美禄风味加工香蕉甜点零食 | Pisang Lumer Milo Chuhasa
+3282682249.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,丰田汽车燃油过滤器配件 | Fuel Filter Part Number 23390-0L070
+5709842587.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,婴儿防蚊蚊帐用品 | Kelambu Bayi Murah Anti Nyamuk
+4245311224.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车前部进气格栅配件 | Car Front Hood Kidney Double Line Grill
+2364565377.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,手腕脚踝负重健身器材 | Adjustable Wrist Weights
+8620122583.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,用于瘀伤的外用药物凝胶 | ThromboGel obat memar 10gr
+1148264556.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,玩具射击目标袋配件 | Target Pouch for Nerf Elite
+3194329269.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,圣诞树装饰挂钩用品 | Christmas Tree Decorating Hooks
+5230042995.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,烟雾报警器防护罩配件 | fire_alarm_type=[Smoke Detector]
+3503528201.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,美白牙膏口腔护理用品 | MUJI Medicated Whitening Toothpaste
+1644852933.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,车载便携折叠应急厕所用品 | Nhà Vệ Sinh Xe Ô Tô Di Động
+5239156117.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,水质及硬度检测仪器 | Water Quality Analyzer TDS Tester
+4319700702.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,氦气气球及场景装饰用品 | Balon Helium
+3180949384.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,衣物防霉防虫香包用品 | TÚI THƠM QUẦN ÁO CHỐNG NẤM MỐC
+4332662391.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,单反相机渐变滤镜配件 | SLR Kamera Bentuk Persegi Filter ND
+371041319.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,不锈钢伸缩抓痒按摩用品 | Bear Claw Back Scratcher
+521062869.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,头发拉直造型设备 | Hair Auto Straightener Salon
+3171599443.VN,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,超声波电子驱蚊灯设备 | Ultrasonic Electronic Mosquito Repellent
+4012638847.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,佳能数码相机橡胶维修配件 | Digital Camera Repair Part
+4331066866.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童声光互动玩具 | Mainan Goyang Suara dan Cahaya
+5698999944.TH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,自动伸缩棘轮行李固定绑带 | Retractable Auto Ratchet Strap
+463080247.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,入耳式有线耳机设备 | Earphone In Ear Headphone
+3428436423.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,西柚味烧酒属于酒精饮料 | Jinro Grapefruit Soju 360ML
+2716147868.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,电子礼品卡而非具体食品 | Unpackt S$30 e-Gift Card
+2077242951.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,婴幼儿遮阳帽服饰 | Baby Bucket Hat
+137825648.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,男士秋冬休闲鞋靴 | Men s Boots Breathable
+5206024614.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车LED尾部制动灯配件 | Rear Stop Tail Third Brake Light Lamp
+3196484152.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车及机械喷漆用气动喷枪 | JAPAN MUZI PNEUMATIC SPRAY GUN
+3964862177.PH,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,自拍杆及三脚架摄影配件 | Selfie Stick tripod monopod stand
+145438122.SG,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,韩式时尚西装外套 | Korean Korea fashion suit jackets
+438987070.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,本田摩托车遥控钥匙硅胶保护套 | Silikon Remote Kunci Honda Pcx
+4243519982.MY,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,汽车动力转向系统储油壶配件 | Power Steering Pump Oil Tank
+1384618754.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,伊莱克斯冰箱家电 | kulkas Electrolux EBB 3500 MG
+6160864129.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,儿童发光星形毛绒玩具 | Boneka Bintang LED
+4704240537.ID,not_hit,EXCLUDE,EXCLUDE,,gpt-chatgpt-llm,screening-llm-subagents,1,纯棉卡通儿童毛巾用品 | Katun Murni Handuk Kecil

@@ -1,0 +1,86 @@
+{
+ "version": "v1",
+ "status": "PROPOSED",
+ "state_machine": [
+  "DRAFT",
+  "PROPOSED",
+  "APPROVED",
+  "FROZEN",
+  "SUPERSEDED"
+ ],
+ "evaluation_unit": "Product Type x Canonical Attribute",
+ "metrics": {
+  "M01": {
+   "name": "属性有效率",
+   "numerator": "专家确认有效的提案数",
+   "denominator": "已裁决提案数"
+  },
+  "M02": {
+   "name": "可观察属性覆盖率",
+   "numerator": "正确命中的类型-属性单位数（父子抑制后）",
+   "denominator": "REF-O-EVAL 类型-属性单位数（eligible）",
+   "scope_note": "OBSERVABLE_REGISTERED_ATTRIBUTE_COVERAGE: mapped REF-N attributes only; open discovery coverage not claimed"
+  },
+  "M03": {
+   "name": "重复属性率",
+   "numerator": "冗余新增提案数",
+   "denominator": "已裁决的新增提案数"
+  },
+  "M04": {
+   "name": "错误合并率",
+   "numerator": "裁决为无效的复用动作数",
+   "denominator": "已裁决的复用动作数"
+  },
+  "M05": {
+   "name": "定义完整率",
+   "numerator": "定义完整的提案数",
+   "denominator": "登记了定义完整判定的提案数"
+  },
+  "M06": {
+   "name": "证据支持率",
+   "numerator": "证据成立的提案数",
+   "denominator": "登记了证据判定的提案数"
+  },
+  "M07": {
+   "name": "人工审核耗时",
+   "numerator": "总工时（分钟）",
+   "denominator": "已计时提案数，并报告每条工时"
+  },
+  "M08": {
+   "name": "有效新属性发现",
+   "numerator": "双 REF 之外经独立裁决有效的属性数（计数指标）",
+   "denominator": "已裁决提案数（仅作上下文）"
+  }
+ },
+ "zero_denominator": "NOT_APPLICABLE（value 为 null，禁止自动记 100% 或 0%）",
+ "unadjudicated": "未裁决提案不计入对应分母，单独计数报告",
+ "discipline": {
+  "m08_freeze": "已属 REF-O 计 M02；仅属 REF-N 不计 M08；双 REF 之外经独立裁决才计 M08；禁止回写本轮 REF-O 重算覆盖率",
+  "task_separation": "Schema Discovery 与 Fact Extraction 分开计分；E01 评发现与治理，提取仅作证据",
+  "evidence_layers": "发现证据与确证证据分开登记"
+ },
+ "baseline": {
+  "pilot": "WP02 关键词表驱动的规则抽取，仅 dev 24 运行作可行性对照",
+  "formal_control": "预注册正式对照实验留待 G3，本试点不宣称 AI 增量价值"
+ },
+ "conclusion_boundaries": [
+  "仅运行 AI 方法只可评价技术可行性",
+  "增加人工或规则基线只可做探索性方法对照",
+  "预注册正式对照实验才可评价预定义的 AI 增量效果",
+  "未测量人工审核与返工成本不得宣称经济收益"
+ ],
+ "llm_b10b": {
+  "model": "",
+  "prompt_version": "",
+  "temperature": null,
+  "batch_size": null,
+  "budget": null,
+  "max_runs": null
+ },
+ "freeze_procedure_b10b": "A2 执行前选定发现模型，写 prompts/discovery_v1.txt，登记 model、prompt_version（文件 SHA256 前 12 位）、temperature、batch_size、budget、max_runs=2；提示词与模型选型调优只用 dev 24，冻结评价集不参与调优；冻结后变更须升版本并重跑",
+ "scoring_units": {
+  "unit": "Product Type x Canonical Attribute",
+  "parent_suppression": "child present for type suppresses parent unit; net_content parent never scored alone",
+  "denominator_artifact": "reference_observable_eval_units.csv"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "task": "T02",
+ "status": "OWNER_CONFIRMED_LOCAL_DEFAULT",
+ "decided_by": "owner",
+ "date": "2026-12-12",
+ "license_file": "AutoPKG/LICENSE",
+ "license_sha256": "6110ab8db8a71cd23c095e92915b3d8a5c5c85f1bf44d078648fc72df96c4a32",
+ "license_head": "MIT License  Copyright (c) 2026 Product-Understanding-Lazada-Alibaba  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (",
+ "processing": "local_only",
+ "real_source_text_external_transfer": "NOT_AUTHORIZED",
+ "local_research_use": "ALLOWED",
+ "pending_owner_decisions": [
+  "external model transfer remains NOT_AUTHORIZED until separately granted"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "e02-fact-schema-0.1",
+  "title": "E02-F core contracts (DEV draft)",
+  "type": "object",
+  "$defs": {
+    "decimal_string": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$"
+    },
+    "common_metadata": {
+      "type": "object",
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"}
+      }
+    },
+    "basis": {
+      "type": "object",
+      "required": ["kind", "quantity", "unit"],
+      "properties": {
+        "kind": {"enum": ["PER_PACKAGE", "PER_100G_OR_100ML", "PER_SERVING", "TOTAL"]},
+        "quantity": {"$ref": "#/$defs/decimal_string"},
+        "unit": {"type": "string"},
+        "lower": {"$ref": "#/$defs/decimal_string"},
+        "upper": {"$ref": "#/$defs/decimal_string"},
+        "threshold": {"$ref": "#/$defs/decimal_string"}
+      }
+    },
+    "evidence_link": {
+      "type": "object",
+      "required": ["evidence_id", "relation"],
+      "properties": {
+        "evidence_id": {"type": "string"},
+        "relation": {"enum": ["SUPPORTS", "CONTRADICTS", "INSUFFICIENT"]}
+      }
+    },
+    "source_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "source_id", "product_id", "source_field", "raw_text", "sha256", "snapshot_id", "language", "origin_group"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "source_id": {"type": "string"},
+        "product_id": {"type": "string"},
+        "source_field": {"type": "string"},
+        "raw_text": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "snapshot_id": {"type": "string"},
+        "source_uri": {"type": ["string", "null"]},
+        "language": {"type": "string"},
+        "origin_group": {"type": "string"}
+      }
+    },
+    "product": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "product_id", "family_id", "product_type", "type_policy_version", "variants", "source_ids"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "product_id": {"type": "string"},
+        "family_id": {"type": "string"},
+        "product_type": {"type": "string"},
+        "type_policy_version": {"type": "string"},
+        "variants": {"type": "array"},
+        "source_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "subject_id", "product_id", "subject_kind", "quantity", "count_unit", "identity_evidence_ids"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "subject_id": {"type": "string"},
+        "product_id": {"type": "string"},
+        "subject_kind": {"enum": ["PRODUCT", "VARIANT", "PACKAGE", "INGREDIENT"]},
+        "parent_id": {"type": ["string", "null"]},
+        "quantity": {"type": ["integer", "null"]},
+        "count_unit": {"type": ["string", "null"]},
+        "identity_evidence_ids": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "ontology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "attribute_id", "version", "definition", "value_type", "dimension", "allowed_units", "canonical_unit", "basis_policy", "state_policy", "subject_policy", "applicability", "relations", "evidence_policy", "risk_policy", "status", "provenance", "approval_ref"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "attribute_id": {"type": "string"},
+        "version": {"type": "string"},
+        "definition": {"type": "string"},
+        "value_type": {"type": "string"},
+        "dimension": {"type": "string"},
+        "allowed_units": {"type": "array"},
+        "canonical_unit": {"type": ["string", "null"]},
+        "basis_policy": {"type": "object"},
+        "state_policy": {"type": "object"},
+        "subject_policy": {"type": "object"},
+        "applicability": {"type": "object"},
+        "relations": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["relation", "target_attribute_id", "target_version"], "properties": {"relation": {"enum": ["EQUIVALENT", "IS_A", "COMPONENT_OF", "DECLARATION_OF", "DERIVABLE_FROM", "SUPERSEDES"]}, "target_attribute_id": {"type": "string"}, "target_version": {"type": "string"}}}},
+        "evidence_policy": {"type": "object"},
+        "risk_policy": {"type": "object"},
+        "status": {"type": "string"},
+        "provenance": {"type": "string"},
+        "approval_ref": {"type": ["string", "null"]}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "evidence_id", "source_id", "source_sha256", "start", "end", "quote", "context_refs", "discovery_method", "source_group"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "evidence_id": {"type": "string"},
+        "source_id": {"type": "string"},
+        "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "start": {"type": "integer"},
+        "end": {"type": "integer"},
+        "quote": {"type": "string"},
+        "context_refs": {"type": "array"},
+        "discovery_method": {"type": "string"},
+        "source_group": {"type": "string"}
+      }
+    },
+    "candidate_fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schema_version", "created_version", "recorded_time", "source_ref", "fact_id", "product_id", "subject_id", "subject_kind", "attribute_id", "attribute_version", "raw_value", "normalized_value", "unit", "basis", "product_state", "qualifier", "assertion_kind", "evidence_ids", "derivation_ref", "source_assertor", "valid_time", "status", "unknown_reasons", "evidence_links"],
+      "properties": {
+        "schema_version": {"const": "e02-draft-0.1"},
+        "created_version": {"type": "string"},
+        "recorded_time": {"type": "string"},
+        "source_ref": {"type": "string"},
+        "fact_id": {"type": "string"},
+        "product_id": {"type": "string"},
+        "subject_id": {"type": "string"},
+        "subject_kind": {"enum": ["PRODUCT", "VARIANT", "PACKAGE", "INGREDIENT"]},
+        "attribute_id": {"type": "string"},
+        "attribute_version": {"type": "string"},
+        "raw_value": {"type": ["string", "null"]},
+        "normalized_value": {"anyOf": [{"$ref": "#/$defs/decimal_string"}, {"type": "null"}]},
+        "unit": {"type": ["string", "null"]},
+        "basis": {"$ref": "#/$defs/basis"},
+        "product_state": {"type": "string"},
+        "qualifier": {"enum": ["EXACT", "APPROXIMATE", "RANGE", "LESS_THAN", "GREATER_THAN"]},
+        "assertion_kind": {"enum": ["SOURCE", "COMPUTED"]},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}},
+        "derivation_ref": {"type": ["string", "null"]},
+        "source_assertor": {"type": "string"},
+        "valid_time": {"type": ["string", "null"]},
+        "status": {"enum": ["ASSERTED", "PARTIAL", "UNKNOWN"]},
+        "unknown_reasons": {"type": "array", "items": {"type": "string"}},
+        "evidence_links": {"type": "array", "items": {"$ref": "#/$defs/evidence_link"}}
+      }
+    }
+  }
+}

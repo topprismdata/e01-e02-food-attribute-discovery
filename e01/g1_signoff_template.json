@@ -1,0 +1,15 @@
+{
+ "decision": "PENDING_REVIEW",
+ "approver": "",
+ "frozen_numbers": {
+  "pilot_total": 80,
+  "dev": 24,
+  "eval": 56,
+  "audit_total": 400,
+  "precision_min": 0.95,
+  "wilson_min": 0.9
+ },
+ "screening_protocol_sha256": "",
+ "evaluation_protocol_sha256": "",
+ "steps": "1) set evaluation_protocol.json status to APPROVED 2) compute sha256 of screening_protocol.json and evaluation_protocol.json 3) copy this template to g1_signoff.json, fill approver and both shas, set decision APPROVED 4) rerun python3 -m e01.screening_audit gate and python3 -m e01.check_a1; any later protocol edit invalidates shas and requires re-sign"
+}

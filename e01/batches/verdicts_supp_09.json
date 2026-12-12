@@ -1,0 +1,252 @@
+{
+ "4181502270.TH": {
+  "state": "UNCERTAIN",
+  "reason": "明确为食用葵花籽油但目标品类归属待定",
+  "evidence_span": "Naturel 100% Refined Sunflower Oil"
+ },
+ "4512072843.TH": {
+  "state": "EXCLUDE",
+  "reason": "本田汽车后门电动玻璃升降器配件",
+  "evidence_span": "รางยกกระจกไฟฟ้า HONDA"
+ },
+ "4330875969.TH": {
+  "state": "EXCLUDE",
+  "reason": "火山喷发科学实验玩具套装",
+  "evidence_span": "ชุดการทดลองภูเขาไฟระเบิด"
+ },
+ "2296381612.TH": {
+  "state": "EXCLUDE",
+  "reason": "酒店走廊地毯家居用品",
+  "evidence_span": "พรมโรงแรมทางเดินระเบียง"
+ },
+ "2755539561.TH": {
+  "state": "EXCLUDE",
+  "reason": "厨房壁挂式不锈钢置物架",
+  "evidence_span": "ชั้นวางของแบบแขวนผนัง"
+ },
+ "745436509.TH": {
+  "state": "EXCLUDE",
+  "reason": "加厚蓝色毛巾纺织用品",
+  "evidence_span": "ผ้าขนหนู แบบหนา 27x54 นิ้ว"
+ },
+ "5719611905.TH": {
+  "state": "EXCLUDE",
+  "reason": "三星变频衣物烘干机",
+  "evidence_span": "Samsung เครื่องอบผ้าฝาหน้า Inverter"
+ },
+ "712802548.TH": {
+  "state": "EXCLUDE",
+  "reason": "人体润滑凝胶非食品",
+  "evidence_span": "เจลหล่อลื่น ขนาด 15 กรัม"
+ },
+ "5828995344.TH": {
+  "state": "EXCLUDE",
+  "reason": "人体工学电脑办公座椅",
+  "evidence_span": "เก้าอี้โต๊ะคอมพิวเตอร์"
+ },
+ "5912800098.TH": {
+  "state": "EXCLUDE",
+  "reason": "女童猫咪造型发箍饰品",
+  "evidence_span": "ที่คาดผมรูปแมว"
+ },
+ "751208849.TH": {
+  "state": "EXCLUDE",
+  "reason": "电子钱包充值服务",
+  "evidence_span": "True Wallet 90 บาท เติมเงิน"
+ },
+ "1108786950.TH": {
+  "state": "EXCLUDE",
+  "reason": "三星固态硬盘存储设备",
+  "evidence_span": "4 TB SSD (เอสเอสดี) SAMSUNG 860 QVO"
+ },
+ "2162700277.TH": {
+  "state": "EXCLUDE",
+  "reason": "相机电池及存储卡收纳盒",
+  "evidence_span": "LENSGO Camera Battery Case D810"
+ },
+ "2519865228.TH": {
+  "state": "EXCLUDE",
+  "reason": "丰田汽车驱动轴配件",
+  "evidence_span": "หัวเพลาขับGSP(หัวนอก)"
+ },
+ "4865879568.TH": {
+  "state": "EXCLUDE",
+  "reason": "手机及卡片便携收纳包",
+  "evidence_span": "กระเป๋าห้อยคอและสะพายข้าง"
+ },
+ "5572534285.TH": {
+  "state": "EXCLUDE",
+  "reason": "染发用硅胶帽美容工具",
+  "evidence_span": "model=[Hair Dye Cap]"
+ },
+ "3813131173.TH": {
+  "state": "EXCLUDE",
+  "reason": "铝箔托盘食品包装容器",
+  "evidence_span": "ถาดฟอยล์เหลี่ยม NO.4015"
+ },
+ "5730198838.TH": {
+  "state": "EXCLUDE",
+  "reason": "蜡笔小新卡通钥匙扣饰品",
+  "evidence_span": "พวงกุญแจเครยอนชินจัง"
+ },
+ "491864252.TH": {
+  "state": "EXCLUDE",
+  "reason": "壁球球拍及运动器材",
+  "evidence_span": "แร็คเกตสควอชรุ่น SR 100"
+ },
+ "441498543.TH": {
+  "state": "EXCLUDE",
+  "reason": "儿童便携折叠床及寝具",
+  "evidence_span": "เตียงเสริม เตียงพับ"
+ },
+ "5883117834.TH": {
+  "state": "EXCLUDE",
+  "reason": "女士银色鱼形戒指饰品",
+  "evidence_span": "แหวนปลาสีเงินวินเทจ"
+ },
+ "2293974273.TH": {
+  "state": "EXCLUDE",
+  "reason": "儿童便携塑料坐便器",
+  "evidence_span": "ห้องน้ำสำหรับเด็กพลาสติก"
+ },
+ "5771229898.TH": {
+  "state": "EXCLUDE",
+  "reason": "女士网球运动短裙服装",
+  "evidence_span": "กระโปรงสั้นกีฬาเทนนิสผู้หญิง"
+ },
+ "5275200157.TH": {
+  "state": "EXCLUDE",
+  "reason": "马桶座圈铰链固定螺丝",
+  "evidence_span": "บานพับสกรูที่นั่งชักโครก"
+ },
+ "5843163941.TH": {
+  "state": "EXCLUDE",
+  "reason": "衣物防尘保护袋收纳用品",
+  "evidence_span": "ถุงใส่เสื้อผ้า"
+ },
+ "5726942690.TH": {
+  "state": "EXCLUDE",
+  "reason": "钢架真皮座椅家具",
+  "evidence_span": "เก้าอี้เหล็กหนังแท้D107DELTA"
+ },
+ "837198563.TH": {
+  "state": "EXCLUDE",
+  "reason": "壁挂式变频空调设备",
+  "evidence_span": "แอร์ผนัง CARRIER"
+ },
+ "4155120321.TH": {
+  "state": "UNCERTAIN",
+  "reason": "疑似婴儿配方奶粉，与普通乳制品边界待定",
+  "evidence_span": "NAN GOLD Pro HA 1"
+ },
+ "4693558784.TH": {
+  "state": "EXCLUDE",
+  "reason": "新鲜进口蜜瓜不属于目标五类食品",
+  "evidence_span": "เมล่อนญี่ปุ่น เมล่อน"
+ },
+ "4544636461.TH": {
+  "state": "EXCLUDE",
+  "reason": "女士舞蹈运动鞋",
+  "evidence_span": "รองเท้าผ้าใบวอลทซ์ผู้หญิง"
+ },
+ "5874527160.TH": {
+  "state": "EXCLUDE",
+  "reason": "运动相机安装适配器配件",
+  "evidence_span": "กล้องกีฬาและอุปกรณ์เสริม"
+ },
+ "2262159490.TH": {
+  "state": "EXCLUDE",
+  "reason": "腹部塑形及腰背支撑带",
+  "evidence_span": "เข็มขัดรัดหน้าท้อง"
+ },
+ "223015653.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为恐龙造型糙米意大利面主食",
+  "evidence_span": "พาสต้าข้าวกล้องรูปไดโนเสาร์"
+ },
+ "881176206.TH": {
+  "state": "EXCLUDE",
+  "reason": "电脑固态硬盘存储设备",
+  "evidence_span": "256 GB SSD M.2 PCIe Seagate"
+ },
+ "5854482017.TH": {
+  "state": "EXCLUDE",
+  "reason": "儿童滑板车彩色飘带配件",
+  "evidence_span": "Kids Cycling Streamers Scooter Tassels"
+ },
+ "7764056.TH": {
+  "state": "EXCLUDE",
+  "reason": "汽车发动机正时系统滚轮配件",
+  "evidence_span": "ลูกรอกราวลิ้น CHEVROLET CAPTIVA"
+ },
+ "3080992017.TH": {
+  "state": "UNCERTAIN",
+  "reason": "栀子果用于饮品着色，食品级及品类待定",
+  "evidence_span": "เม็ดพุดจีน 500 กรัม เม็ดทำสีเก๊กฮวย"
+ },
+ "1805344680.TH": {
+  "state": "EXCLUDE",
+  "reason": "秋冬加绒高领保暖服装",
+  "evidence_span": "เสื้อคอเต่าปักเลื่อม"
+ },
+ "4767262889.TH": {
+  "state": "EXCLUDE",
+  "reason": "中式立领服装缝纫纸样",
+  "evidence_span": "แพทเทิร์นเสื้อคอจีนกระดุมป้าย"
+ },
+ "5915119271.TH": {
+  "state": "EXCLUDE",
+  "reason": "家庭及汽车清洁除尘掸",
+  "evidence_span": "ไม้ปัดฝุ่นขนสัตว์บริสุทธิ์"
+ },
+ "2507851147.TH": {
+  "state": "EXCLUDE",
+  "reason": "本田汽车后悬架衬套配件",
+  "evidence_span": "บูชคอม้าหลัง บู๊ชคอม้าหลัง"
+ },
+ "2686420369.TH": {
+  "state": "EXCLUDE",
+  "reason": "气动管路手动阀门接头",
+  "evidence_span": "ข้อต่อนิวเมติกส์วาล์วท่อ"
+ },
+ "5913300286.TH": {
+  "state": "EXCLUDE",
+  "reason": "女士冬季头巾服饰",
+  "evidence_span": "ผ้าโพกหัวสำหรับผู้หญิง"
+ },
+ "5891577005.TH": {
+  "state": "EXCLUDE",
+  "reason": "猫砂清洁铲宠物用品",
+  "evidence_span": "พลั่วตักทรายสัตว์เลี้ยง"
+ },
+ "3933081223.TH": {
+  "state": "EXCLUDE",
+  "reason": "家用跑步机及运动减震防滑垫",
+  "evidence_span": "ลู่วิ่งใช้ในบ้านกันเสียงกันกระแทก"
+ },
+ "103438757.TH": {
+  "state": "EXCLUDE",
+  "reason": "无人机监视器遮阳罩配件",
+  "evidence_span": "Hood บังแดดสำหรับมอนิเตอร์"
+ },
+ "2306992641.TH": {
+  "state": "EXCLUDE",
+  "reason": "夏季薄被及床上纺织用品",
+  "evidence_span": "ผ้าห่มสำหรับฤดูร้อน"
+ },
+ "1068210687.TH": {
+  "state": "EXCLUDE",
+  "reason": "电脑独立显卡硬件",
+  "evidence_span": "GEFORCE RTX 2060 SUPER WINDFORCE"
+ },
+ "2306912659.TH": {
+  "state": "EXCLUDE",
+  "reason": "便携化妆刷美容工具套装",
+  "evidence_span": "ชุดแปรงแต่งหน้า"
+ },
+ "411150379.TH": {
+  "state": "EXCLUDE",
+  "reason": "厨房抽油烟机通风管道配件",
+  "evidence_span": "CLOSE ท่อนำอากาศ"
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "food.brand": {
+  "verdict": "ACCEPT",
+  "reason": "商品对外使用的品牌名称定义明确，适用于全部五类商品，但required应理解为研究治理要求，允许明确无品牌及证据缺失状态，不得强制补造品牌。"
+ },
+ "food.manufacturer": {
+  "verdict": "ACCEPT",
+  "reason": "制造商与品牌、经销商、进口商及贸易商的角色区分明确，文本类型及五类商品的条件性适用范围合理。"
+ },
+ "food.net_mass": {
+  "verdict": "REVISE",
+  "reason": "应明确单件净质量与销售组合总净质量的包装层级，保留原始质量单位及数值，g作为规范化单位而非唯一允许的原文单位。"
+ },
+ "food.volume": {
+  "verdict": "REVISE",
+  "reason": "应明确单件净体积与组合总净体积的包装层级，保留原始单位，且不得将冲泡用水量、容器容量或复水后体积当作商品净体积。"
+ },
+ "food.serving_size": {
+  "verdict": "REVISE",
+  "reason": "Decimal类型不足以完整表达数值、单位及原始份量描述，应支持结构化数值单位与原文并存，并区分冲调前和冲调后份量。"
+ },
+ "food.ingredients": {
+  "verdict": "ACCEPT",
+  "reason": "商品配料表与制作食谱材料的边界明确，采用原文文本能够保留配料顺序、复合配料及原始声明，适用类型合理。"
+ },
+ "food.energy": {
+  "verdict": "REVISE",
+  "reason": "定义支持kJ和kcal但类型单位仅列kcal，应明确原始单位与规范化单位并存，并强制绑定每100g、每100mL、每份或每包装等计量基准及冲调状态。"
+ },
+ "food.protein": {
+  "verdict": "REVISE",
+  "reason": "现有定义仅明确每份和每包装口径，应补充每100g及每100mL口径，并区分商品原样与冲调后的蛋白质含量。"
+ },
+ "food.total_fat": {
+  "verdict": "REVISE",
+  "reason": "总脂肪与脂肪子类的语义区分正确，但缺少每100g、每100mL、每份或每包装等计量基准及商品状态约束。"
+ },
+ "food.carbohydrate": {
+  "verdict": "REVISE",
+  "reason": "除区分总碳水化合物与净碳水化合物外，还应记录计量基准及原始营养标签口径，避免将不同标签体系下的碳水化合物定义直接视为等价。"
+ },
+ "food.total_sugars": {
+  "verdict": "REVISE",
+  "reason": "总糖与糖类配料、添加糖的区分正确，但必须增加每100g、每100mL、每份或每包装等计量基准，不得根据无糖声明直接赋值为零。"
+ },
+ "food.sodium": {
+  "verdict": "REVISE",
+  "reason": "钠含量定义及mg规范化单位合理，但应补充计量基准、原始单位与商品状态，并禁止将食盐含量或钠化合物质量直接当作钠含量。"
+ },
+ "food.allergen_statement": {
+  "verdict": "ACCEPT",
+  "reason": "明确区分含有、可能含有及不含三类致敏原声明，适用范围合理，且不应将未声明解释为不存在致敏原。"
+ },
+ "food.storage_conditions": {
+  "verdict": "ACCEPT",
+  "reason": "定义明确区分未开封与开封后的储存条件，文本类型能够保留温度、环境及特殊保存要求，五类商品均适用。"
+ },
+ "food.shelf_life": {
+  "verdict": "REVISE",
+  "reason": "应明确保质期限的起算事件、时长、时间单位及适用储存条件，并区分未开封保质期限与开封后建议使用期限。"
+ },
+ "food.origin_country": {
+  "verdict": "ACCEPT",
+  "reason": "原产国作为独立属性适用于五类商品，但应仅接受明确商品原产地声明，不得以品牌所属国、发货国或食品历史起源替代。"
+ },
+ "food.flavor": {
+  "verdict": "ACCEPT",
+  "reason": "风味声明与实际配料的语义边界明确，且已规定与milk_flavor子属性不重复计分，适用范围合理。"
+ },
+ "food.packaging_type": {
+  "verdict": "REVISE",
+  "reason": "包装类型定义过于宽泛，应区分直接接触食品的包装、外层销售组合包装及运输包装，并避免将包装数量、材料和容器形态混为同一属性。"
+ },
+ "food.form": {
+  "verdict": "REVISE",
+  "reason": "应明确记录商品销售状态下的物理形态，并区分配料形态、冲调后形态及食品造型，同时建立受控枚举值及扩展登记规则。"
+ },
+ "food.total_weight": {
+  "verdict": "REVISE",
+  "reason": "明确包含包装的重量这一限定正确，但应补充单件销售包装毛重、组合包装毛重与运输毛重的层级区别，并保留原始质量单位。"
+ },
+ "food.added_sugars": {
+  "verdict": "REVISE",
+  "reason": "应增加定量含量的计量基准，并明确不得由添加糖配料表、总糖数值或无添加糖声明推导添加糖定量值。"
+ },
+ "food.key_ingredient": {
+  "verdict": "ACCEPT",
+  "reason": "突出宣称的实际商品成分与一般配料表、风味宣传具有可区分的语义边界，文本类型及条件性适用范围合理。"
+ },
+ "food.salt_content": {
+  "verdict": "REVISE",
+  "reason": "应补充计量基准，并区分明确声明的食盐含量与按钠含量折算的盐当量，同时由专家核验USDA FoodData Central对应的具体来源字段。"
+ },
+ "food.caffeine_content": {
+  "verdict": "REVISE",
+  "reason": "定量咖啡因与咖啡因声明的隔离正确，但应明确每100g、每100mL、每份或每包装等计量基准，并区分原始商品与冲泡后饮品。"
+ },
+ "food.sugar_claim": {
+  "verdict": "ACCEPT",
+  "reason": "无糖、低糖及无添加糖等声明与总糖、添加糖定量事实已明确隔离，定义和五类商品适用范围合理。"
+ },
+ "food.carbonation": {
+  "verdict": "ACCEPT",
+  "reason": "含气状态作为非酒精饮料的专属扩展属性具有合理性，应仅依据明确含气或不含气声明，不得根据饮料类别推断默认状态。"
+ },
+ "food.milk_fat_content": {
+  "verdict": "REVISE",
+  "reason": "定义支持质量百分比但类型单位仅列g，应增加百分比及其分母口径，区分成品乳脂比例、干物质乳脂比例与总脂肪，并扩展至其他明确声明乳脂含量的含乳食品。"
+ },
+ "food.lactose": {
+  "verdict": "REVISE",
+  "reason": "应补充乳糖定量含量的计量基准，并将适用范围扩展至含乳糖声明的调味品、零食及谷物制品，而非仅限乳制品和饮料。"
+ },
+ "food.live_cultures": {
+  "verdict": "REVISE",
+  "reason": "应明确区分活菌存在性声明、菌种菌株身份及活菌定量信息，定量值须保留CFU等单位、计量基准及声明对应的时间状态。"
+ },
+ "food.milk_ingredient": {
+  "verdict": "REVISE",
+  "reason": "适用范围遗漏可能含乳成分的调味品及谷物制品，同时应明确乳源成分与植物奶、乳味香精及仅有交叉接触风险的致敏原声明之间的区别。"
+ },
+ "food.milk_flavor": {
+  "verdict": "REVISE",
+  "reason": "应明确该属性仅表示牛奶或乳味风味宣称，而非所有乳制品的口味选项，并将适用范围扩展至具有明确乳味声明的谷物制品及其他食品。"
+ },
+ "food.oil_type": {
+  "verdict": "REVISE",
+  "reason": "现有定义同时涉及商品自身油脂类型与配料油脂类型，容易产生主体混淆，建议限定为食用油脂商品自身类型，并将其他食品中的油脂成分归入配料或关键成分属性。"
+ },
+ "food.pungency": {
+  "verdict": "REVISE",
+  "reason": "辣度属性也适用于辣味方便面等grain_staple商品，应扩展适用范围，并区分明确的定性辣度等级与仅有辣椒配料或辣味名称的证据。"
+ },
+ "food.sweetener_type": {
+  "verdict": "ACCEPT",
+  "reason": "甜味剂具体种类与糖类成分的区分明确，文本类型能够保留原始成分名称，五类商品的条件性适用范围合理。"
+ },
+ "food.grain_type": {
+  "verdict": "REVISE",
+  "reason": "仅适用于grain_staple过窄，燕麦饮料、米果及谷物棒同样可能明确声明粮食种类，应按谷物主体或明确谷物成分条件扩展适用范围，并保留加工形态与粮食种类的区别。"
+ },
+ "food.preparation_method": {
+  "verdict": "ACCEPT",
+  "reason": "直接食用、冲泡、复水及烹调方式的语义范围合理，适用于五类商品，但应排除仅涉及其他食品制作的无关食谱及泛化营销描述。"
+ },
+ "food.net_content": {
+  "verdict": "ACCEPT",
+  "reason": "作为净质量、净体积及净数量的结构性上位概念定义合理，前提是该父属性不独立参与评价计分且不允许跨物理量换算。"
+ },
+ "food.net_count": {
+  "verdict": "REVISE",
+  "reason": "应明确净数量指商品内明确计数的食品单元，区分食品件数、独立包装件数和外层销售组合数量，不能将任意包装数量或销售单位自动视为净含量。"
+ },
+ "food.caffeine_claim": {
+  "verdict": "ACCEPT",
+  "reason": "咖啡因定性声明与定量含量已明确隔离，所有五类商品均可条件性适用，但不得因商品通常不含咖啡因而自动生成声明。"
+ },
+ "food.lactose_claim": {
+  "verdict": "ACCEPT",
+  "reason": "乳糖相关声明与实际乳糖定量值的区分明确，含乳食品及其他明确声明乳糖状态的食品均可条件性适用。"
+ },
+ "food.fat_claim": {
+  "verdict": "ACCEPT",
+  "reason": "低脂、无脂及无反式脂肪等声明与定量脂肪含量已明确隔离，五类商品均可适用，并应保留声明针对的具体脂肪类别。"
+ },
+ "food.dietary_claim": {
+  "verdict": "REVISE",
+  "reason": "应明确饮食声明的类型化分类及与sugar_claim、fat_claim、caffeine_claim、lactose_claim的互斥或优先归类规则，避免同一声明重复计分，并区分普通饮食声明与认证声明。"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "repo": "D:\\projects\\AutoPKG",
+ "head": "d0f15e3eb8eb3c870e404b5582b8c2a58b38b550",
+ "blobs": {
+  ".DS_Store": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+  "lazada_autopkg_kg_edges.csv": "4707bfa41d61efca3c75bdee903f85445f1cb079",
+  "lazada_autopkg_kg_nodes.csv": "3e369a76237eddb72893e506481cb906d7b928b3",
+  "lazada_autopkg_product_data_file_path.csv": "d62993ef92c4b426c0a686b1239382b4a87bb94b",
+  "lazada_autopkg_product_data_url.csv": "cba7b367fcb0268adcf4ee5930c19ee932448ff7"
+ },
+ "files": {
+  "lazada_autopkg_kg_nodes.csv": {
+   "path": "data/lazada_autopkg_kg_nodes.csv",
+   "sha256": "f8af1ba9dd326cd68fccd4343f6ab310d8eb99fd88dda4138579f4acf32e45cd",
+   "bytes": 43584837,
+   "rows": 133920
+  },
+  "lazada_autopkg_kg_edges.csv": {
+   "path": "data/lazada_autopkg_kg_edges.csv",
+   "sha256": "997ac65b1e049b0e58846c8eb8359927858b9d9bb45bcea8118237870387b812",
+   "bytes": 84145710,
+   "rows": 565728
+  },
+  "lazada_autopkg_product_data_url.csv": {
+   "path": "data/lazada_autopkg_product_data_url.csv",
+   "sha256": "fe0098e89148e2412ecc9e9ca623ccca3ae1fb275e3e7af0d87ae2028a77b360",
+   "bytes": 44092331,
+   "rows": 36927
+  },
+  "lazada_autopkg_product_data_file_path.csv": {
+   "path": "data/lazada_autopkg_product_data_file_path.csv",
+   "sha256": "67301cb78c7f1b3b77855d5c067af84b678f4a620ec2e9d907bd24fce8b1ff40",
+   "bytes": 71320748,
+   "rows": 36927
+  }
+ },
+ "images_classification": {
+  "lazada_autopkg_product_data_url.csv": {
+   "url": 0,
+   "local": 36005,
+   "empty": 922
+  },
+  "lazada_autopkg_product_data_file_path.csv": {
+   "url": 36801,
+   "local": 69,
+   "empty": 57
+  }
+ },
+ "authorization": {
+  "intended_use": "INTERNAL_RESEARCH",
+  "rights_status": "UNVERIFIED",
+  "external_distribution": "BLOCKED",
+  "commercial_use": "BLOCKED"
+ }
+}

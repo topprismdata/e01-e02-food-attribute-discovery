@@ -1,0 +1,252 @@
+{
+ "1": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Yarem仅为标题中Geenear Yarem品牌式名称的一部分，不能独立确认。"
+ },
+ "2": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.flavor",
+  "reason": "Apple处于Apple Pie风味描述中，完整风味证据应为Apple Pie，实际品牌为Kixx。"
+ },
+ "3": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "ping是keping的截断子串，属于食品形态描述而非品牌。"
+ },
+ "4": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Fontana位于果汁饮料标题开头的明确品牌位置。"
+ },
+ "5": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Choco是Chocolate的截断子串，不能作为完整品牌或风味值证据，实际品牌为Arla。"
+ },
+ "6": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Qiaoduo位于巧克力糖果商品名称的品牌位置。"
+ },
+ "7": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "ins是instant的截断子串，属于方便面类别描述而非品牌。"
+ },
+ "8": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Excelso位于胶囊咖啡商品名称的明确品牌位置。"
+ },
+ "9": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.form",
+  "reason": "Lollipop在Samosa商品名称中描述棒棒糖式食品形态，而非品牌。"
+ },
+ "10": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "AND为英文连接词，不具有品牌语义。"
+ },
+ "11": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Nestle为上层品牌标识，具体商品品牌为Milo，当前证据不宜替代商品品牌。"
+ },
+ "12": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Ric是Rice的截断子串，属于粮食类别描述，实际品牌为Jing Si。"
+ },
+ "13": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "California Farms位于炼乳商品名称的品牌位置。"
+ },
+ "14": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "uni是Kuning的截断子串，属于黄色面条描述，不是品牌。"
+ },
+ "15": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "CAP PANDA明确表示熊猫牌，PANDA承担商品品牌标识作用。"
+ },
+ "16": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "AOKA位于面包商品名称的明确品牌位置。"
+ },
+ "17": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Diamond位于牛奶商品名称的明确品牌位置。"
+ },
+ "18": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "by kipantry明确标示该饮品的对外品牌式名称。"
+ },
+ "19": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "amila是Camilan休闲食品类别词的截断子串，实际品牌为Sanfood。"
+ },
+ "20": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Kapal Api为咖啡粉商品标题开头的完整品牌名称。"
+ },
+ "21": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "sia是Malaysia的截断子串，属于国家名称的一部分，实际品牌为La Rosee。"
+ },
+ "22": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "ALE是促销词SALE的截断子串，不是品牌标识。"
+ },
+ "23": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Choco是Chocolate的截断子串，不能作为完整品牌或风味值证据。"
+ },
+ "24": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品dietary_needs字段明确声明Caffeine Free，仅支持无咖啡因声明，不证明定量含量。"
+ },
+ "25": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确列出Caffeine Free，支持咖啡因声明属性。"
+ },
+ "26": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "营养信息明确列出Carbohydrate及克数，支持定量总碳水化合物属性；计量基准仍须完整提取。"
+ },
+ "27": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "SPARKLING位于商家多类商品推广标签中，并非该方便面的含气状态声明。"
+ },
+ "28": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品dietary_needs字段明确声明Halal。"
+ },
+ "29": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "vegan出现在与其他发酵菌种产品比较的语境中，并非当前商品的饮食声明。"
+ },
+ "30": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确列出Halal饮食声明。"
+ },
+ "31": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "椰奶粉商品dietary_needs字段明确声明Halal。"
+ },
+ "32": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "烧烤调味酱商品规格明确列出Halal声明。"
+ },
+ "33": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "片段疑似品牌整体宣传，缺少明确指向当前蛋黄酱商品的主体证据。"
+ },
+ "34": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "燕麦奶商品dietary_needs字段明确声明Vegan。"
+ },
+ "35": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "谷物早餐商品规格明确列出Halal饮食声明。"
+ },
+ "36": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品dietary_needs字段明确声明Gluten Free，支持饮食声明属性。"
+ },
+ "37": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "食用油商品规格明确声明Halal，但不单独证明各变体均获得认证。"
+ },
+ "38": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "鱼肉脆片商品规格明确列出Halal声明。"
+ },
+ "39": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "牛奶商品dietary_needs字段明确声明Halal。"
+ },
+ "40": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "胶囊咖啡商品规格明确列出Halal饮食声明。"
+ },
+ "41": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "牛肉萨莫萨商品规格明确声明Halal。"
+ },
+ "42": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "方便面商品dietary_needs字段明确声明Halal。"
+ },
+ "43": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "美禄冲调饮品规格明确列出HALAL声明。"
+ },
+ "44": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品描述明确声明Vegan product，主体为当前食品。"
+ },
+ "45": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品描述明确声明产品获得Halal认证，支持声明属性，但不独立验证认证真实性。"
+ },
+ "46": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "面条商品dietary_needs字段明确列出HALAL声明。"
+ },
+ "47": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Produk HALAL MUI明确声明当前蚝油商品的清真认证信息。"
+ },
+ "48": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "SERTIFIKASI HALAL明确指向Aoka面包商品的清真认证声明。"
+ },
+ "49": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "PRODUK HALAL明确声明当前布丁商品为清真食品。"
+ },
+ "50": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "营养表明确声明每100g能量约201kJ，并另列每份能量252kJ，数值、单位及计量基准均有支持。"
+ }
+}

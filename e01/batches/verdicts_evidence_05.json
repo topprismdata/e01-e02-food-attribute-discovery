@@ -1,0 +1,252 @@
+{
+ "1": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "1kg为面条商品标示质量，应归入净质量子属性，不重复计入结构性父属性。"
+ },
+ "2": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.volume",
+  "reason": "510ML为蚝油商品标示容量，适用净体积子属性。"
+ },
+ "3": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "Mỗi Lon 1kg明确声明每罐炼乳质量为1kg，应保留六罐组合包装层级。"
+ },
+ "4": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "SIZE字段仅标示10PCS，无法明确数量对应食品内容物还是销售包装单位。"
+ },
+ "5": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Lollipop Size明确列出10件、2件及6件食品数量选项，支持净数量属性。"
+ },
+ "6": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Unit: 1 pcs描述单个销售包装单位，不能证明包装内食品的实际净数量。"
+ },
+ "7": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "4x23.5g明确标示每件谷物棒质量为23.5g，应保留完整组合规格。"
+ },
+ "8": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题1kg明确标示面包糠商品质量，支持净质量属性。"
+ },
+ "9": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "300g为奶酪商品标示质量，支持净质量属性，但不能据此确定沥干重量。"
+ },
+ "10": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "220g明确标示当前巧克力商品质量，并非配料或食谱用量。"
+ },
+ "11": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Net content: 500g直接声明当前糯米粉商品净质量。"
+ },
+ "12": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "580g为当前烧烤调味酱商品标示质量。"
+ },
+ "13": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题24oz 680g明确标示意大利面酱商品质量，应保留原始计量表达。"
+ },
+ "14": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "361g为草莓果酱商品标示质量，支持净质量属性。"
+ },
+ "15": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Chai 450G明确标示每瓶辣椒酱质量450g，应与两瓶组合数量区分。"
+ },
+ "16": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "2KG明确标示当前大米商品质量。"
+ },
+ "17": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Net Weight: 2g x 30 tea bags明确声明每袋茶净质量2g，应保留完整组合规格。"
+ },
+ "18": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Total net content=[720g]直接声明商品总净质量720g。"
+ },
+ "19": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "525g明确标示当前谷物早餐商品质量。"
+ },
+ "20": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题明确标示袋装美禄商品质量800g，仅确认该声明存在，不独立确认实际净质量。"
+ },
+ "21": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "净重标签明确声明当前米果商品净质量为280g。"
+ },
+ "22": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "397g明确标示当前有机炼乳商品质量。"
+ },
+ "23": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "1kg为当前面条商品标示质量，支持净质量属性。"
+ },
+ "24": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Mỗi Lon 1kg明确声明每罐炼乳质量1kg，不应误认为六罐组合总质量。"
+ },
+ "25": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Olive Oil仅为意大利面酱配料表中的油脂成分，不代表商品自身的油脂类型。"
+ },
+ "26": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Extra Virgin Olive Oil明确描述商品自身为特级初榨橄榄油，支持油脂种类属性。"
+ },
+ "27": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Xuất xứ : Việt Nam明确声明当前碎米商品原产国为越南，应保留完整字段值。"
+ },
+ "28": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "该段描述康普茶约两千年前起源于远东的历史，并非当前商品原产国声明。"
+ },
+ "29": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Country of Origin : Malaysia明确声明当前巧克力商品原产国为马来西亚。"
+ },
+ "30": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Made in Netherlands明确声明商品生产国为荷兰，Nestle Australia不应误作原产国。"
+ },
+ "31": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "made in USA明确提供果酱商品的美国制造来源声明，应补全国家名称片段。"
+ },
+ "32": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Xuất xứ: Ai Cập明确声明当前奶酪商品原产国为埃及。"
+ },
+ "33": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Country of Origin : FRANCE明确声明当前橙子果酱商品原产国为法国。"
+ },
+ "34": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "made in the USA直接修饰当前California Farms炼乳商品，支持美国原产声明。"
+ },
+ "35": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Xuất xứ: Malaysia明确声明当前炼乳商品原产国为马来西亚。"
+ },
+ "36": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "标题同时出现Squeeze Bottle与2 Bags，包装类型及层级存在歧义，不能可靠确认瓶装属性。"
+ },
+ "37": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "230ml * 2 Bottles明确声明烧烤酱采用瓶装，并包含两瓶组合规格。"
+ },
+ "38": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Three Bottles Of Runpeng Garlic And Chili Sauce明确指向当前调味酱的瓶装形式。"
+ },
+ "39": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "in tin can明确声明当前月饼组合使用金属罐包装，应保留完整包装描述。"
+ },
+ "40": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Pouch 800 g明确描述当前美禄冲调饮品采用袋装形式。"
+ },
+ "41": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "brew device和brew recipe仅泛称影响咖啡品尝结果的变量，未提供具体冲泡方式。"
+ },
+ "42": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Protein 10g明确提供香草口味商品的定量蛋白质声明，计量基准应结合完整营养信息确认。"
+ },
+ "43": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "营养表明确声明每100g蛋白质约1.8g、每份约2.2g，具有数值、单位及计量基准。"
+ },
+ "44": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Cay Đậm明确描述商品浓烈辣味，支持定性辣度属性，应保留完整描述，不推断具体辣度数值。"
+ },
+ "45": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.flavor",
+  "reason": "salty描述燕麦商品的咸味，720g为商品质量而非食盐含量，不支持定量食盐属性。"
+ },
+ "46": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Serving Size 50g及1 mug cake per serving明确声明每份食用量及对应份量描述。"
+ },
+ "47": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Hạn sử dụng及自生产日起的描述支持保质期限属性存在，但缺少时间单位，仅达到E1，不得自行补为12个月。"
+ },
+ "48": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Shelf life: 365 days明确声明商品保质期限为365天，应补全时间单位。"
+ },
+ "49": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Expiry_Date字段实际值为12 Tháng即12个月，语义属于保质期限而非具体到期日期。"
+ },
+ "50": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确声明自生产日起保质12个月，与前文开封后一个月内食用完毕的要求应分别记录。"
+ }
+}

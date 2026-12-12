@@ -1,0 +1,88 @@
+category,product_id,original_attribute_id,gpt_decision,final_attribute_id,gpt_reason,product_title
+REJECT,5263045984.PH,food.carbonation,REJECT,,SPARKLING位于商家多类商品推广标签中，并非该方便面的含气状态声明。,SHIN RAMYUN TOM-YUM NOODLES AND STIR FRIED TOM-YUM NOODLES
+REJECT,1557733839.VN,food.dietary_claim,REJECT,,vegan出现在与其他发酵菌种产品比较的语境中，并非当前商品的饮食声明。,MEN LÀM SỮA CHUA KEFIR TỐT CHO SỨC KHOẺ HỘP 6 GÓI
+REJECT,2297144606.SG,food.dietary_claim,REJECT,,片段疑似品牌整体宣传，缺少明确指向当前蛋黄酱商品的主体证据。,Love Handle Plant-based Mayonnaise
+REJECT,1557733839.VN,food.flavor,REJECT,,flavor字段实际承载发酵菌种类别及包装数量选项，并非食品风味。,MEN LÀM SỮA CHUA KEFIR TỐT CHO SỨC KHOẺ HỘP 6 GÓI
+REJECT,1912749036.PH,food.flavor,REJECT,,Flavor是Flavorful的局部子串，Naturally Flavorful属于泛化美味宣传，未明确具体风味。,Fiesta Coconut Milk Powder 40g | The Original Instant Gata
+RECLASSIFY,2014881260.SG,food.flavor,RECLASSIFY,food.net_mass,flavor字段实际值为500g，表达商品标示重量而非风味，应使用完整数值及单位作为证据。,(High Quality Courier) Golden Dragon Fish Water Mill Glutinous Rice Fl
+REJECT,213934032.VN,food.flavor,REJECT,,该段描述日本消费者普遍偏好的天然风味，并非当前味醂商品的具体风味。,GIA VỊ NẤU ĂN NHẬT BẢN MIRIN TAKARA 600ML
+REJECT,2839025409.VN,food.flavor,REJECT,,Mặc định意为默认选项，未提供实际风味值。,Combo 2 Chai Tương ớt Knorr Tròn 5 Vị Cay Đậm Chai 450G
+REJECT,2951162340.VN,food.flavor,REJECT,,该片段讨论搭配冲调时咖啡及茶的风味，并非燕麦奶自身风味，属于主体错位。,Sữa yến mạch Oatside hộp 1L - THÙNG 6 HỘP
+REJECT,3007033864.SG,food.flavor,REJECT,,flavor是flavorful的局部子串，泛化美味描述未明确具体风味，杏仁成分也不能直接替代风味声明。,Alvas / Taj Mahal Badam Milk 300ml
+REJECT,3062378462.MY,food.flavor,REJECT,,Flavor字段后仅有占位符，未填写任何有效风味值。,Nestle Nestum All Family Cereal Original Soft Pack - (Size: 225g / 450
+REJECT,314906781.SG,food.flavor,REJECT,,various flavors仅泛称多种风味，未明确具体口味或确定的混合风味商品选项。,Royal Family Japanese Mochi
+RECLASSIFY,3206745077.SG,food.flavor,RECLASSIFY,food.sugar_claim,flavor字段实际区分含糖与无糖商品变体，而非不同风味，应分别保留对应糖声明。,【500g】Jobs tears powder 熟红豆薏米枸杞粉红枣粉代餐粉粥粉薏仁粉早餐食品冲饮代餐粉
+REJECT,3333307112.SG,food.flavor,REJECT,,intense flavor profile仅泛称咖啡风味浓郁，未提供可明确识别的具体风味值。,Wasa Coffee | Panama La Santa Washed | Coffee Beans
+RECLASSIFY,3534614892.SG,food.flavor,RECLASSIFY,food.net_mass,flavor字段实际承载不同重量及袋数的销售规格，支持变体标示重量，而非不同风味。,Many Blessings 1300g Milk Thousand Layer Toast Bread   Whole Breakfast
+RECLASSIFY,3763356119.MY,food.flavor,RECLASSIFY,food.oil_type,Flavor字段实际列出鳄梨油、椰子油、橄榄油等不同食用油种类，而非风味。,Country Farm Organic Extra Virgin Olive Oil 250ml (Assorted)
+REJECT,4705346942.MY,food.flavor,REJECT,,Not Specified明确表示风味未指定，不构成有效风味证据。,Keropok keping ikan kuala 1226 besut murah syiling . 👌
+REJECT,4779447511.PH,food.flavor,REJECT,,vibrant flavors属于果汁产品泛化营销描述，未指明当前商品的具体风味。,Fontana Active Orange & Carrot Nectar Prism 3L
+REJECT,5263045984.PH,food.flavor,REJECT,,当前flavor字段值为Not Specified，无有效风味证据；其他变体字段中的风味可另行补录。,SHIN RAMYUN TOM-YUM NOODLES AND STIR FRIED TOM-YUM NOODLES
+REJECT,901910023.PH,food.flavor,REJECT,,该段属于品牌整体健康饮食理念宣传，未声明当前商品的具体风味。,Chia Seeds Chocolate Pudding Low Carb No Sugar Added 50g LCIF Lets Get
+REJECT,1392788557.PH,food.form,REJECT,,Powder属于配料Baking Powder的名称，不能证明松饼预拌商品自身的物理形态。,Keto Mug Cake Mix 50g (1 serving) Keto and Low Carb Approved
+REJECT,1403154053.SG,food.form,REJECT,,Powder描述配料Organic Garlic Powder的形态，不是当前意大利面酱商品的物理形态。,Macro Organic Pasta Sauce Bolognese (3x500g) Tripac
+REJECT,1871448962.MY,food.form,REJECT,,Powder属于巧克力配料Cocoa Powder的名称，不能据此认定商品为粉末状。,Barnsberry Novelty Raisin (HS) Chocolate - 220g
+REJECT,314906781.SG,food.form,REJECT,,powder描述麻薯馅料中的绿茶粉配料形态，并非麻薯商品自身的物理形态。,Royal Family Japanese Mochi
+REJECT,700158534.SG,food.form,REJECT,,Powder描述配料Soy Sauce Powder的形态，不能证明米果商品自身为粉末状。,Jing Si Black Brown Rice Cracker 净斯 黑糙米米果 （铝袋）
+REJECT,1653791248.VN,food.ingredients,REJECT,,Thành phần后主要列出有机酸、维生素及酶等组成成分，无法可靠确认其为商品实际投料配料表。,Trà Bất Tử Kombucha Dừa 330ML
+RECLASSIFY,2951162340.VN,food.key_ingredient,RECLASSIFY,food.dietary_claim,100% nguồn gốc thực vật表示百分百植物来源，支持植物基饮食声明，但未指明具体关键成分。,Sữa yến mạch Oatside hộp 1L - THÙNG 6 HỘP
+RECLASSIFY,2961961012.VN,food.key_ingredient,RECLASSIFY,food.milk_ingredient,100% từ sữa明确声明商品以乳为原料，适用更具体的乳成分子属性，应补全原文片段，不重复计分。,Combo 5 Hộp Phô mai Labanita 16 miếng 240g nhập khẩu Ai Cập
+REJECT,344838991.SG,food.key_ingredient,REJECT,,100% natural仅为天然属性宣传，不是具体成分名称；相邻made with organic tomatoes可另行提取为关键成分证据。,Kirei Kagome Ketchup Organic Tomatoes Ketchup
+REJECT,4779447511.PH,food.key_ingredient,REJECT,,100% natural juices属于泛化天然果汁宣传，未明确声明当前商品的具体关键成分。,Fontana Active Orange & Carrot Nectar Prism 3L
+REJECT,5263045984.PH,food.key_ingredient,REJECT,,100% AUTHENTIC描述商家所售韩国商品的真实性，不涉及当前方便面的实际成分。,SHIN RAMYUN TOM-YUM NOODLES AND STIR FRIED TOM-YUM NOODLES
+REJECT,1912749036.PH,food.milk_ingredient,REJECT,,Coconut Milk为植物来源椰奶，不属于牛奶成分；同一配料表中的Sodium Caseinate可另行作为乳成分证据。,Fiesta Coconut Milk Powder 40g | The Original Instant Gata
+REJECT,2297144606.SG,food.milk_ingredient,REJECT,,Soy milk为植物来源豆奶，不能作为牛奶或乳源成分证据。,Love Handle Plant-based Mayonnaise
+RECLASSIFY,1484985000.MY,food.net_content,RECLASSIFY,food.net_mass,4x23.5g明确声明每件谷物棒质量23.5g及组合数量，应保留完整包装层级，归入净质量子属性。,NESTLE MILO Chocolate Cereal Bar Multipack 4x23.5g
+RECLASSIFY,1612558717.MY,food.net_content,RECLASSIFY,food.net_mass,标题1kg为面包糠商品标示质量，适用净质量子属性，不重复计入Net Content。,Bon Chef White Panko Bread Crumbs 1kg
+RECLASSIFY,1653791248.VN,food.net_content,RECLASSIFY,food.volume,330ML明确为康普茶商品标示容量，适用净体积子属性。,Trà Bất Tử Kombucha Dừa 330ML
+RECLASSIFY,1694390766.PH,food.net_content,RECLASSIFY,food.net_mass,300g为奶酪商品标示质量，适用净质量子属性，但不能据此推断沥干重量。,EMBORG Greek Style Cheese in oil w/Herbs & Spices 300g
+RECLASSIFY,1743063992.VN,food.net_content,RECLASSIFY,food.volume,220ml明确为每袋牛奶的标示容量，48袋为外层组合数量，应保留单件与整箱层级区别。,Thùng 48 Bịch Sữa Tươi Tiệt Trùng Có Đường TH True Milk 220ml
+RECLASSIFY,1871448962.MY,food.net_content,RECLASSIFY,food.net_mass,220g为当前巧克力商品标示质量，适用净质量子属性。,Barnsberry Novelty Raisin (HS) Chocolate - 220g
+RECLASSIFY,2014881260.SG,food.net_content,RECLASSIFY,food.net_mass,Net content: 500g明确声明商品净质量，适用净质量子属性。,(High Quality Courier) Golden Dragon Fish Water Mill Glutinous Rice Fl
+RECLASSIFY,2104729513.PH,food.net_content,RECLASSIFY,food.volume,1L为燕麦奶商品标示容量，适用净体积子属性。,Sanitarium So Good Oat Milk Barista Edition 1L
+RECLASSIFY,2116028836.PH,food.net_content,RECLASSIFY,food.net_mass,580g为烧烤调味酱商品标示质量，适用净质量子属性，不应换算为体积。,(TTHEE)Heinz Barbecue Sauce Chicken & Ribs - 580g
+RECLASSIFY,213934032.VN,food.net_content,RECLASSIFY,food.volume,600ML为味醂商品标示容量，适用净体积子属性。,GIA VỊ NẤU ĂN NHẬT BẢN MIRIN TAKARA 600ML
+RECLASSIFY,2147163409.SG,food.net_content,RECLASSIFY,food.net_mass,680g明确标示意大利面酱商品质量，与标题24oz并列，应归入净质量子属性。,Hunts Mushroom Pasta Sauce 24oz 680g
+RECLASSIFY,2754272163.MY,food.net_content,RECLASSIFY,food.net_mass,361g为草莓果酱商品标示质量，适用净质量子属性。,Smucker’s Sugar Free Strawberry Preserves Jam 361g
+RECLASSIFY,2839025409.VN,food.net_content,RECLASSIFY,food.net_mass,Chai 450G明确表示每瓶辣椒酱标示质量450g，应保留两瓶组合的包装层级。,Combo 2 Chai Tương ớt Knorr Tròn 5 Vị Cay Đậm Chai 450G
+RECLASSIFY,3007033864.SG,food.net_content,RECLASSIFY,food.volume,300ml为杏仁奶商品标示容量，适用净体积子属性。,Alvas / Taj Mahal Badam Milk 300ml
+RECLASSIFY,301154922.SG,food.net_content,RECLASSIFY,food.net_mass,2KG为大米商品标示质量，适用净质量子属性。,New Moon Premium Red Cargo Rice 2KG
+RECLASSIFY,3495326728.SG,food.net_content,RECLASSIFY,food.net_mass,Net Weight: 2g x 30 tea bags明确声明每袋茶净质量2g，应保留完整规格；30袋可另行登记净数量。,【💛 NEW ARRIVAL 】 ZTP 100% Pure Turmeric Tea l Sugar-Free
+RECLASSIFY,3936964764.PH,food.net_content,RECLASSIFY,food.volume,180Ml为芒果酸奶饮料商品标示容量，适用净体积子属性。,【High-quality】 ✘♛♘ Mill Yoghurt Drink Mango 180Ml
+RECLASSIFY,4110529415.MY,food.net_content,RECLASSIFY,food.net_mass,Total net content=[720g]明确声明商品总净质量，应归入净质量子属性。,Geenear Yarem Grain Fruit Oatmeal 720G Red Bean Grain Coarse Grain Wal
+RECLASSIFY,412990256.PH,food.net_content,RECLASSIFY,food.net_mass,525g为谷物早餐商品标示质量，适用净质量子属性。,Kixx Baked Cereals Apple Pie 525g
+RECLASSIFY,4779447511.PH,food.net_content,RECLASSIFY,food.volume,3L为橙子胡萝卜饮料商品标示容量，适用净体积子属性。,Fontana Active Orange & Carrot Nectar Prism 3L
+RECLASSIFY,492026027.PH,food.net_content,RECLASSIFY,food.volume,1L为巧克力牛奶商品标示容量，适用净体积子属性。,Arla Chocolate Milk 1L
+REJECT,5096393770.TH,food.net_content,REJECT,,10PCS仅明确SIZE销售规格数量，无法区分内容物净数量与独立包装数量，不宜直接计入净含量。,"Braised beef noodles, instant noodles,  10 packs"
+RECLASSIFY,5218216497.PH,food.net_content,RECLASSIFY,food.net_count,Lollipop Size明确列出10件、2件及6件食品数量选项，支持商品净数量属性，应保留变体范围。,Beef Lollipop Samosa
+RECLASSIFY,5668518176.ID,food.net_content,RECLASSIFY,food.net_mass,标题800 g明确声明袋装美禄商品标示质量，适用净质量子属性；与其他字段的重量差异应另行核查。,Nestle Milo 3in1 ACTIV-GO Minuman Serbuk Cokelat Paduan dengan Malt Po
+REJECT,5668518176.ID,food.net_content,REJECT,,Unit: 1 pcs描述单个销售包装单位，不证明包装内实际食品净数量，也不属于净质量或净体积。,Nestle Milo 3in1 ACTIV-GO Minuman Serbuk Cokelat Paduan dengan Malt Po
+RECLASSIFY,700158534.SG,food.net_content,RECLASSIFY,food.net_mass,净重明确声明米果商品净质量280g，适用净质量子属性。,Jing Si Black Brown Rice Cracker 净斯 黑糙米米果 （铝袋）
+RECLASSIFY,730716598.VN,food.net_content,RECLASSIFY,food.net_mass,397g为有机炼乳商品标示质量，适用净质量子属性，不重复计入结构性父属性。,Organic Sweetened Condensed Milk California Farms 397g
+RECLASSIFY,767944585.ID,food.net_content,RECLASSIFY,food.net_mass,1kg为面条商品标示质量，应归入净质量子属性，不重复计入结构性父属性。,Mie Medan GOMAK / Mie Lidi Kuning 1kg
+RECLASSIFY,7934976406.ID,food.net_content,RECLASSIFY,food.volume,510ML为蚝油商品标示容量，适用净体积子属性。,SAUS TIRAM CAP PANDA 510ML
+RECLASSIFY,886288413.VN,food.net_content,RECLASSIFY,food.net_mass,Mỗi Lon 1kg明确声明每罐炼乳质量为1kg，应保留六罐组合包装层级。,Combo 6 Lon Sữa Đặc La Rosee 1kg - Sữa Malaysia - Mỗi Lon 1kg
+REJECT,5096393770.TH,food.net_count,REJECT,,SIZE字段仅标示10PCS，无法明确数量对应食品内容物还是销售包装单位。,"Braised beef noodles, instant noodles,  10 packs"
+REJECT,5668518176.ID,food.net_count,REJECT,,Unit: 1 pcs描述单个销售包装单位，不能证明包装内食品的实际净数量。,Nestle Milo 3in1 ACTIV-GO Minuman Serbuk Cokelat Paduan dengan Malt Po
+REJECT,1403154053.SG,food.oil_type,REJECT,,Olive Oil仅为意大利面酱配料表中的油脂成分，不代表商品自身的油脂类型。,Macro Organic Pasta Sauce Bolognese (3x500g) Tripac
+REJECT,1653791248.VN,food.origin_country,REJECT,,该段描述康普茶约两千年前起源于远东的历史，并非当前商品原产国声明。,Trà Bất Tử Kombucha Dừa 330ML
+REJECT,2261218635.SG,food.packaging_type,REJECT,,标题同时出现Squeeze Bottle与2 Bags，包装类型及层级存在歧义，不能可靠确认瓶装属性。,Guannong Xinjiang Tomato Sauce Tomato Sauce Pizza Fries Tomato Sauce S
+REJECT,3333307112.SG,food.preparation_method,REJECT,,brew device和brew recipe仅泛称影响咖啡品尝结果的变量，未提供具体冲泡方式。,Wasa Coffee | Panama La Santa Washed | Coffee Beans
+RECLASSIFY,4110529415.MY,food.salt_content,RECLASSIFY,food.flavor,salty描述燕麦商品的咸味，720g为商品质量而非食盐含量，不支持定量食盐属性。,Geenear Yarem Grain Fruit Oatmeal 720G Red Bean Grain Coarse Grain Wal
+REJECT,3575639249.PH,food.shelf_life,REJECT,,BB Date: 4 august 2023为具体最佳食用日期，LONG SHELF LIFE仅为泛化宣传，未声明实际保质期限。,Starbuck Whole Beans Coffee HOLIDAY Blend
+REJECT,7936112903.ID,food.shelf_life,REJECT,,shelf_expiry=[2024]仅提供到期年份，既非完整到期日期，也不能确定保质期限。,ROTI AOKA LEMBUT DAN LUMER
+REJECT,1360999954.VN,food.storage_conditions,REJECT,,chất bảo quản意为防腐剂，原文声明不使用防腐剂，并未描述商品储存条件。,Gạo tấm hữu cơ Hoa Nắng nấu cháo cho bé
+REJECT,2701389927.VN,food.storage_conditions,REJECT,,chất bảo quản (202)描述商品配料中的防腐剂，不属于储存条件声明。,Xốt Gia Vị Chin Su Gà Chiên-Lẩu Thái- Thịt Nướng
+BRAND_DISPUTE_KG_only,1392788557.PH,food.brand,KG_only,,,Keto Mug Cake Mix 50g (1 serving) Keto and Low Carb Approved
+BRAND_DISPUTE_GPT_only,1743063992.VN,food.brand,GPT_only,,,Thùng 48 Bịch Sữa Tươi Tiệt Trùng Có Đường TH True Milk 220ml
+BRAND_DISPUTE_GPT_only,2701389927.VN,food.brand,GPT_only,,,Xốt Gia Vị Chin Su Gà Chiên-Lẩu Thái- Thịt Nướng
+BRAND_DISPUTE_GPT_only,2839025409.VN,food.brand,GPT_only,,,Combo 2 Chai Tương ớt Knorr Tròn 5 Vị Cay Đậm Chai 450G
+BRAND_DISPUTE_KG_only,3481537069.SG,food.brand,KG_only,,,Tea Mulberry Longan Red Dates Goji Chrysanthemum Tea Small Packets Ind
+BRAND_DISPUTE_KG_only,4064021307.PH,food.brand,KG_only,,,✢♨■ Diet Cereal Strawberry Yogurt Mix Fruit Oatmeal Granola Cereals Fo
+BRAND_DISPUTE_KG_only,4705346942.MY,food.brand,KG_only,,,Keropok keping ikan kuala 1226 besut murah syiling . 👌
+BRAND_DISPUTE_GPT_only,4840866048.TH,food.brand,GPT_only,,,เอโร่ โยเกิร์ตธรรมชาติ 2 กิโลกรัม
+BRAND_DISPUTE_KG_only,5096393770.TH,food.brand,KG_only,,,"Braised beef noodles, instant noodles,  10 packs"
+BRAND_DISPUTE_KG_only,5218216497.PH,food.brand,KG_only,,,Beef Lollipop Samosa
+BRAND_DISPUTE_KG_only,767944585.ID,food.brand,KG_only,,,Mie Medan GOMAK / Mie Lidi Kuning 1kg
+BRAND_DISPUTE_GPT_only,815602257.TH,food.brand,GPT_only,,,ทไวนิงส์ ชาเอิร์ลเกรย์ 25 ซอง x 1 แพ็ค (( ส่วนผสมขนม  )) (( ส่วนผสมขนม
+BRAND_DISPUTE_KG_only,901910023.PH,food.brand,KG_only,,,Chia Seeds Chocolate Pudding Low Carb No Sugar Added 50g LCIF Lets Get

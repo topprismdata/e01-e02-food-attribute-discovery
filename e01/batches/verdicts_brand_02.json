@@ -1,0 +1,202 @@
+{
+ "3470522713.SG": {
+  "state": "EXPLICIT",
+  "brand": "EUROPOMELLA",
+  "span": "Frozen Breaded Mozzarella Cheese Stick 1Kg/EUROPOMELLA"
+ },
+ "3481537069.SG": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "3495326728.SG": {
+  "state": "EXPLICIT",
+  "brand": "ZTP",
+  "span": "brand=[ZTP]"
+ },
+ "3504981217.SG": {
+  "state": "EXPLICIT",
+  "brand": "Carrefour",
+  "span": "Org Orange Jam/Carrefour"
+ },
+ "3507737212.SG": {
+  "state": "EXPLICIT",
+  "brand": "HuiQu",
+  "span": "HuiQu Black Gold Crispy Rice Cake"
+ },
+ "3517816300.SG": {
+  "state": "EXPLICIT",
+  "brand": "Ottogi",
+  "span": "brand=[Ottogi]"
+ },
+ "3534614892.SG": {
+  "state": "EXPLICIT",
+  "brand": "Many Blessings",
+  "span": "Many Blessings 1300g Milk Thousand Layer Toast Bread"
+ },
+ "3536486425.PH": {
+  "state": "EXPLICIT",
+  "brand": "Eng Bee Tin",
+  "span": "brand=[Eng Bee Tin]"
+ },
+ "3575639249.PH": {
+  "state": "EXPLICIT",
+  "brand": "Starbucks",
+  "span": "brand=[Starbucks]"
+ },
+ "3763356119.MY": {
+  "state": "EXPLICIT",
+  "brand": "Country Farm Organic",
+  "span": "brand=[Country Farm Organic]"
+ },
+ "3778977596.PH": {
+  "state": "EXPLICIT",
+  "brand": "Salazar",
+  "span": "Salazar Sweet Mixed Nuts Mooncake"
+ },
+ "3936964764.PH": {
+  "state": "EXPLICIT",
+  "brand": "Mill",
+  "span": "Mill Yoghurt Drink Mango 180Ml"
+ },
+ "4064021307.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4110529415.MY": {
+  "state": "EXPLICIT",
+  "brand": "Geenear Yarem",
+  "span": "Geenear Yarem Grain Fruit Oatmeal"
+ },
+ "412990256.PH": {
+  "state": "EXPLICIT",
+  "brand": "Kixx",
+  "span": "Kixx Baked Cereals Apple Pie"
+ },
+ "451156664.VN": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4705346942.MY": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4779447511.PH": {
+  "state": "EXPLICIT",
+  "brand": "Fontana",
+  "span": "Fontana Active Orange & Carrot Nectar"
+ },
+ "4840866048.TH": {
+  "state": "EXPLICIT",
+  "brand": "aro",
+  "span": "brand=[aro]"
+ },
+ "492026027.PH": {
+  "state": "EXPLICIT",
+  "brand": "Arla",
+  "span": "brand=[Arla]"
+ },
+ "5018140477.PH": {
+  "state": "EXPLICIT",
+  "brand": "Qiaoduo",
+  "span": "Qiaoduo chocolate products candy"
+ },
+ "5096393770.TH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "5146250338.ID": {
+  "state": "EXPLICIT",
+  "brand": "Excelso",
+  "span": "Kopi Kapsul Excelso Unakaffe Robusta Gold"
+ },
+ "5218216497.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "5263045984.PH": {
+  "state": "EXPLICIT",
+  "brand": "Nongshim",
+  "span": "brand=[Nongshim]"
+ },
+ "5668518176.ID": {
+  "state": "EXPLICIT",
+  "brand": "Milo",
+  "span": "brand=[Milo]"
+ },
+ "5788017956.TH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "700158534.SG": {
+  "state": "EXPLICIT",
+  "brand": "Jing Si 静思.净斯",
+  "span": "brand=[Jing Si 静思.净斯]"
+ },
+ "730716598.VN": {
+  "state": "EXPLICIT",
+  "brand": "California Farms",
+  "span": "Organic Sweetened Condensed Milk California Farms 397g"
+ },
+ "767944585.ID": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "7934976406.ID": {
+  "state": "EXPLICIT",
+  "brand": "Cap Panda Merah",
+  "span": "brand=[Cap Panda Merah]"
+ },
+ "7936112903.ID": {
+  "state": "EXPLICIT",
+  "brand": "AOKA",
+  "span": "ROTI AOKA LEMBUT DAN LUMER"
+ },
+ "7949848146.ID": {
+  "state": "EXPLICIT",
+  "brand": "Diamond",
+  "span": "Susu Diamond UHT Milk Honey"
+ },
+ "7969442018.ID": {
+  "state": "EXPLICIT",
+  "brand": "kipantry",
+  "span": "Jelly Drink Milk by kipantry"
+ },
+ "815602257.TH": {
+  "state": "EXPLICIT",
+  "brand": "ทไวนิงส์",
+  "span": "ทไวนิงส์ ชาเอิร์ลเกรย์"
+ },
+ "8324626115.ID": {
+  "state": "EXPLICIT",
+  "brand": "Sanfood",
+  "span": "brand=[Sanfood]"
+ },
+ "8719012415.ID": {
+  "state": "EXPLICIT",
+  "brand": "Kapal Api",
+  "span": "Kapal Api Kopi Bubuk Special Merah"
+ },
+ "886288413.VN": {
+  "state": "EXPLICIT",
+  "brand": "La Rosee",
+  "span": "Sữa Đặc La Rosee 1kg"
+ },
+ "893488107.TH": {
+  "state": "EXPLICIT",
+  "brand": "สวิสดีลีซ",
+  "span": "สวิสดีลีซ แท้จากสวิตเซอร์แลนด์"
+ },
+ "901910023.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ }
+}

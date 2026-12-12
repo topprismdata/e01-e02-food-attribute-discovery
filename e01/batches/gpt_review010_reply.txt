@@ -1,0 +1,619 @@
+## 二、AD-01：动态商品属性元模型
+
+### 2.1 属性本身也是一个知识对象
+
+传统PIM将属性定义为字段名称、数据类型、是否必填。我们的设计需要进一步描述属性的业务语义、适用条件、计量方式、证据要求以及与其他属性的关系。
+
+数学上，将一个规范属性定义为：
+
+\[
+A_i=(I,N,D,T,U,B,C,R,E,G,V)
+\]
+
+| 符号 | 元模型字段 | 业务含义 |
+|---|---|---|
+| I | Identity | 全局唯一属性标识 |
+| N | Name | 标准名称、多语言名称及同义词 |
+| D | Definition | 属性的精确业务定义 |
+| T | Data Type | 数值、文本、枚举、结构化对象等 |
+| U | Unit | 允许的计量单位 |
+| B | Basis | 计量基准 |
+| C | Applicability | 商品类型及适用条件 |
+| R | Relationship | 与其他属性的语义关系 |
+| E | Evidence Policy | 哪些证据能够支持该属性 |
+| G | Governance Policy | 审核、校验及使用规则 |
+| V | Version | 属性定义版本及生命周期 |
+
+这里最重要的新增设计是 B、C、R、E 四项，它们分别解决E01实验中出现的计量错误、适用范围错误、属性重复以及证据语义错误。
+
+### 2.2 以真实商品属性为例
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center">
+    <box flex={1} gap=0>
+      <caption>规范属性元数据</caption>
+      <title size="xl">总脂肪含量</title>
+      <caption>food.total_fat</caption>
+    </box>
+    <badge color="secondary">设计示例</badge>
+  </row>
+  <table>
+    {#each [["业务定义","食品中总脂肪的定量声明"],["数据类型","Decimal"],["规范化单位","g"],["计量基准","每100g / 每100mL / 每份 / 每包装"],["商品状态","销售原样 / 冲调后 / 制备后 / 未知"],["适用类型","五类食品，按证据条件适用"],["证据要求","明确的总脂肪数值及单位"],["排除证据","低脂宣传、无反式脂肪、乳脂比例"],["治理规则","不允许从脂肪子类或声明推导总脂肪"]] as a}
+      <table-row><table-cell width="105px"><text color="secondary" size="sm">{a[0]}</text></table-cell><table-cell>{a[1]}</table-cell></table-row>
+    {/each}
+  </table>
+  <divider/>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box background="#32847710" radius="md" padding={2}>
+        <text color="success" weight="medium"><icon name="check-circle" inline size="sm"/> 有效证据</text>
+        <text size="sm">Total Fat 0.8g</text>
+        <caption>明确的定量脂肪声明</caption>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box background="#b85e5010" radius="md" padding={2}>
+        <text color="danger" weight="medium"><icon name="x-circle" inline size="sm"/> 无效证据</text>
+        <text size="sm">Trans Fat Free</text>
+        <caption>属于另一种属性声明</caption>
+      </box>
+    </grid-item>
+  </grid>
+</box>
+
+有了这种属性定义，智能体不再只是根据字段名称猜测应该抽取什么，而是拥有一套可执行的业务语义契约。
+
+### 2.3 属性之间的语义关系
+
+E01已经证明，商品属性并不是相互独立的一组字段。
+
+<box border radius="lg" padding={3} gap={3}>
+  <svg viewBox="0 0 340 169" width="100%">
+    <rect x="91" y="7" width="158" height="43" rx="6" fill="#638bb7" fillOpacity=".15" stroke="#638bb7"/>
+    <text x="170" y="25" fontSize="13" textAnchor="middle" fontWeight="600" fill="currentColor">净含量</text>
+    <text x="170" y="40" fontSize="10" textAnchor="middle" fill="currentColor">Net Content</text>
+    <path d="M170 50 V70 H55 V89 M170 70 V89 M170 70 H285 V89" fill="none" stroke="#8795a6"/>
+    {#each [{x:5,t:"净质量",s:"Net Mass",u:"g / kg"},{x:120,t:"净体积",s:"Net Volume",u:"mL / L"},{x:235,t:"净数量",s:"Net Count",u:"items"}] as a}
+      <rect x={a.x} y="89" width="100" height="67" rx="5" fill="#328477" fillOpacity=".11" stroke="#328477"/>
+      <text x={a.x+50} y="108" fontSize="12" fontWeight="600" textAnchor="middle" fill="currentColor">{a.t}</text>
+      <text x={a.x+50} y="123" fontSize="9" textAnchor="middle" fill="currentColor">{a.s}</text>
+      <text x={a.x+50} y="144" fontSize="11" textAnchor="middle" fill="currentColor">{a.u}</text>
+    {/each}
+  </svg>
+  <caption>上位属性负责表达共同语义，子属性负责实际数据表达。净含量父属性不独立重复计分。</caption>
+</box>
+
+建议第一阶段支持六种属性关系。
+
+| 关系类型 | 示例 | 执行约束 |
+|---|---|---|
+| IS_A | 净质量属于净含量 | 上下位关系 |
+| EQUIVALENT | 已确认的同义属性 | 共享规范属性身份 |
+| COMPONENT_OF | 添加糖属于总糖组成 | 不得任意反向推导 |
+| DECLARATION_OF | 无糖声明关联总糖 | 声明不能代替定量事实 |
+| DERIVABLE_FROM | 规范化重量来自原始重量 | 仅允许授权的转换公式 |
+| SUPERSEDES | 新版属性替代旧版 | 保留历史版本及迁移关系 |
+
+尤其需要注意，关联关系不等于推导关系。两个属性在业务上有关联，并不意味着系统可以从一个属性自动计算另一个属性。
+
+---
+
+## 三、AD-02：商品事实模型
+
+这是整个系统中非常关键、也最容易被低估的设计。
+
+**商品事实不是一个简单的属性值，而是一个具有主体、语义、上下文、来源及状态的命题。**
+
+### 3.1 商品事实的数学表达
+
+\[
+F_j=(P,A^v,X,Q,K,S,\tau,E,H)
+\]
+
+其中：
+
+| 字段 | 含义 |
+|---|---|
+| P | 商品主体，包括具体变体和包装层级 |
+| Aᵛ | 引用指定版本的规范属性 |
+| X | 原始值及规范化值 |
+| Q | 计量上下文，包括单位、基准及商品状态 |
+| K | 事实性质，如定量声明、定性声明、计算结果 |
+| S | 来源及断言方 |
+| τ | 业务有效时间及系统记录时间 |
+| E | 支持或反驳该事实的证据集合 |
+| H | 审核及治理状态 |
+
+在这个模型中，事实的身份不能仅由商品ID和属性ID决定。
+
+同一商品、同一属性可以同时存在多个合法事实，例如每100g总脂肪、每份总脂肪、每包装总脂肪。
+
+### 3.2 实验案例：一件商品的两个总脂肪数值
+
+<box border radius="lg" padding={3} gap={3}>
+  <caption>AutoPKG真实样本 · 1403154053.SG</caption>
+  **意大利面酱**
+
+  <box background="surface-secondary" radius="md" padding={3}>
+    <text size="xs" color="secondary">商品原文营养信息</text>
+    <table>
+      <table-row>
+        <table-cell>Nutrition</table-cell>
+        <table-cell align="end">Per 100g</table-cell>
+        <table-cell align="end">Per Serving</table-cell>
+      </table-row>
+      {#each [["Energy","201 kJ","252 kJ"],["Protein","1.8 g","2.2 g"],["Fat, total","0.8 g","1.0 g"]] as a,i}
+        <table-row><table-cell>{i===2?<text weight="medium">{a[0]}</text>:a[0]}</table-cell><table-cell align="end">{a[1]}</table-cell><table-cell align="end">{a[2]}</table-cell></table-row>
+      {/each}
+    </table>
+    <caption>根据已提供的原文整理，数值均为近似声明。</caption>
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <grid columns={2} gap={2}>
+    {#each [{name:"事实 F001",v:"0.8",basis:"每100g"},{name:"事实 F002",v:"1.0",basis:"每份"}] as a}
+      <grid-item>
+        <box border radius="md" padding={3}>
+          <caption>{a.name}</caption>
+          <title size="2xl">{a.v} g</title>
+          **{a.basis}**
+          <caption>food.total_fat</caption>
+          <divider/>
+          <caption>数值性质：近似值</caption>
+          <caption>来源：营养表声明</caption>
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+  <text size="sm" color="secondary">两个事实计量基准不同，不属于数据冲突，不应互相覆盖。</text>
+</box>
+
+对应的数据接口可以设计为：
+
+```json
+{
+  "fact_id": "F001",
+  "subject": {
+    "product_id": "1403154053.SG",
+    "variant_id": null,
+    "package_level": "UNKNOWN"
+  },
+  "attribute": {
+    "id": "food.total_fat",
+    "version": "draft-v0.1"
+  },
+  "assertion_kind": "SOURCE_QUANTITATIVE_CLAIM",
+  "value": {
+    "raw": "Approx. 0.8g",
+    "normalized": 0.8,
+    "unit": "g",
+    "qualifier": "APPROXIMATE"
+  },
+  "basis": {
+    "quantity": 100,
+    "unit": "g",
+    "product_state": "UNKNOWN"
+  },
+  "evidence_ids": ["E001"],
+  "review_status": "PROPOSED"
+}
+```
+
+上述ID和版本号为设计示例，不是实际仓库中的已冻结记录。
+
+### 3.3 必须区分三种商品知识
+
+这是E01直接影响设计的一项重要决策。
+
+<grid columns={3} gap={2}>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <icon name="ruler" size="xl" color="secondary"/>
+      **定量声明**
+      <title size="lg">0.8 g</title>
+      <caption>每100g总脂肪</caption>
+      <divider/>
+      <text size="sm">需要数值、单位及计量基准。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <icon name="tag" size="xl" color="secondary"/>
+      **定性声明**
+      <title size="lg">Low Fat</title>
+      <caption>低脂宣称</caption>
+      <divider/>
+      <text size="sm">记录原文，不自动认定达标。</text>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box border radius="lg" padding={3} gap={2}>
+      <icon name="calculator" size="xl" color="secondary"/>
+      **计算事实**
+      <title size="lg">500 mL</title>
+      <caption>0.5L单位转换</caption>
+      <divider/>
+      <text size="sm">保留输入事实及转换公式。</text>
+    </box>
+  </grid-item>
+</grid>
+
+三种知识必须使用不同的生成、验证和使用规则。即使定量声明有明确证据，也不等同于实验室检测或监管机构确认的真实含量。
+
+### 3.4 包装结构必须参与事实建模
+
+E01中大量商品采用组合包装，例如：
+
+<box border radius="lg" padding={3} gap={3}>
+  **TH True Milk 牛奶**
+  <caption>真实样本 · 1743063992.VN</caption>
+  <svg viewBox="0 0 340 163" width="100%">
+    <rect x="9" y="14" width="138" height="113" rx="6" fill="#d3b98c" fillOpacity=".18" stroke="#a58b62"/>
+    {#each Array.from({length:48}) as _,i}
+      <rect x={18+(i%8)*15} y={24+Math.floor(i/8)*16} width="11" height="13" rx="2" fill="#6f9ec4" fillOpacity=".27" stroke="#6f9ec4" strokeWidth=".6"/>
+    {/each}
+    <text x="78" y="144" textAnchor="middle" fontSize="11" fill="currentColor">销售整箱 · 48袋</text>
+    <path d="M153 68 H201 l-6 -4 m6 4 l-6 4" fill="none" stroke="#94a3b8"/>
+    <rect x="217" y="15" width="105" height="112" rx="9" fill="#e9eff6" stroke="#6f9ec4"/>
+    <rect x="217" y="33" width="105" height="31" fill="#6f9ec4"/>
+    <text x="269" y="52" fontSize="12" textAnchor="middle" fill="white" fontWeight="600">MILK</text>
+    <text x="269" y="88" fontSize="19" textAnchor="middle" fill="#345e83" fontWeight="600">220mL</text>
+    <text x="269" y="144" fontSize="11" textAnchor="middle" fill="currentColor">单袋商品</text>
+  </svg>
+  <divider/>
+  <grid columns={3}>
+    <grid-item><caption>单袋净体积</caption><title size="xl">220mL</title><caption>原文声明</caption></grid-item>
+    <grid-item><caption>整箱包装数量</caption><title size="xl">48袋</title><caption>原文声明</caption></grid-item>
+    <grid-item><caption>整箱总净体积</caption><title size="xl">10.56L</title><caption>计算结果</caption></grid-item>
+  </grid>
+  <caption>包装为结构示意，并非商品实物图片。</caption>
+</box>
+
+这三项都可以存储，但不能混淆其主体和来源。
+
+因此，包装结构模型需要成为商品事实模型的组成依赖，而不是仅仅增加一个包装规格文本字段。
+
+---
+
+## 四、AD-03：商品证据模型
+
+E01中351条证据的治理实践表明，证据必须成为独立、可追溯、可复核的系统对象。
+
+### 4.1 证据的数学表达
+
+\[
+E_k=(R,H,L,W,C,M,J)
+\]
+
+| 字段 | 含义 |
+|---|---|
+| R | 原始资料唯一标识 |
+| H | 原始资料版本及内容哈希 |
+| L | 来源字段、页码或图像坐标 |
+| W | 原文片段及字符起止位置 |
+| C | 相关上下文 |
+| M | 证据发现方法 |
+| J | 语义复核结论及复核者 |
+
+证据不仅要能够定位，还必须能够回答：这段原文究竟支持什么？
+
+### 4.2 建立四层证据验收
+
+<box border radius="lg" padding={3} gap={2}>
+  {#each [{n:"E0",t:"候选证据",d:"找到相关关键词，但尚未验证语义。",c:"Caffeine"},{n:"E1",t:"属性存在性证据",d:"上下文确实支持该属性成立。",c:"Caffeine Free → 咖啡因声明"},{n:"E2",t:"完整值证据",d:"能够支持完整属性值及必要上下文。",c:"Total Fat 0.8g per 100g"},{n:"V",t:"事实真实性验证",d:"具备独立可信资料或核验结果。",c:"经授权核验的产品检测或标签资料"}] as a,i}
+    <row align="start" gap={3}>
+      <box background={i===3?"#32847720":"surface-secondary"} radius="md" size="44px" align="center" justify="center"><title size="lg">{a.n}</title></box>
+      <box flex={1} gap={1}>
+        **{a.t}**
+        <caption>{a.d}</caption>
+        <text size="sm">{a.c}</text>
+      </box>
+    </row>
+    {#if i!==3}<divider/>{/if}
+  {/each}
+</box>
+
+其中E0、E1、E2沿用研究中的证据分级思想；V是本轮建议增加的独立真实性验证层，不代表E01已经建立这一能力。
+
+这个设计能够避免系统因为发现了真实原文，就认为原文所陈述的内容也一定真实。
+
+### 4.3 同一证据可能支持或反驳不同属性
+
+以E01中的真实方便面样本为例：
+
+<box border radius="lg" padding={3} gap={3}>
+  <caption>商品原文 · 5263045984.PH</caption>
+  <box background="surface-secondary" radius="md" padding={3}>
+    dietary_needs =
+
+    Caffeine Free, Gluten Free, Halal, Sugar Free, Trans fat Free
+  </box>
+  <row justify="center"><icon name="arrow-down" color="secondary"/></row>
+  <table>
+    <table-row><table-cell>原文片段</table-cell><table-cell>正确关联属性</table-cell></table-row>
+    {#each [["Caffeine Free","咖啡因声明"],["Gluten Free","饮食声明"],["Halal","饮食声明"],["Sugar Free","糖声明"],["Trans fat Free","脂肪声明"]] as a}
+      <table-row><table-cell>{a[0]}</table-cell><table-cell><text color="success">{a[1]}</text></table-cell></table-row>
+    {/each}
+  </table>
+  <divider/>
+  <text color="danger" weight="medium" size="sm"><icon name="x-circle" inline size="sm"/> 禁止生成以下推导事实</text>
+  <text size="sm">咖啡因含量 = 0mg；总糖 = 0g；总脂肪 = 0g。</text>
+</box>
+
+这种约束应该由属性定义中的证据政策与确定性校验器共同保证，而不是仅依赖大模型提示词。
+
+---
+
+## 五、建立三套模型之间的数学关系
+
+设：
+
+- \(\mathcal P\)：商品实体集合。
+- \(\mathcal A\)：规范属性集合。
+- \(\mathcal F\)：商品事实集合。
+- \(\mathcal E\)：证据集合。
+
+商品事实空间可以表示为：
+
+\[
+\mathcal F\subseteq
+\mathcal P\times\mathcal A\times
+\mathcal X\times\mathcal Q\times\mathcal K
+\]
+
+其中，\(\mathcal X\) 表示属性值空间，\(\mathcal Q\) 表示计量上下文，\(\mathcal K\) 表示断言性质。
+
+证据与事实之间不是一对一关系，而是多对多关系：
+
+\[
+\mathcal R_{EF}\subseteq
+\mathcal E\times\mathcal F
+\]
+
+并为每条证据关系赋予语义：
+
+\[
+r(e,f)\in
+\{\text{SUPPORTS},\text{CONTRADICTS},
+\text{INSUFFICIENT}\}
+\]
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 248" width="100%">
+    <defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#94a3b8"/></marker></defs>
+    {#each [{x:8,y:8,w:143,t:"商品实体 P",s:"商品、变体、包装"},{x:189,y:8,w:143,t:"属性定义 A",s:"定义及指定版本"},{x:91,y:98,w:158,t:"商品事实 F",s:"值、单位、基准、性质"},{x:8,y:190,w:143,t:"证据 E₁",s:"营养标签"},{x:189,y:190,w:143,t:"证据 E₂",s:"商品描述"}] as a,i}
+      <rect x={a.x} y={a.y} width={a.w} height="48" rx="6" fill={i===2?"#328477":"#64748b"} fillOpacity={i===2?".17":".09"} stroke={i===2?"#328477":"#94a3b8"}/>
+      <text x={a.x+a.w/2} y={a.y+20} fontSize="13" textAnchor="middle" fontWeight="600" fill="currentColor">{a.t}</text>
+      <text x={a.x+a.w/2} y={a.y+35} fontSize="10" textAnchor="middle" fill="currentColor">{a.s}</text>
+    {/each}
+    <path d="M79 56 V72 L130 98 M260 56 V72 L210 98" fill="none" stroke="#94a3b8" markerEnd="url(#arr)"/>
+    <path d="M79 190 V170 L130 146" fill="none" stroke="#328477" strokeWidth="1.5"/>
+    <path d="M260 190 V170 L210 146" fill="none" stroke="#b85e50" strokeWidth="1.5" strokeDasharray="4 3"/>
+    <text x="73" y="166" fontSize="10" fill="#328477">支持</text>
+    <text x="237" y="166" fontSize="10" fill="#b85e50">可能冲突</text>
+  </svg>
+  <caption>多个证据可以支持或反驳同一个事实；相同原始资料的重复转载不应被视为独立证据。</caption>
+</box>
+
+事实发布必须满足以下逻辑约束：
+
+\[
+\operatorname{Publish}(f)=
+C_1\land C_2\land C_3\land C_4\land C_5
+\]
+
+| 门禁 | 约束 |
+|---|---|
+| C₁ | 属性定义有效且版本可引用 |
+| C₂ | 属性对该商品主体适用 |
+| C₃ | 值、单位及计量上下文满足契约 |
+| C₄ | 证据达到该属性的最低验收等级 |
+| C₅ | 冲突处理与授权审批满足治理规则 |
+
+任一门禁不通过，事实只能作为候选记录保存，不得自动成为正式下游数据。
+
+这里的逻辑是确定性的，与采用哪个大模型无关。
+
+---
+
+## 六、定义知识演进与AI的权限边界
+
+动态属性体系必须支持知识持续变化，但不能允许模型直接改变生产知识。
+
+建议采用以下知识生命周期：
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 220" width="100%">
+    {#each [{x:4,y:8,w:100,t:"发现",s:"DISCOVERED"},{x:120,y:8,w:100,t:"提出建议",s:"PROPOSED"},{x:236,y:8,w:100,t:"复核",s:"REVIEWED"},{x:236,y:96,w:100,t:"批准",s:"APPROVED"},{x:120,y:96,w:100,t:"生效",s:"ACTIVE"},{x:4,y:96,w:100,t:"废弃",s:"DEPRECATED"},{x:236,y:179,w:100,t:"拒绝",s:"REJECTED"}] as a,i}
+      <rect x={a.x} y={a.y} width={a.w} height="37" rx="5" fill={i===4?"#328477":"#94a3b8"} fillOpacity={i===4?".18":".1"} stroke={i===4?"#328477":"#94a3b8"}/>
+      <text x={a.x+a.w/2} y={a.y+15} textAnchor="middle" fontSize="12" fontWeight="600" fill="currentColor">{a.t}</text>
+      <text x={a.x+a.w/2} y={a.y+28} textAnchor="middle" fontSize="8" fill="currentColor">{a.s}</text>
+    {/each}
+    <g stroke="#94a3b8" fill="none" strokeWidth="1.3">
+      <path d="M104 26 H120 l-5 -4 m5 4 l-5 4 M220 26 H236 l-5 -4 m5 4 l-5 4"/>
+      <path d="M286 45 V96 l-4 -5 m4 5 l4 -5"/>
+      <path d="M236 114 H220 l5 -4 m-5 4 l5 4 M120 114 H104 l5 -4 m-5 4 l5 4"/>
+      <path d="M336 26 H339 V197 H336" strokeDasharray="3 3"/>
+    </g>
+    <path d="M235 38 H227 V197 H236" stroke="#b85e50" fill="none" strokeDasharray="4 3"/>
+    <text x="267" y="73" textAnchor="end" fontSize="9" fill="currentColor">授权审批</text>
+    <text x="170" y="159" textAnchor="middle" fontSize="10" fill="currentColor">正式版本保留历史与迁移关系</text>
+  </svg>
+</box>
+
+各层职责如下：
+
+| 工作 | AI智能体 | 确定性引擎 | 授权人员 |
+|---|---|---|---|
+| 发现候选属性 | 主责 | — | 补充 |
+| 语义匹配 | 主责 | 约束校验 | 疑难裁决 |
+| 新属性定义 | 提案 | 结构验证 | 批准 |
+| 计量单位转换 | 识别语义 | 主责 | 制定政策 |
+| 证据原文回验 | 定位建议 | 主责 | 语义复核 |
+| 知识冲突 | 识别及建议 | 执行规则 | 必要时裁决 |
+| 正式本体发布 | 无直接权限 | 执行发布 | 授权 |
+
+这里还可以直接吸收E01形成的L0/L1/L2变更机制：文档澄清、局部语义变更、结构性变更分别采用不同的影响分析及发布流程。
+
+---
+
+## 七、定义系统接口，而不是先定义智能体框架
+
+建议将商品知识底座抽象为九个核心服务接口。
+
+| 接口 | 功能 | 主要执行方式 |
+|---|---|---|
+| `discover_attributes()` | 发现候选属性 | AI |
+| `resolve_attribute()` | 匹配规范属性 | AI＋规则 |
+| `propose_schema_change()` | 生成属性变更建议 | AI |
+| `extract_facts()` | 提取候选商品事实 | AI |
+| `verify_evidence()` | 验证原文定位及证据关联 | 确定性＋语义复核 |
+| `validate_fact()` | 校验单位、适用性及计量基准 | 确定性 |
+| `resolve_conflict()` | 处理多来源事实冲突 | AI＋规则＋审批 |
+| `publish_ontology()` | 发布经批准的知识模型版本 | 确定性 |
+| `query_product_knowledge()` | 向各业务应用提供正式商品知识 | 确定性查询 |
+
+所有接口应明确输入版本、输出状态、证据引用和失败原因。智能体的推理可以变化，但接口契约必须稳定。
+
+## 八、体验一下未来产品应该怎样工作
+
+下面用E01中的真实语义问题，模拟未来商品知识治理工作台的处理逻辑。
+
+{@body const [selected,setSelected]=DIL.useState("caffeine")}
+{@body const scenarios=[{id:"caffeine",name:"咖啡因声明",raw:"Caffeine Free",candidate:"food.caffeine_content",value:"0 mg",correct:"food.caffeine_claim",newValue:"Caffeine Free",action:"重新归类",reason:"定性声明不能作为咖啡因的定量测量结果。",impact:"防止无咖啡因宣称被错误转换为营养含量。"},{id:"milk",name:"植物奶语义",raw:"Ingredients: Coconut Milk",candidate:"food.milk_ingredient",value:"含牛奶",correct:"food.ingredients",newValue:"Coconut Milk",action:"拒绝原映射",reason:"椰奶是植物来源成分，不能证明含有牛奶成分。",impact:"防止生成错误的乳源成分信息；完整致敏原须另行判断。"},{id:"weight",name:"平台字段错位",raw:"flavor=[500g]",candidate:"food.flavor",value:"500g",correct:"food.net_mass",newValue:"500 g",action:"重新归类",reason:"平台字段名称与实际值的业务语义不一致。",impact:"纠正口味字段中的重量信息；净含量层级仍须核验。"},{id:"fat",name:"遗漏营养属性",raw:"Fat, total Approx. 0.8g",candidate:"未识别",value:"无记录",correct:"food.total_fat",newValue:"0.8 g / 100g",action:"补充事实",reason:"营养表及上下文明确支持总脂肪定量声明。",impact:"补齐商品营养信息，供后续渠道映射使用。"}]}
+{@body const current=scenarios.find(s=>s.id===selected)}
+{@body const [decisions,setDecisions]=DIL.useState({})}
+<card gap={3}>
+  <row align="center">
+    <box flex={1} gap=0>
+      <title size="lg">商品知识治理工作台</title>
+      <caption>交互设计原型 · 非生产系统</caption>
+    </box>
+    <icon name="database" color="secondary" size="xl"/>
+  </row>
+  <label>选择实验案例</label>
+  <radio-group direction="col" value={selected} onChange={setSelected}>
+    {#each scenarios as s}
+      <radio value={s.id}>{s.name}{decisions[s.id]?" · 已模拟裁决":""}</radio>
+    {/each}
+  </radio-group>
+  <divider/>
+  <caption>原始商品资料</caption>
+  <box background="surface-secondary" padding={3} radius="md">
+    <text weight="medium">{current.raw}</text>
+  </box>
+  <grid columns={2} gap={2}>
+    <grid-item>
+      <box border radius="md" padding={2} gap={2}>
+        <text size="sm" color="danger" weight="medium">原候选结果</text>
+        <text size="xs">{current.candidate}</text>
+        <title size="lg">{current.value}</title>
+      </box>
+    </grid-item>
+    <grid-item>
+      <box border radius="md" padding={2} gap={2}>
+        <text size="sm" color="success" weight="medium">建议结果</text>
+        <text size="xs">{current.correct}</text>
+        <title size="lg">{current.newValue}</title>
+      </box>
+    </grid-item>
+  </grid>
+  **建议动作：{current.action}**
+
+  {current.reason}
+
+  <caption>业务影响：{current.impact}</caption>
+  {#if decisions[selected]}
+    <row align="center">
+      <icon name="check-circle" color="secondary"/>
+      **模拟裁决：{decisions[selected]}**
+      <spacer/>
+      <button size="sm" variant="ghost" color="secondary" onClick={()=>setDecisions(prev=>({...prev,[selected]:null}))}>重置</button>
+    </row>
+  {:else}
+    <grid columns={3} gap={2}>
+      <grid-item><button block onClick={()=>setDecisions(prev=>({...prev,[selected]:"接受建议"}))}>接受建议</button></grid-item>
+      <grid-item><button block variant="outline" color="secondary" onClick={()=>setDecisions(prev=>({...prev,[selected]:"拒绝建议"}))}>拒绝建议</button></grid-item>
+      <grid-item><button block variant="outline" color="secondary" onClick={()=>setDecisions(prev=>({...prev,[selected]:"待专家确认"}))}>待确认</button></grid-item>
+    </grid>
+  {/if}
+  <caption>以上按钮仅模拟治理流程，不修改实际商品知识库，也不构成人工正式签核。</caption>
+</card>
+
+这个工作台与传统PIM的商品编辑页面有本质区别：用户管理的不仅是商品字段值，还包括AI提出的知识变更、证据和语义判断。
+
+---
+
+## 九、设计验收标准
+
+我建议将E01中的典型失败案例沉淀为产品底层的永久回归测试。
+
+| 编号 | 测试场景 | 期望结果 |
+|---|---|---|
+| KT-01 | Caffeine Free | 不生成定量咖啡因含量 |
+| KT-02 | Coconut Milk | 不认定含牛奶成分 |
+| KT-03 | Sodium Caseinate | 不生成钠含量 |
+| KT-04 | Trans Fat Free | 不生成总脂肪为零 |
+| KT-05 | Add 200mL Water | 不认定商品净体积为200mL |
+| KT-06 | Flavor=[500g] | 拒绝口味映射并提出重量候选 |
+| KT-07 | 每100g与每份营养数据 | 两个事实独立保存 |
+| KT-08 | 48袋×220mL | 正确区分包装数、单件容量和计算总容量 |
+| KT-09 | 同一属性的冲突声明 | 保留各自证据及待裁决状态 |
+| KT-10 | 属性定义版本变化 | 自动识别受影响事实及映射规则 |
+| KT-11 | AI发现未知属性 | 提出变更申请，不自动修改本体 |
+| KT-12 | 原始证据被修改 | 完整性检查失败或触发重新审核 |
+| KT-13 | 找不到商品属性证据 | 保持未知，不自动赋予默认值 |
+| KT-14 | 多次转载相同商品资料 | 不累计为多份独立证据 |
+| KT-15 | 父属性与子属性同时命中 | 遵循计分及继承规则，不重复计算 |
+
+这些测试目前是拟纳入产品设计的验收契约，而不是已经实现并运行通过的软件测试。
+
+---
+
+## 十、它在整个产品中的最终价值
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="md" textAlign="center">一次商品理解，多种业务复用</title>
+  <box background="#32847716" border={{size:1,color:"#328477"}} radius="md" padding={3} align="center">
+    **统一商品知识底座**
+    <caption>规范属性 ＋ 商品事实 ＋ 原始证据 ＋ 治理规则</caption>
+  </box>
+  <svg viewBox="0 0 340 36" height="36px" width="100%">
+    <path d="M170 0 V12 H42 V34 M170 12 H127 V34 M170 12 H213 V34 M170 12 H298 V34" stroke="#94a3b8" fill="none"/>
+  </svg>
+  <grid columns={4} gap={1}>
+    {#each [{n:"商品内容",s:"PXM",i:"file-text"},{n:"渠道分发",s:"Syndication",i:"share-2"},{n:"消费决策",s:"AI Shopping",i:"shopping-cart"},{n:"生成式搜索",s:"GEO",i:"search"}] as a}
+      <grid-item>
+        <box border radius="md" padding={2} align="center" gap={2}>
+          <icon name={a.i} color="secondary" size="lg"/>
+          <text weight="medium" size="sm" textAlign="center">{a.n}</text>
+          <caption>{a.s}</caption>
+        </box>
+      </grid-item>
+    {/each}
+  </grid>
+</box>
+
+如果这个知识底座能够建立起来，未来不同业务就不需要各自建设一套商品理解能力。
+
+商品内容生产智能体、渠道映射智能体、商品推荐智能体以及面向生成式搜索的内容优化智能体，都可以使用同一套经过治理的商品知识。
+
+这是架构设计预期带来的复用价值，具体效果还需要后续实验验证。
+
+## 十一、设计阶段裁决
+
+| 专项设计 | 当前状态 |
+|---|---|
+| AD-01 动态属性元模型 | 初稿完成 |
+| AD-02 商品事实模型 | 初稿完成 |
+| AD-03 商品证据模型 | 初稿完成 |
+| 三类模型数学关系 | 初稿完成 |
+| 核心接口契约 | 已定义接口轮廓 |
+| 产品治理工作台 | 交互概念验证 |
+| AD-04 属性发现与语义匹配引擎 | 下一阶段设计 |
+| AD-05 属性演进与版本治理协议 | 下一阶段设计 |
+
+我认为，到这里我们已经初步解决了一个基础性架构问题：**AI Native商品信息供应链究竟应该建立在什么样的数据与知识结构之上。**
+
+下一阶段应该重点设计AD-04，也就是动态属性发现与语义匹配引擎。需要研究的核心问题是：当系统面对一个此前从未见过的商品或属性时，如何判断它应该复用已有知识、扩展现有知识，还是建立一个全新的知识概念。
+
+这才是整套设计中真正体现AI原生能力、并需要E01正式实验结果进一步验证的核心算法。

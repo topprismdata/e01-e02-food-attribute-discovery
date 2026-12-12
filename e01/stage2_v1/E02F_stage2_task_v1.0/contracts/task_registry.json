@@ -1,0 +1,334 @@
+{
+  "status": "PROPOSED",
+  "tasks": [
+    {
+      "id": "T01",
+      "wp": "WP0",
+      "title": "继承E01真实资产与版本对账",
+      "depends_on": [],
+      "scope": "核对REF-N/O、351/85/42及最新A2、专家/G1记录、旧协议及E01历史家族；保留差异和旧快照",
+      "primary_artifact": "manifests/e01_inheritance.json",
+      "acceptance": "逐文件hash与版本绑定；缺失明确HOLD",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T02",
+      "wp": "WP0",
+      "title": "数据与模型使用授权",
+      "depends_on": [
+        "T01"
+      ],
+      "scope": "审查AutoPKG源、图像/文本许可、外部传输及安全策略；本地默认",
+      "primary_artifact": "manifests/rights.json",
+      "acceptance": "未授权外传阻断；具名许可记录",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T03",
+      "wp": "WP0",
+      "title": "产品设计与研发基线",
+      "depends_on": [
+        "T01"
+      ],
+      "scope": "原方案母本对账、AD追溯、仓库分支和原型复跑；禁止覆盖E01",
+      "primary_artifact": "reports/baseline.md",
+      "acceptance": "原型12测试复验、版本及缺口清单",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T04",
+      "wp": "WP1",
+      "title": "统一事实/证据/本体契约",
+      "depends_on": [
+        "T03"
+      ],
+      "scope": "实现规范schema、Decimal、状态、版本、原文定位及主体关系；合成与DEV适配",
+      "primary_artifact": "contracts/fact_schema.json",
+      "acceptance": "拒绝非法数值和缺字段；未知不默填",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T05",
+      "wp": "WP1",
+      "title": "输入快照及主体包装图",
+      "depends_on": [
+        "T02",
+        "T04"
+      ],
+      "scope": "全字段读取、Unicode跨度、源hash、商品/变体/包装建模；断言来源关联",
+      "primary_artifact": "src/ingest.py",
+      "acceptance": "可复算数量、无截断、包装层级负控",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T06",
+      "wp": "WP1",
+      "title": "规范本体与兼容层",
+      "depends_on": [
+        "T01",
+        "T04"
+      ],
+      "scope": "接入最终批准REF-N；无批准时用独立草案和合成隔离；单位/基准/适用/父子政策",
+      "primary_artifact": "src/ontology.py",
+      "acceptance": "版本绑定，父属性不重复计分",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T07",
+      "wp": "WP2",
+      "title": "A规则基线",
+      "depends_on": [
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "scope": "DEV词典、单位解析、字段/声明规则；相同输出schema",
+      "primary_artifact": "src/arm_a.py",
+      "acceptance": "非弱化基线、固定规则、运行日志",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T08",
+      "wp": "WP2",
+      "title": "B/C模型适配器",
+      "depends_on": [
+        "T02",
+        "T04",
+        "T05",
+        "T06"
+      ],
+      "scope": "同模型参数、相同输入输出，最小属性视图vs完整本体；失败与重试策略",
+      "primary_artifact": "src/arms_bc.py",
+      "acceptance": "输入预算及无源截断验证、REF-F不可读",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T09",
+      "wp": "WP2",
+      "title": "候选封存与执行器",
+      "depends_on": [
+        "T07",
+        "T08"
+      ],
+      "scope": "共同解析、输出与run manifest、候选hash、日志、重试、成本记录",
+      "primary_artifact": "src/run_arms.py",
+      "acceptance": "全商品记账，模型输出不可改写",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T10",
+      "wp": "WP3",
+      "title": "D证据校验和确定性门禁",
+      "depends_on": [
+        "T04",
+        "T05",
+        "T06",
+        "T09"
+      ],
+      "scope": "区分绑定/语义；主体、单位、计量、声明、冲突、拒答；只过滤C",
+      "primary_artifact": "src/gate.py",
+      "acceptance": "C子集、无模型调用、KT01–13/21",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T11",
+      "wp": "WP3",
+      "title": "独立事实评分与风险分类",
+      "depends_on": [
+        "T04",
+        "T06"
+      ],
+      "scope": "最大匹配、允许替代证据、P/R/F1、NA、拒绝与风险诊断；独立oracle",
+      "primary_artifact": "src/evaluate.py",
+      "acceptance": "KT18–19，重复与空输出正确",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T12",
+      "wp": "WP3",
+      "title": "聚类统计与功效验证",
+      "depends_on": [
+        "T11"
+      ],
+      "scope": "同索引配对分层家族bootstrap，零事件保守区间和模拟覆盖，功效与多重性",
+      "primary_artifact": "src/statistics.py",
+      "acceptance": "KT24，已知模拟/边界复算",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T13",
+      "wp": "WP4",
+      "title": "数据筛选与家族去重",
+      "depends_on": [
+        "T01",
+        "T02",
+        "T05"
+      ],
+      "scope": "统一最终政策、历史污染清单、近重复组、固定抽样规则、DEV/EVAL/STRESS隔离",
+      "primary_artifact": "manifests/cohort_manifest.json",
+      "acceptance": "家族交集0，独立抽样审计",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T14",
+      "wp": "WP4",
+      "title": "独立REF-F标注契约",
+      "depends_on": [
+        "T06",
+        "T11",
+        "T13"
+      ],
+      "scope": "规范来源、表达缺口、状态、风险、允许等价、标注工具及独立人员",
+      "primary_artifact": "docs/annotation_guideline.md",
+      "acceptance": "标注者身份、分歧流程、无模型答案泄漏",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T15",
+      "wp": "WP4",
+      "title": "DEV参考事实与试运行",
+      "depends_on": [
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T14"
+      ],
+      "scope": "独立DEV标注、试运行A/B/C/D、调参、测量方差/风险、成本；确定正式规模",
+      "primary_artifact": "reports/dev_report.md",
+      "acceptance": "实际DEV记录、功效估计、冻结候选",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T16",
+      "wp": "WP4",
+      "title": "EVAL及STRESS独立参考冻结",
+      "depends_on": [
+        "T14",
+        "T15"
+      ],
+      "scope": "独立人员抽样及标注，双审高风险和分层样本；REF-F隔离；真实/合成压力分离",
+      "primary_artifact": "references/reference_manifest.json",
+      "acceptance": "标注裁决及hash、无开发者真值访问",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T17",
+      "wp": "WP5",
+      "title": "正式协议冻结及负责人放行",
+      "depends_on": [
+        "T01",
+        "T02",
+        "T12",
+        "T15",
+        "T16"
+      ],
+      "scope": "冻结本体、数据、模型、提示、代码、风险/评分/功效/阈值/成本，核对P0–P4",
+      "primary_artifact": "manifests/formal_freeze.json",
+      "acceptance": "实际批准与hash一致；负控KT20/22",
+      "status": "NOT_STARTED",
+      "formal": true
+    },
+    {
+      "id": "T18",
+      "wp": "WP5",
+      "title": "正式四组对照及封存",
+      "depends_on": [
+        "T17"
+      ],
+      "scope": "运行A/B/C，D过滤C；按失败策略记账；禁止再调参；封存输出",
+      "primary_artifact": "runs/eval/run_manifest.json",
+      "acceptance": "全部预定商品入账、C→D子集、P5",
+      "status": "NOT_STARTED",
+      "formal": true
+    },
+    {
+      "id": "T19",
+      "wp": "WP5",
+      "title": "独立评分与正式统计裁决",
+      "depends_on": [
+        "T18",
+        "T11",
+        "T12"
+      ],
+      "scope": "读取封存预测与REF-F，盲化风险裁决，报告主辅对照、区间、压力结果、成本输入",
+      "primary_artifact": "reports/formal_results.md",
+      "acceptance": "G01–G06，复算脚本与原始计数",
+      "status": "NOT_STARTED",
+      "formal": true
+    },
+    {
+      "id": "T20",
+      "wp": "WP6",
+      "title": "知识变更提案与授权事务",
+      "depends_on": [
+        "T04",
+        "T06"
+      ],
+      "scope": "独立案例集、匹配决策、L0/L1/L2、CAS、审批、回滚；正式本体只读",
+      "primary_artifact": "src/evolution.py",
+      "acceptance": "KT14/16/17；零未经批准修改",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T21",
+      "wp": "WP6",
+      "title": "依赖影响分析与演进实验",
+      "depends_on": [
+        "T20",
+        "T13"
+      ],
+      "scope": "新适用对象+依赖闭包；独立全量oracle；三模式对照；模拟渠道契约",
+      "primary_artifact": "reports/evolution_results.md",
+      "acceptance": "KT15/23，G08；真实与合成结论分开",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T22",
+      "wp": "WP6",
+      "title": "人机工作台与经济性实验",
+      "depends_on": [
+        "T10",
+        "T15"
+      ],
+      "scope": "异常队列、盲化随机审核任务，记录主动时间、模型与配置成本；正式效果需独立任务与授权",
+      "primary_artifact": "reports/cost_results.md",
+      "acceptance": "G07，质量可比或前沿；不虚构人工工时",
+      "status": "NOT_STARTED",
+      "formal": false
+    },
+    {
+      "id": "T23",
+      "wp": "WP6",
+      "title": "设计回灌与阶段收口",
+      "depends_on": [
+        "T19",
+        "T21",
+        "T22"
+      ],
+      "scope": "AD逐项结论，核心组件/测试/数据产物，设计diff、门禁和证据索引；若子实验HOLD则明确阶段性收口",
+      "primary_artifact": "reports/design_feedback.md",
+      "acceptance": "全链复算，区分工程与研究及待证",
+      "status": "NOT_STARTED",
+      "formal": false
+    }
+  ]
+}

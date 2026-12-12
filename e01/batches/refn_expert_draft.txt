@@ -1,0 +1,42 @@
+food.brand | Brand | 商品对外使用的品牌名称 | Text/ | required | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.manufacturer | Manufacturer | 生产商或制造商名称（与品牌、经销商、进口商及贸易商区分） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.net_mass | Net Mass | 以重量标示的净含量 | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.volume | Net Volume | 以体积标示的净含量 | Decimal/mL | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.serving_size | Serving Size | 每份食用量（支持数值、单位及原始份量描述） | Decimal/declared_unit | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.ingredients | Ingredients | 商品配料表原文（不接受制作食谱所需材料） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.energy | Energy | 能量（支持 kJ/kcal 及不同计量基准） | Decimal/kcal | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.protein | Protein | 蛋白质含量（支持原文每份及每包装口径） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.total_fat | Total Fat | 脂肪总量（不得与饱和脂肪、反式脂肪混淆） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.carbohydrate | Carbohydrate | 碳水化合物总量（Total Carbohydrate 不等同 Net Carbs） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.total_sugars | Total Sugars | 总糖含量（含天然糖与添加糖；糖成分名称不等于糖含量） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.sodium | Sodium | 钠含量（钠化合物名称不等于钠含量） | Decimal/mg | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.allergen_statement | Allergen Statement | 致敏原声明原文（区分存在声明、可能含有与不含声明） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.storage_conditions | Storage Conditions | 储存条件（区分未开封与开封后储存） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.shelf_life | Shelf Life | 保质期限（与具体到期日期不可等同） | Text/ | extended | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.origin_country | Country of Origin | 原产国 | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.flavor | Flavor | 口味或风味描述（不得据此推断实际成分；牛奶风味等细分见 milk_flavor，不重复计分） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.packaging_type | Packaging Type | 包装类型 | Text/ | extended | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.form | Form | 物理形态（Enum 允许值 liquid/powder/solid 等以原文为准，可扩展并登记） | Enum/ | extended | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.total_weight | Gross Weight | 总重量（仅接受明确包含包装的重量） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.added_sugars | Added Sugars | 添加糖含量（不能从添加糖配料推算含量） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.key_ingredient | Key Ingredient | 原文突出宣称的关键成分（商品成分本身） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.salt_content | Salt Content | 食盐定量含量（食盐作为配料不等于定量含量） | Decimal/g | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.caffeine_content | Caffeine Content | 咖啡因定量含量（声明见 caffeine_claim） | Decimal/mg | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | USDA FoodData Central
+food.sugar_claim | Sugar Claim | 糖相关声明原文（无糖/低糖/无添加糖等宣称，不证明达标；与总糖、添加糖定量事实隔离） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.carbonation | Carbonation | 含气状态（still/sparkling 以原文为准） | Text/ | extended | beverage_non_alcoholic | expert-v1-2026-12
+food.milk_fat_content | Milk Fat Content | 乳脂肪含量（支持质量百分比等原始口径；不得与总脂肪等同） | Decimal/g | conditional | dairy,condiment_sauce | USDA FoodData Central
+food.lactose | Lactose | 乳糖定量含量（无乳糖声明不能直接赋值为 0g，声明见 lactose_claim） | Decimal/g | conditional | dairy,beverage_non_alcoholic | USDA FoodData Central
+food.live_cultures | Live Cultures | 活菌声明或菌株及数量原文（区分一般益生菌宣称与明确活菌声明） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.milk_ingredient | Milk Ingredient | 含牛奶成分（配料中的乳成分证据；作为 Key Ingredient 子属性，不能由品牌词或品类名称直接推断） | Text/ | conditional | dairy,beverage_non_alcoholic,snack_candy | expert-v1-2026-12
+food.milk_flavor | Milk Flavor | 牛奶风味宣称（作为 Flavor 子属性，不证明含牛奶成分，不与 Flavor 重复计分） | Text/ | conditional | beverage_non_alcoholic,snack_candy,dairy | expert-v1-2026-12
+food.oil_type | Oil Type | 油脂种类原文（区分商品本身的油脂类型与配料中的油脂） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.pungency | Pungency Level | 辣度或刺激性等级原文 | Text/ | extended | condiment_sauce,snack_candy | expert-v1-2026-12
+food.sweetener_type | Sweetener Type | 甜味剂种类原文（区分糖类成分与非糖甜味剂） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | Open Food Facts fields
+food.grain_type | Grain Type | 粮食种类原文（与具体品种、加工形态及糙米等加工特征区分） | Text/ | conditional | grain_staple | expert-v1-2026-12
+food.preparation_method | Preparation Method | 食用/冲泡/复水/烹调方式原文（区分各情形，以原文为准） | Text/ | extended | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | expert-v1-2026-12
+food.net_content | Net Content | 商品声明的净含量（上位概念；子类 net_mass/volume/net_count 按声明形式适用，不重复计分，不跨单位换算） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | GS1 GPC vocabulary
+food.net_count | Net Count | 数量化净含量（单件数或组合包装数量） | Integer/items | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | SAMPLE_INFORMED expert-v1-2026-12
+food.caffeine_claim | Caffeine Claim | 咖啡因声明原文（如 caffeine free），不证明定量含量 | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | SAMPLE_INFORMED expert-v1-2026-12
+food.lactose_claim | Lactose Claim | 乳糖声明原文（如 lactose free），不证明定量含量 | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | SAMPLE_INFORMED expert-v1-2026-12
+food.fat_claim | Fat Claim | 脂肪相关声明原文（低脂/无脂/无反式脂肪等），不证明定量含量 | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | SAMPLE_INFORMED expert-v1-2026-12
+food.dietary_claim | Dietary Claim | 类型化饮食声明原文（Halal/Gluten Free/Vegan 等） | Text/ | conditional | beverage_non_alcoholic,dairy,condiment_sauce,snack_candy,grain_staple | SAMPLE_INFORMED expert-v1-2026-12

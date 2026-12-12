@@ -1,0 +1,171 @@
+{
+ "3504981217.SG": {
+  "food.brand": "BRAND : CARREFOUR",
+  "food.flavor": "tangy and sweet delight",
+  "food.key_ingredient": "Made with organic oranges and cane sugar"
+ },
+ "3507737212.SG": {
+  "food.brand": "HuiQu",
+  "food.flavor": "Crab Flavor",
+  "food.grain_type": "Rice Cake",
+  "food.net_mass": "Huiqu black gold crispy rice crab flavor pork floss 1000g, Huiqu black gold crispy rice crab flavor pork floss 1500g"
+ },
+ "3517816300.SG": {
+  "food.brand": "brand=[Ottogi]",
+  "food.net_mass": "215g",
+  "food.grain_type": "Sweet Rice",
+  "food.fat_claim": "Trans fat Free",
+  "food.preparation_method": "In a mixing bowl, add warm water (40–50°C / 104–122°F, 120ml) and yeast (3g) , and stir well to combine."
+ },
+ "3534614892.SG": {
+  "food.brand": "Many Blessings",
+  "food.net_mass": "1300gMilk Thousand Layer Toast Bread（20Bag）, 370gMilk Thousand Layer Toast Bread（6Bag）, 520gMilk Thousand Layer Toast Bread（8Bag）",
+  "food.packaging_type": "20Bag"
+ },
+ "3536486425.PH": {
+  "food.brand": "brand=[Eng Bee Tin]",
+  "food.net_count": "Contains 2 mooncakes",
+  "food.packaging_type": "tin can and paper bag",
+  "food.flavor": "flavor=[Assorted Flavours]",
+  "food.fat_claim": "Trans fat Free"
+ },
+ "3763356119.MY": {
+  "food.brand": "brand=[Country Farm Organic]",
+  "food.volume": "Extra Virgin Olive Oil 250ml",
+  "food.oil_type": "Extra Virgin Olive Oil",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]",
+  "food.form": "Extra Virgin Olive Oil"
+ },
+ "3778977596.PH": {
+  "food.brand": "Salazar",
+  "food.flavor": "Sweet Mixed Nuts",
+  "food.net_count": "SOLD PER PIECE"
+ },
+ "4064021307.PH": {
+  "food.flavor": "Strawberry Yogurt Mix",
+  "food.grain_type": "Oatmeal"
+ },
+ "4110529415.MY": {
+  "food.brand": "Geenear Yarem",
+  "food.net_mass": "Total net content=[720g]",
+  "food.grain_type": "cereal_type=[Oats]",
+  "food.flavor": "Banana Strawberry Chia Seed Oatmeal",
+  "food.packaging_type": "720 g/bag"
+ },
+ "451156664.VN": {
+  "food.flavor": "flavor=[Nếp cẩm , Phô mai ,Chanh dây]"
+ },
+ "4779447511.PH": {
+  "food.brand": "Fontana",
+  "food.volume": "3L",
+  "food.flavor": "Orange & Carrot Nectar",
+  "food.storage_conditions": "storage_type_gr=[Chilled]",
+  "food.packaging_type": "packaging_type=[Bottle]",
+  "food.form": "Orange & Carrot Nectar"
+ },
+ "4840866048.TH": {
+  "food.brand": "brand=[aro]",
+  "food.net_mass": "2 กิโลกรัม",
+  "food.flavor": "โยเกิร์ตธรรมชาติ",
+  "food.storage_conditions": "storage_type_gr=[Chilled]",
+  "food.packaging_type": "packaging_type=[Bottle]"
+ },
+ "492026027.PH": {
+  "food.brand": "brand=[Arla]",
+  "food.volume": "1L",
+  "food.flavor": "Chocolate Milk",
+  "food.storage_conditions": "storage_type_gr=[Chilled]",
+  "food.dietary_claim": "Halal",
+  "food.fat_claim": "Low Fat",
+  "food.form": "Chocolate Milk"
+ },
+ "5018140477.PH": {
+  "food.brand": "Qiaoduo",
+  "food.flavor": "colorful mixed flavor",
+  "food.packaging_type": "1 barrel of Qiaoduo colorful mixed flavor"
+ },
+ "5096393770.TH": {
+  "food.flavor": "Braised beef noodles"
+ },
+ "5146250338.ID": {
+  "food.brand": "Excelso",
+  "food.net_count": "1 pack isi 12 kapsul",
+  "food.packaging_type": "Kemasan : 1 pack isi 12 kapsul",
+  "food.form": "Kopi kapsul",
+  "food.flavor": "flavor=[Chocolate]",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]",
+  "food.preparation_method": "Digunakan hanya Menggunakan Mesin Unakaffe Excelso Ventura"
+ },
+ "5218216497.PH": {
+  "food.flavor": "flavor=[Spiced Beef]",
+  "food.net_count": "Lollipop Size=[10 Pieces, 2 Pieces, 6 Pieces]",
+  "food.form": "crafted in a fun and easy-to-enjoy lollipop style",
+  "food.preparation_method": "ready-to-eat snack",
+  "food.dietary_claim": "dietary_needs=[Halal]"
+ },
+ "5263045984.PH": {
+  "food.brand": "brand=[Nongshim]",
+  "food.flavor": "VARIANT=[SHIN TOM-YUM, STIR FRIED TOM-YUM]",
+  "food.packaging_type": "packaging_type=[Pouch]"
+ },
+ "5788017956.TH": {
+  "food.net_mass": "100 กรัม",
+  "food.packaging_type": "กล่องของขวัญ"
+ },
+ "700158534.SG": {
+  "food.brand": "brand=[Jing Si 静思.净斯]",
+  "food.net_mass": "【净重】：280 g",
+  "food.grain_type": "黑糙米米果",
+  "food.ingredients": "【成分】：糙米、棕榈油、非基因改造玉米、黑米、非基改味噌(非基改黄豆、米、水、盐、果糖、味噌种曲)、盐、酱油粉(小麦、黄豆、盐、糖、麦芽糊精)、二氧化矽。",
+  "food.storage_conditions": "【保存方法】：请置于干燥通风处",
+  "food.packaging_type": "铝袋"
+ },
+ "730716598.VN": {
+  "food.brand": "California Farms",
+  "food.net_mass": "397g"
+ },
+ "7934976406.ID": {
+  "food.brand": "brand=[Cap Panda Merah]",
+  "food.volume": "510ML",
+  "food.preparation_method": "sangat cocok untuk menumis, bahan marinating dan saus"
+ },
+ "7936112903.ID": {
+  "food.brand": "AOKA",
+  "food.flavor": "BLUEBERRY, COKELAT, DURIAN, EXTRA PACK, KEJU, NANAS, STRAWBERRY, VANILA",
+  "food.form": "roti panggang berbentuk sandwitch"
+ },
+ "7949848146.ID": {
+  "food.brand": "Diamond",
+  "food.volume": "125 ML",
+  "food.flavor": "UHT Milk Honey",
+  "food.packaging_type": "1 Karton",
+  "food.form": "Susu Diamond UHT Milk"
+ },
+ "7969442018.ID": {
+  "food.brand": "kipantry",
+  "food.form": "Jelly Drink Milk"
+ },
+ "815602257.TH": {
+  "food.brand": "ยี่ห้อ : ทไวนิงส์",
+  "food.net_mass": "50 กรัม",
+  "food.net_count": "บรรจุ 25 ซอง",
+  "food.packaging_type": "บรรจุ 25 ซอง",
+  "food.flavor": "ชา EARL GREY"
+ },
+ "8719012415.ID": {
+  "food.brand": "Kapal Api",
+  "food.net_mass": "160 gr",
+  "food.form": "minuman serbuk kopi instan",
+  "food.key_ingredient": "berasal dari biji kopi pilihan"
+ },
+ "901910023.PH": {
+  "food.net_mass": "50g",
+  "food.flavor": "Chocolate Pudding",
+  "food.key_ingredient": "Chia Seeds",
+  "food.sugar_claim": "No Sugar Added",
+  "food.dietary_claim": "Low Carb No Sugar Added 50g LCIF Lets Get Back in Shape Keto Friendly",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]",
+  "food.packaging_type": "packaging_type=[Sachet]",
+  "food.fat_claim": "Low Fat"
+ }
+}

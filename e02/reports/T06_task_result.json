@@ -1,0 +1,31 @@
+{
+ "task_id": "T06",
+ "gate_result": "PASS",
+ "task_status": "TESTED",
+ "reviewer": null,
+ "test_log": "python3 -m unittest discover -s e02/tests -> Ran 81 tests OK (after final-review fix pass)",
+ "artifact_hashes": {
+  "e02/src/ontology.py": "12c47076e793266328bcb8816d93410df5e4f8995e923ea12010536a5165ed75",
+  "e02/tests/test_ontology_load.py": "75b56355a646166a9b9698ad3fbb87e67f52d780ff35218b5e349533ea5e212d",
+  "e02/tests/test_ontology_adapt.py": "9863146b0ee1ade3012ebc5a66baa0f2532ca43cd668e56308c382644f23acf7",
+  "e02/tests/test_ontology_convert.py": "e0a357d07649a0b29d4e554d121d23b8ec290f8e66517e2851fa95bc6ca94ce0",
+  "e02/tests/test_ontology_scoring.py": "95d45a43a21433b75a26af9bf312e2f7be46e13df9d178e6709bd250b60d362b",
+  "e02/reports/ontology_adapter_report.json": "f9045c3b2b8e5ab55559e18bb2cccb233ea6285beeed8b9e52237b8dc19f8ebc"
+ },
+ "entry_count": 42,
+ "semantic_constraint_count": 12,
+ "source_approval_status": "PENDING",
+ "adapter_approval_status": "DRAFT_UNAPPROVED",
+ "ontology_approval_gate": "HOLD",
+ "formal_evaluation_allowed": false,
+ "e01_sha256sums_verified": 30,
+ "blockers": [
+  "REF-N named expert approval pending (WP08)",
+  "formal evaluation authorization separate from ontology approval"
+ ],
+ "observations": [
+  "draft derived policies DEV_DERIVED only",
+  "parent scoring: net_content STRUCTURAL_ONLY, flavor CONTEXTUAL_PARENT (T11 executes)",
+  "final review fix pass: bundle hash table coverage, milk_ingredient parent, energy-only quantization RED->GREEN; 3 minors deferred in SDD ledger"
+ ]
+}

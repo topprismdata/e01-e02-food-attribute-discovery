@@ -1,0 +1,252 @@
+{
+ "3185646592.VN": {
+  "state": "EXCLUDE",
+  "reason": "酸奶制作设备而非酸奶食品",
+  "evidence_span": "TANICA Yogurt maker"
+ },
+ "2186016235.SG": {
+  "state": "EXCLUDE",
+  "reason": "茶几及电视柜家具组合",
+  "evidence_span": "Coffee Table TV Cabinet Combination"
+ },
+ "2485999191.VN": {
+  "state": "EXCLUDE",
+  "reason": "割草机燃油箱配件",
+  "evidence_span": "260 brush cutter fuel tank"
+ },
+ "3135063921.VN": {
+  "state": "EXCLUDE",
+  "reason": "数字电压测量仪器",
+  "evidence_span": "DTM-AV96 Digital Voltmeter"
+ },
+ "2686391503.VN": {
+  "state": "EXCLUDE",
+  "reason": "牛仔外套服装",
+  "evidence_span": "Áo khoác Denim màu trơn"
+ },
+ "2504196479.ID": {
+  "state": "EXCLUDE",
+  "reason": "滚筒洗衣机家电",
+  "evidence_span": "Mesin Cuci Front Loading Panasonic"
+ },
+ "4048481953.PH": {
+  "state": "EXCLUDE",
+  "reason": "摩托车排气管配件",
+  "evidence_span": "TMX 155 CHICKEN PIPE MALUTONG TUNOG"
+ },
+ "2978501103.VN": {
+  "state": "EXCLUDE",
+  "reason": "休闲鞋及沙滩拖鞋",
+  "evidence_span": "Nam Nữ Dép Đi Biển"
+ },
+ "2482850658.VN": {
+  "state": "EXCLUDE",
+  "reason": "猫用营养零食而非人类食品",
+  "evidence_span": "Snack ăn vặt tiêu búi lông"
+ },
+ "5150583005.PH": {
+  "state": "EXCLUDE",
+  "reason": "滑板运动器材",
+  "evidence_span": "type_of_boards=[Skateboard]"
+ },
+ "3518090954.SG": {
+  "state": "EXCLUDE",
+  "reason": "不锈钢保温咖啡杯器具",
+  "evidence_span": "Stainless Steel Office Coffee Cup"
+ },
+ "8630020731.ID": {
+  "state": "EXCLUDE",
+  "reason": "午餐便携包而非食品",
+  "evidence_span": "Smiggle Lunchbag Smiggle Lunch Bag"
+ },
+ "3211145957.VN": {
+  "state": "EXCLUDE",
+  "reason": "宠物项圈及牵引用品",
+  "evidence_span": "Cat Collar Cat Leash"
+ },
+ "3554142834.SG": {
+  "state": "EXCLUDE",
+  "reason": "咖啡奶泡杯器具",
+  "evidence_span": "sharp mouth cup bright silver--350ml"
+ },
+ "2431998506.SG": {
+  "state": "EXCLUDE",
+  "reason": "日式木制茶几家具",
+  "evidence_span": "Japanese Style Coffee Table"
+ },
+ "3474436664.SG": {
+  "state": "EXCLUDE",
+  "reason": "儿童蕾丝裙服装",
+  "evidence_span": "Baby Girls Cake Short Skirt"
+ },
+ "7504144599.ID": {
+  "state": "EXCLUDE",
+  "reason": "针织背心服装",
+  "evidence_span": "CAVALU Knit Korean Tank Top"
+ },
+ "733174307.ID": {
+  "state": "EXCLUDE",
+  "reason": "明确为促进乳汁分泌的营养补充产品",
+  "evidence_span": "mommybee asi booster"
+ },
+ "2895721946.VN": {
+  "state": "EXCLUDE",
+  "reason": "心形陶瓷碗容器",
+  "evidence_span": "material=[Ceramic]"
+ },
+ "3523043713.SG": {
+  "state": "EXCLUDE",
+  "reason": "摩托车整流稳压器配件",
+  "evidence_span": "Motorcycle Voltage Regulator"
+ },
+ "4706719916.MY": {
+  "state": "EXCLUDE",
+  "reason": "纪念饰品及手工制作材料",
+  "evidence_span": "Heart Shaped Necklace Pendant"
+ },
+ "3124098957.PH": {
+  "state": "EXCLUDE",
+  "reason": "小说系列图书套装",
+  "evidence_span": "4 BOOK SET JAMES DASHNER"
+ },
+ "7714478780.ID": {
+  "state": "EXCLUDE",
+  "reason": "八年级体育健康教育教材",
+  "evidence_span": "OLAHRAGA & KESEHATAN KELAS 8"
+ },
+ "3537548056.SG": {
+  "state": "EXCLUDE",
+  "reason": "女士内衣服装",
+  "evidence_span": "Women Bras Lace Strapless"
+ },
+ "3817732948.MY": {
+  "state": "EXCLUDE",
+  "reason": "女士瑜伽运动服装",
+  "evidence_span": "New Yoga T Womens T-shirt"
+ },
+ "8664340599.ID": {
+  "state": "EXCLUDE",
+  "reason": "苏格兰威士忌属于酒精饮料",
+  "evidence_span": "Blended Scotch Whisky 700ml"
+ },
+ "3197179739.VN": {
+  "state": "EXCLUDE",
+  "reason": "男士跑步足弓支撑鞋垫",
+  "evidence_span": "Arch Support Running Insoles for Men"
+ },
+ "6320690740.ID": {
+  "state": "EXCLUDE",
+  "reason": "卡西欧男士腕表",
+  "evidence_span": "Jam Tangan Pria Merk Casio Edifice"
+ },
+ "134648275.VN": {
+  "state": "EXCLUDE",
+  "reason": "标题描述手工玩具及礼品",
+  "evidence_span": "thủ công quà tặng đồ chơi"
+ },
+ "3221992814.VN": {
+  "state": "EXCLUDE",
+  "reason": "儿童互动悬浮球玩具",
+  "evidence_span": "Đồ chơi bóng nổi bọ rùa"
+ },
+ "5833513966.TH": {
+  "state": "EXCLUDE",
+  "reason": "网球运动背包",
+  "evidence_span": "กระเป๋ากีฬา KOMIU กระเป๋าเทนนิส"
+ },
+ "5076297363.PH": {
+  "state": "EXCLUDE",
+  "reason": "普通沙丁鱼罐头不属于目标五类食品",
+  "evidence_span": "Skinless & Boneless Sardines"
+ },
+ "5265534247.PH": {
+  "state": "EXCLUDE",
+  "reason": "曲棍球运动训练器材",
+  "evidence_span": "ARVOL Regulation Size Hockey Balls"
+ },
+ "3472467044.PH": {
+  "state": "EXCLUDE",
+  "reason": "便携式电炉烹饪设备",
+  "evidence_span": "Single Stove Mini Hotplate"
+ },
+ "2131083831.SG": {
+  "state": "EXCLUDE",
+  "reason": "春节财神米桶造型装饰品",
+  "evidence_span": "CNY Red Felt Hanging Decoration"
+ },
+ "8625672392.ID": {
+  "state": "EXCLUDE",
+  "reason": "猫用冻干肉类宠物零食",
+  "evidence_span": "Cat Freeze Dried Meat Snack Kucing"
+ },
+ "5839892478.TH": {
+  "state": "EXCLUDE",
+  "reason": "儿童防滑拖鞋",
+  "evidence_span": "รองเท้าแตะสำหรับเด็กผู้หญิง"
+ },
+ "4721127457.MY": {
+  "state": "EXCLUDE",
+  "reason": "香氛豆及芳香配件而非食用食品",
+  "evidence_span": "Fragrance Beans Extract Aromatherapy"
+ },
+ "7175368699.ID": {
+  "state": "EXCLUDE",
+  "reason": "女士卫生巾用品",
+  "evidence_span": "model=[pembalut wanita]"
+ },
+ "7339450965.ID": {
+  "state": "EXCLUDE",
+  "reason": "进口飞行夹克服装",
+  "evidence_span": "jaket bomber import"
+ },
+ "2286115897.VN": {
+  "state": "EXCLUDE",
+  "reason": "摩托车螺柱紧固配件",
+  "evidence_span": "Ắc gô xe máy"
+ },
+ "4991670919.PH": {
+  "state": "EXCLUDE",
+  "reason": "男士洗发及头发护理用品",
+  "evidence_span": "男士氨基酸香氛洗发水"
+ },
+ "2636001093.MY": {
+  "state": "UNCERTAIN",
+  "reason": "羊奶产品带助孕定位，是否营养补充剂存疑",
+  "evidence_span": "SET IKHTIAR HAMIL LAZZ SUSUKAMBING"
+ },
+ "857982482.ID": {
+  "state": "EXCLUDE",
+  "reason": "女士腕表非食品",
+  "evidence_span": "Jam Tangan Wanita Merk Bonia"
+ },
+ "3214985605.VN": {
+  "state": "EXCLUDE",
+  "reason": "可重复使用的冷藏冰袋用品",
+  "evidence_span": "refrigerant ice packs hard to melt"
+ },
+ "4734721109.MY": {
+  "state": "EXCLUDE",
+  "reason": "便携式扩音器及麦克风设备",
+  "evidence_span": "TAKSTAR Voice Amplifier Portable Megaphone"
+ },
+ "8220974876.ID": {
+  "state": "EXCLUDE",
+  "reason": "男童休闲长裤服装",
+  "evidence_span": "chinos anak laki-laki"
+ },
+ "5039569630.PH": {
+  "state": "EXCLUDE",
+  "reason": "户外移动伸缩遮阳棚设备",
+  "evidence_span": "Customized outdoor mobile push-pull awning"
+ },
+ "7771962134.ID": {
+  "state": "EXCLUDE",
+  "reason": "女士蕾丝连衣裙服装",
+  "evidence_span": "Dress Sisy Bahan Brukat"
+ },
+ "2569310.VN": {
+  "state": "EXCLUDE",
+  "reason": "六杯式酸奶制作设备而非食品",
+  "evidence_span": "Máy làm sữa chua 6 cốc"
+ }
+}

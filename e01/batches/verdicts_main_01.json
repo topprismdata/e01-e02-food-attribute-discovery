@@ -1,0 +1,252 @@
+{
+ "3113795989.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为腌料及酱料组合",
+  "evidence_span": "BBQ Marinade + Peanut Sauce + Atchara"
+ },
+ "3297485236.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为瓶装蜜桃乌龙茶饮料",
+  "evidence_span": "Chapi Peach Oolong Tea (500mL)"
+ },
+ "3164963505.PH": {
+  "state": "INCLUDE",
+  "reason": "糙米属于粮食主食类",
+  "evidence_span": "Brown Rice 25kg"
+ },
+ "2020550119.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为火锅蘸料及调味酱",
+  "evidence_span": "Spicy Hot Pot Dipping Sauce"
+ },
+ "2409900724.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为烧烤调味酱",
+  "evidence_span": "HADAY Barbecue Sauce 230ml"
+ },
+ "8692368063.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为原味茶饮料",
+  "evidence_span": "Tehbotol Sosro Minuman Teh Original"
+ },
+ "5026836620.PH": {
+  "state": "INCLUDE",
+  "reason": "紫米夹心面包属于加工主食",
+  "evidence_span": "Purple Rice Bread"
+ },
+ "8631732086.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为瓶装非酒精饮料",
+  "evidence_span": "MINUMAN BOTOL POCARI SWEAT"
+ },
+ "591614682.PH": {
+  "state": "INCLUDE",
+  "reason": "标题明确描述香辣食品酱料",
+  "evidence_span": "Spicy Chinese food Sauce"
+ },
+ "8226736437.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为瓶装抹茶拿铁饮料",
+  "evidence_span": "2 Botol MaxTea Matcha Latte (200ml)"
+ },
+ "8699336984.ID": {
+  "state": "UNCERTAIN",
+  "reason": "婴儿配方食品是否纳入乳制品边界待定",
+  "evidence_span": "Formula Bayi Usia 6-12 Bulan"
+ },
+ "1164462684.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为玉米面条加工食品",
+  "evidence_span": "Organic Corn Baby Misua Noodle 200gr"
+ },
+ "1901518672.VN": {
+  "state": "INCLUDE",
+  "reason": "明确描述为加工肉类休闲零食",
+  "evidence_span": "Lạp Xưởng Đồ Ăn Vặt"
+ },
+ "2234553428.VN": {
+  "state": "INCLUDE",
+  "reason": "酸辣罗望子糖属于休闲糖果",
+  "evidence_span": "Kẹo me cay 500g"
+ },
+ "3723382031.PH": {
+  "state": "UNCERTAIN",
+  "reason": "儿童配方奶粉与普通乳制品边界待定",
+  "evidence_span": "Nido 5+ 2kg (5yrs and up)"
+ },
+ "4760110433.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为柠檬青柠碳酸软饮料",
+  "evidence_span": "7-Up Lemon Lime Soft Drink 1.5L"
+ },
+ "2917332103.TH": {
+  "state": "UNCERTAIN",
+  "reason": "明确为食用油但五类是否涵盖食用油待定",
+  "evidence_span": "น้ำมันประกอบอาหาร"
+ },
+ "5071284435.PH": {
+  "state": "INCLUDE",
+  "reason": "罐装茶叶属于非酒精饮料冲泡产品",
+  "evidence_span": "Xianqing Super Yunwu Tea 125g can"
+ },
+ "3808478978.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为甜辣调味酱",
+  "evidence_span": "Sweet Sili Sauce (Sweet Chili)"
+ },
+ "3209571404.VN": {
+  "state": "INCLUDE",
+  "reason": "膨化米属于加工谷物食品",
+  "evidence_span": "Indian Style Puffed Rice 150 Gm"
+ },
+ "767944585.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为面条类主食",
+  "evidence_span": "Mie Medan GOMAK / Mie Lidi Kuning 1kg"
+ },
+ "2014881260.SG": {
+  "state": "INCLUDE",
+  "reason": "水磨糯米粉属于加工粮食制品",
+  "evidence_span": "Water Mill Glutinous Rice Flour 500g"
+ },
+ "519728036.ID": {
+  "state": "INCLUDE",
+  "reason": "袋泡茶属于非酒精饮料冲泡产品",
+  "evidence_span": "LIPTON TEA BAG"
+ },
+ "4464408698.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为烹饪及蘸食用酱油",
+  "evidence_span": "Authentic Flavor Soy Sauce 1.3L"
+ },
+ "6225978841.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为松露调味酱",
+  "evidence_span": "Salsa Tartufata Truffle Sauce 250gr"
+ },
+ "505706982.TH": {
+  "state": "INCLUDE",
+  "reason": "干制意大利面属于加工主食",
+  "evidence_span": "เส้นสปาเกตตี้ N7 อบแห้ง 400 กรัม"
+ },
+ "893468362.TH": {
+  "state": "INCLUDE",
+  "reason": "香辣调味杏仁属于休闲食品",
+  "evidence_span": "Hot & Spicy Almond 210"
+ },
+ "3092635676.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为燕麦谷物冲调饮品",
+  "evidence_span": "Quaker Original Oat Cereal Drink 29g"
+ },
+ "3470526766.SG": {
+  "state": "INCLUDE",
+  "reason": "切片切达奶酪属于乳制品",
+  "evidence_span": "Cheddar Cheese Natural Slices 200G"
+ },
+ "3341264816.MY": {
+  "state": "UNCERTAIN",
+  "reason": "儿童增重奶制品与营养补充剂边界存疑",
+  "evidence_span": "Baby Milk Increases Weight & Appetite"
+ },
+ "7532702872.ID": {
+  "state": "UNCERTAIN",
+  "reason": "羊奶粉带疾病缓解宣称，产品定位存疑",
+  "evidence_span": "Susu Kambing Etawaku Platinum"
+ },
+ "1980278684.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为袋装大米主食",
+  "evidence_span": "BERAS SUPER IMPORT - 10KG"
+ },
+ "1957010700.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为伍斯特调味酱",
+  "evidence_span": "Worcestershire Sauce Halal"
+ },
+ "955138109.MY": {
+  "state": "INCLUDE",
+  "reason": "咖啡胶囊属于饮料冲泡产品",
+  "evidence_span": "Arissto Italian Premium Coffee Capsule"
+ },
+ "6743698132.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为食用竹芋粉加工主食原料",
+  "evidence_span": "Tepung Garut organik / Angkrik 250gram"
+ },
+ "8719974853.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为奶酪风味休闲零食",
+  "evidence_span": "Oishi Snack Rinbee Keju 60 gr"
+ },
+ "2563910419.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为多种休闲零食组合礼盒",
+  "evidence_span": "Hezi Premium Snack Box"
+ },
+ "1704548272.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为菜脯蒸鱼调味酱",
+  "evidence_span": "菜脯蒸鱼酱 150g"
+ },
+ "3506913065.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为原味酸奶乳制品",
+  "evidence_span": "Bifidus Plain Yogurt 125G"
+ },
+ "8361984199.ID": {
+  "state": "UNCERTAIN",
+  "reason": "橄榄油具体用途及目标品类归属待定",
+  "evidence_span": "EXTRA VIRGIN OLIVE OIL"
+ },
+ "2231397486.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为奶油奶酪乳制品",
+  "evidence_span": "cream cheese Zelachi 200g"
+ },
+ "2329884147.MY": {
+  "state": "INCLUDE",
+  "reason": "挂耳咖啡属于饮料冲泡产品",
+  "evidence_span": "Rainforest (10g x 10 drip bags)"
+ },
+ "8261768867.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为添加蜂蜜的苹果醋调味食品",
+  "evidence_span": "Apple Cider Vinegar With Honey 500 ml"
+ },
+ "7744968020.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为巧克力味燕麦植物饮料",
+  "evidence_span": "Oat Milk Chocolate 200ml (12 Pcs)"
+ },
+ "2972170789.MY": {
+  "state": "UNCERTAIN",
+  "reason": "无法确定销售番茄酱还是挤压容器",
+  "evidence_span": "Tomato Sauce Squeeze Bottle"
+ },
+ "1083348033.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为香草风味咖啡胶囊",
+  "evidence_span": "Nespresso Coffee Capsule VANILLA ECLAIR"
+ },
+ "2043024826.PH": {
+  "state": "INCLUDE",
+  "reason": "可可米粥组合属于加工谷物主食",
+  "evidence_span": "Pure Tablea Cacao + Rice Porridge Kit"
+ },
+ "1153752913.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为再制奶酪乳制品",
+  "evidence_span": "President Processed Cheese 8 Portion"
+ },
+ "2037733243.VN": {
+  "state": "INCLUDE",
+  "reason": "绿豆春卷皮属于加工主食制品",
+  "evidence_span": "Gói 30 Lá Bánh Tráng Đậu Xanh"
+ },
+ "3062378462.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为家庭食用谷物早餐食品",
+  "evidence_span": "Nestle Nestum All Family Cereal Original"
+ }
+}

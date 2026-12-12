@@ -1,0 +1,402 @@
+{
+ "1360999954.VN": {
+  "state": "EXPLICIT",
+  "brand": "Hoa Nắng",
+  "span": "Gạo tấm hữu cơ Hoa Nắng"
+ },
+ "1392788557.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "1403154053.SG": {
+  "state": "EXPLICIT",
+  "brand": "Living Planet",
+  "span": "brand=[Living Planet]"
+ },
+ "1484985000.MY": {
+  "state": "EXPLICIT",
+  "brand": "Milo",
+  "span": "brand=[Milo]"
+ },
+ "1557733839.VN": {
+  "state": "EXPLICIT",
+  "brand": "Yogourmet",
+  "span": "brand=[Yogourmet]"
+ },
+ "1612558717.MY": {
+  "state": "EXPLICIT",
+  "brand": "Bon Chef",
+  "span": "Bon Chef White Panko Bread Crumbs"
+ },
+ "1653791248.VN": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "1694390766.PH": {
+  "state": "EXPLICIT",
+  "brand": "EMBORG",
+  "span": "EMBORG Greek Style Cheese"
+ },
+ "1743063992.VN": {
+  "state": "EXPLICIT",
+  "brand": "TH True Milk",
+  "span": "TH True Milk 220ml"
+ },
+ "1871448962.MY": {
+  "state": "EXPLICIT",
+  "brand": "barnsberry",
+  "span": "brand=[barnsberry]"
+ },
+ "1912749036.PH": {
+  "state": "EXPLICIT",
+  "brand": "Fiesta",
+  "span": "brand=[Fiesta]"
+ },
+ "2014881260.SG": {
+  "state": "EXPLICIT",
+  "brand": "Golden Dragon Fish",
+  "span": "Golden Dragon Fish Water Mill Glutinous Rice Flour"
+ },
+ "2044205910.SG": {
+  "state": "EXPLICIT",
+  "brand": "Mitte",
+  "span": "brand=[Mitte]"
+ },
+ "2104729513.PH": {
+  "state": "EXPLICIT",
+  "brand": "So Good",
+  "span": "Sanitarium So Good Oat Milk"
+ },
+ "2116028836.PH": {
+  "state": "EXPLICIT",
+  "brand": "Heinz",
+  "span": "brand=[Heinz]"
+ },
+ "213934032.VN": {
+  "state": "EXPLICIT",
+  "brand": "TAKARA",
+  "span": "MIRIN TAKARA 600ML"
+ },
+ "2147163409.SG": {
+  "state": "EXPLICIT",
+  "brand": "Hunts",
+  "span": "Hunts Mushroom Pasta Sauce"
+ },
+ "2221973768.VN": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "2231397486.VN": {
+  "state": "EXPLICIT",
+  "brand": "Zelachi",
+  "span": "Kem cream cheese Zelachi"
+ },
+ "2261218635.SG": {
+  "state": "EXPLICIT",
+  "brand": "Guannong",
+  "span": "Guannong Xinjiang Tomato Sauce"
+ },
+ "2297144606.SG": {
+  "state": "EXPLICIT",
+  "brand": "Love Handle",
+  "span": "Love Handle Plant-based Mayonnaise"
+ },
+ "2339527353.SG": {
+  "state": "EXPLICIT",
+  "brand": "TASOGARE",
+  "span": "brand=[TASOGARE]"
+ },
+ "2409900724.SG": {
+  "state": "EXPLICIT",
+  "brand": "HADAY",
+  "span": "HADAY Barbecue Sauce"
+ },
+ "2461613313.SG": {
+  "state": "EXPLICIT",
+  "brand": "Nestle NAN",
+  "span": "brand=[Nestle NAN]"
+ },
+ "2701389927.VN": {
+  "state": "EXPLICIT",
+  "brand": "Chinsu",
+  "span": "brand=[Chinsu]"
+ },
+ "2754272163.MY": {
+  "state": "EXPLICIT",
+  "brand": "Smucker’s",
+  "span": "Smucker’s Sugar Free Strawberry Preserves"
+ },
+ "2779263424.MY": {
+  "state": "EXPLICIT",
+  "brand": "Runpeng",
+  "span": "Runpeng Garlic And Chili Sauce"
+ },
+ "2839025409.VN": {
+  "state": "EXPLICIT",
+  "brand": "Knorr",
+  "span": "Tương ớt Knorr"
+ },
+ "2862959639.SG": {
+  "state": "EXPLICIT",
+  "brand": "G-gourd",
+  "span": "brand=[G-gourd]"
+ },
+ "2878378525.SG": {
+  "state": "EXPLICIT",
+  "brand": "Purigene",
+  "span": "brand=[Purigene]"
+ },
+ "2951162340.VN": {
+  "state": "EXPLICIT",
+  "brand": "OATSIDE",
+  "span": "brand=[OATSIDE]"
+ },
+ "2961961012.VN": {
+  "state": "EXPLICIT",
+  "brand": "Labanita",
+  "span": "Phô mai Labanita 16 miếng 240g"
+ },
+ "2989683204.PH": {
+  "state": "EXPLICIT",
+  "brand": "WOWO",
+  "span": "WOWO Oh Oh Toffee"
+ },
+ "3007033864.SG": {
+  "state": "EXPLICIT",
+  "brand": "Alvas",
+  "span": "brand=[Alvas]"
+ },
+ "301154922.SG": {
+  "state": "EXPLICIT",
+  "brand": "New Moon",
+  "span": "New Moon Premium Red Cargo Rice"
+ },
+ "3062378462.MY": {
+  "state": "EXPLICIT",
+  "brand": "NESTUM",
+  "span": "brand=[NESTUM]"
+ },
+ "314906781.SG": {
+  "state": "EXPLICIT",
+  "brand": "Royal Family",
+  "span": "Royal Family Japanese Mochi"
+ },
+ "3206745077.SG": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "3333307112.SG": {
+  "state": "EXPLICIT",
+  "brand": "Wasa Coffee",
+  "span": "Wasa Coffee"
+ },
+ "344838991.SG": {
+  "state": "EXPLICIT",
+  "brand": "Kagome",
+  "span": "Kagome Ketchup Organic Tomatoes Ketchup"
+ },
+ "3470522713.SG": {
+  "state": "EXPLICIT",
+  "brand": "EUROPOMELLA",
+  "span": "Frozen Breaded Mozzarella Cheese Stick 1Kg/EUROPOMELLA"
+ },
+ "3481537069.SG": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "3495326728.SG": {
+  "state": "EXPLICIT",
+  "brand": "ZTP",
+  "span": "brand=[ZTP]"
+ },
+ "3504981217.SG": {
+  "state": "EXPLICIT",
+  "brand": "Carrefour",
+  "span": "Org Orange Jam/Carrefour"
+ },
+ "3507737212.SG": {
+  "state": "EXPLICIT",
+  "brand": "HuiQu",
+  "span": "HuiQu Black Gold Crispy Rice Cake"
+ },
+ "3517816300.SG": {
+  "state": "EXPLICIT",
+  "brand": "Ottogi",
+  "span": "brand=[Ottogi]"
+ },
+ "3534614892.SG": {
+  "state": "EXPLICIT",
+  "brand": "Many Blessings",
+  "span": "Many Blessings 1300g Milk Thousand Layer Toast Bread"
+ },
+ "3536486425.PH": {
+  "state": "EXPLICIT",
+  "brand": "Eng Bee Tin",
+  "span": "brand=[Eng Bee Tin]"
+ },
+ "3575639249.PH": {
+  "state": "EXPLICIT",
+  "brand": "Starbucks",
+  "span": "brand=[Starbucks]"
+ },
+ "3763356119.MY": {
+  "state": "EXPLICIT",
+  "brand": "Country Farm Organic",
+  "span": "brand=[Country Farm Organic]"
+ },
+ "3778977596.PH": {
+  "state": "EXPLICIT",
+  "brand": "Salazar",
+  "span": "Salazar Sweet Mixed Nuts Mooncake"
+ },
+ "3936964764.PH": {
+  "state": "EXPLICIT",
+  "brand": "Mill",
+  "span": "Mill Yoghurt Drink Mango 180Ml"
+ },
+ "4064021307.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4110529415.MY": {
+  "state": "EXPLICIT",
+  "brand": "Geenear Yarem",
+  "span": "Geenear Yarem Grain Fruit Oatmeal"
+ },
+ "412990256.PH": {
+  "state": "EXPLICIT",
+  "brand": "Kixx",
+  "span": "Kixx Baked Cereals Apple Pie"
+ },
+ "451156664.VN": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4705346942.MY": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "4779447511.PH": {
+  "state": "EXPLICIT",
+  "brand": "Fontana",
+  "span": "Fontana Active Orange & Carrot Nectar"
+ },
+ "4840866048.TH": {
+  "state": "EXPLICIT",
+  "brand": "aro",
+  "span": "brand=[aro]"
+ },
+ "492026027.PH": {
+  "state": "EXPLICIT",
+  "brand": "Arla",
+  "span": "brand=[Arla]"
+ },
+ "5018140477.PH": {
+  "state": "EXPLICIT",
+  "brand": "Qiaoduo",
+  "span": "Qiaoduo chocolate products candy"
+ },
+ "5096393770.TH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "5146250338.ID": {
+  "state": "EXPLICIT",
+  "brand": "Excelso",
+  "span": "Kopi Kapsul Excelso Unakaffe Robusta Gold"
+ },
+ "5218216497.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "5263045984.PH": {
+  "state": "EXPLICIT",
+  "brand": "Nongshim",
+  "span": "brand=[Nongshim]"
+ },
+ "5668518176.ID": {
+  "state": "EXPLICIT",
+  "brand": "Milo",
+  "span": "brand=[Milo]"
+ },
+ "5788017956.TH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "700158534.SG": {
+  "state": "EXPLICIT",
+  "brand": "Jing Si 静思.净斯",
+  "span": "brand=[Jing Si 静思.净斯]"
+ },
+ "730716598.VN": {
+  "state": "EXPLICIT",
+  "brand": "California Farms",
+  "span": "Organic Sweetened Condensed Milk California Farms 397g"
+ },
+ "767944585.ID": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ },
+ "7934976406.ID": {
+  "state": "EXPLICIT",
+  "brand": "Cap Panda Merah",
+  "span": "brand=[Cap Panda Merah]"
+ },
+ "7936112903.ID": {
+  "state": "EXPLICIT",
+  "brand": "AOKA",
+  "span": "ROTI AOKA LEMBUT DAN LUMER"
+ },
+ "7949848146.ID": {
+  "state": "EXPLICIT",
+  "brand": "Diamond",
+  "span": "Susu Diamond UHT Milk Honey"
+ },
+ "7969442018.ID": {
+  "state": "EXPLICIT",
+  "brand": "kipantry",
+  "span": "Jelly Drink Milk by kipantry"
+ },
+ "815602257.TH": {
+  "state": "EXPLICIT",
+  "brand": "ทไวนิงส์",
+  "span": "ทไวนิงส์ ชาเอิร์ลเกรย์"
+ },
+ "8324626115.ID": {
+  "state": "EXPLICIT",
+  "brand": "Sanfood",
+  "span": "brand=[Sanfood]"
+ },
+ "8719012415.ID": {
+  "state": "EXPLICIT",
+  "brand": "Kapal Api",
+  "span": "Kapal Api Kopi Bubuk Special Merah"
+ },
+ "886288413.VN": {
+  "state": "EXPLICIT",
+  "brand": "La Rosee",
+  "span": "Sữa Đặc La Rosee 1kg"
+ },
+ "893488107.TH": {
+  "state": "EXPLICIT",
+  "brand": "สวิสดีลีซ",
+  "span": "สวิสดีลีซ แท้จากสวิตเซอร์แลนด์"
+ },
+ "901910023.PH": {
+  "state": "NOT_FOUND",
+  "brand": "",
+  "span": ""
+ }
+}

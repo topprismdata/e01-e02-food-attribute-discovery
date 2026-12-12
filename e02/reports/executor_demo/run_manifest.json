@@ -1,0 +1,30 @@
+{
+ "arms": {
+  "A": {
+   "evidence": 138,
+   "evidence_sha256": "8970ec43ba737d1f54428d23dbe9ed97c714fb967bf9e64eb733d0d7fd9fec70",
+   "facts": 138,
+   "facts_sha256": "5af5e3dbfb325b7ffa127a4edc42ba24eaa460baed79bc907bb2621cfd2bad21",
+   "failures": 0,
+   "outcomes": 80
+  },
+  "B": {
+   "evidence": 0,
+   "evidence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "facts": 0,
+   "facts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "failures": 0,
+   "outcomes": 80
+  },
+  "C": {
+   "evidence": 0,
+   "evidence_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "facts": 0,
+   "facts_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "failures": 0,
+   "outcomes": 80
+  }
+ },
+ "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827",
+ "status": "SEALED_DEMO"
+}

@@ -1,0 +1,77 @@
+{
+ "annotator": "gpt-semantic-review (LLM, owner-directed substitution)",
+ "human_review": "COMPLETE",
+ "method": "GPT semantic confirmation of 225 non-brand candidates (151 accept/39 reject/35 reclassify) + independent brand verdicts replacing 70 KG brand candidates (28 duplicates removed, audited) + zero-match title check + eval open supplement + C007 total-fat counterevidence, merged; human semantic confirmation still pending (R003-04c)",
+ "input_manifest_sha256": "4ca44c9e4d5f8c00c10411c94265ca9e1821c96602f40c6a71447795af0ecde6",
+ "input_products": 80,
+ "brand_states_gpt": {
+  "EXPLICIT": 67,
+  "NOT_FOUND": 13
+ },
+ "decision_counts": {
+  "accept": 151,
+  "reject": 39,
+  "reclassify": 35,
+  "brand_explicit": 67,
+  "brand_span_not_found": 0
+ },
+ "entries_all": 31,
+ "entries_dev": 18,
+ "entries_eval": 31,
+ "eval_units_denom": 85,
+ "evidence_records_final": 351,
+ "unmatched_attributes": [
+  "food.manufacturer",
+  "food.total_weight",
+  "food.added_sugars",
+  "food.salt_content",
+  "food.caffeine_content",
+  "food.carbonation",
+  "food.milk_fat_content",
+  "food.lactose",
+  "food.live_cultures",
+  "food.milk_flavor"
+ ],
+ "outputs": {
+  "reference_observable.jsonl": "0ae81bd2bb25cb4ce64e0f16c0411f2019b5fc71bbdda4a2c9aaad38d84d42d3",
+  "reference_observable_dev.jsonl": "9dd19ecf888d020fb3a0acfdd05f3cc798e88084bd6c31bcdce9165a1ce70f8b",
+  "reference_observable_eval.jsonl": "c030aeb0fda4252340c391e11f605f95f60e8fec396c77c39574f58d24f8887a",
+  "reference_observable_evidence_final.jsonl": "ea8272837e24512924b4b7e6d3c75e75945413892d4389b05bc96af496072ed3",
+  "reference_observable_review_decisions.jsonl": "dea3c0d6e75c0887c424bbf057cec286d7cbfcb31fa8fcfb6483d3bfa523ba11",
+  "reference_observable_supplement_decisions.jsonl": "f04000176a2a9318100077fbf4d8f3092069faff9bf446a5d25f154d2dc5316e",
+  "reference_observable_eval_units.csv": "14bcda957022fedf8a1f75c29b14322daef804b8ac057c449a37e10ed5f75353",
+  "reference_observable_dedupe_audit.jsonl": "182834e73eedc820167ee0f27f4a30f60b2bb434f9580e05bcb7400aed751f3c",
+  "reference_observable_eval_units_diff.csv": "1892f9527229034d7eb718e92b5c32280960fc954fd817646054464bc6cc75c3",
+  "reference_observable_human_review.csv": "e44e45127914579c41910ae9dfd46a7e1a9c91527953f375dcbd6bb1dd260361"
+ },
+ "supplement_stats": {
+  "zeromatch_added": 3,
+  "zeromatch_dup_skipped": 0,
+  "open_added": 119,
+  "open_dup_skipped": 122,
+  "span_not_found": 0
+ },
+ "structural_parent_attribute": "food.net_content",
+ "previous_provisional_denominator": 83,
+ "current_provisional_denominator": 85,
+ "denominator_chain": {
+  "pre_semantic_machine": 71,
+  "post_supplement": 83,
+  "post_c007": 85
+ },
+ "frozen_denominator": 85,
+ "evidence_review_status": "LLM_REVIEWED",
+ "human_validation_status": "CLOSED_OWNER_CONFIRMED",
+ "metric_scope": "OBSERVABLE_REGISTERED_ATTRIBUTE_COVERAGE",
+ "c007_dedupe_dropped": 28,
+ "c007_total_fat_added": 4,
+ "r003_04b_status": "CLOSED_SCOPED",
+ "r003_04b_authority": "E01-GPT-REVIEW-008 APPROVE",
+ "human_confirmation": {
+  "authority": "owner",
+  "date": "2026-12-12",
+  "accept": 351,
+  "reject": 0
+ },
+ "output_sha256": "0ae81bd2bb25cb4ce64e0f16c0411f2019b5fc71bbdda4a2c9aaad38d84d42d3"
+}

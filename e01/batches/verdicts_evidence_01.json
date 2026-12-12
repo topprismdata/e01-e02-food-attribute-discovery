@@ -1,0 +1,252 @@
+{
+ "1": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确属于致敏原声明，但片段截断，正式记录应补全原文并区分可能含有与明确含有。"
+ },
+ "2": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确声明商品含椰子及乳蛋白致敏原，正式记录应补全Milk Protein。"
+ },
+ "3": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确属于商品致敏原声明，正式记录应补全Soybean and Gluten。"
+ },
+ "4": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Hoa Nắng位于有机碎米商品名称的品牌位置。"
+ },
+ "5": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "and为英文连接词，不是品牌名称。"
+ },
+ "6": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Macro位于标题开头的品牌位置，支持品牌属性存在，但不证明品牌唯一性。"
+ },
+ "7": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "NESTLE为上层品牌标识，具体商品品牌为MILO，当前片段不足以准确表达商品品牌。"
+ },
+ "8": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "KEF是KEFIR的截断子串，属于发酵食品类别词而非品牌。"
+ },
+ "9": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Bon Chef为标题开头的完整品牌名称。"
+ },
+ "10": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "EMBORG为标题开头的明确品牌名称。"
+ },
+ "11": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Barnsberry位于巧克力商品标题的品牌位置。"
+ },
+ "12": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Fiesta为椰奶粉商品标题中的明确品牌名称。"
+ },
+ "13": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Dragon只是Golden Dragon Fish品牌名称的局部片段。"
+ },
+ "14": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.flavor",
+  "reason": "Choco在Choco Drink语境中描述巧克力风味，实际品牌为Mitte。"
+ },
+ "15": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Sanitarium为上层品牌标识，具体商品品牌为So Good，不宜直接替代。"
+ },
+ "16": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Heinz为烧烤调味酱的明确商品品牌。"
+ },
+ "17": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "TAKARA位于味醂商品名称的品牌位置。"
+ },
+ "18": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "asta是商品类别词Pasta的截断子串，实际品牌为Hunts。"
+ },
+ "19": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Zelachi为奶油奶酪商品名称中的品牌标识。"
+ },
+ "20": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Guannong位于番茄酱商品标题开头的品牌位置。"
+ },
+ "21": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Love Handle为植物基蛋黄酱标题中的品牌式名称。"
+ },
+ "22": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "extra是extract的截断子串，属于加工描述，实际品牌为Tasogare。"
+ },
+ "23": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Wings属于调味酱适用食材Chicken Wings的描述，实际品牌为HADAY。"
+ },
+ "24": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Nestle仅为复合品牌Nestle NAN的一部分，应使用完整商品品牌片段。"
+ },
+ "25": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "berry是Strawberry的截断子串，不能作为品牌证据，实际品牌为Smucker’s。"
+ },
+ "26": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Specialty为特色产品营销描述，实际品牌为Runpeng。"
+ },
+ "27": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Next为普通英文词，处于菜肴描述语境，不支持品牌属性。"
+ },
+ "28": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "PURIGENE以独立方括号形式出现在标题品牌位置。"
+ },
+ "29": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "sid是Oatside品牌名称的截断子串，不是完整品牌证据。"
+ },
+ "30": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Labanita位于奶酪商品名称的品牌位置。"
+ },
+ "31": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "WOWO位于糖果商品标题开头，具有明确品牌标识形式。"
+ },
+ "32": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Alvas明确列于杏仁奶商品标题的品牌选项位置，但不证明品牌唯一性。"
+ },
+ "33": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "New Moon为大米商品标题开头的完整品牌名称。"
+ },
+ "34": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Nestle为上层品牌标识，具体谷物商品品牌为Nestum，当前片段不够准确。"
+ },
+ "35": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Royal仅为Royal Family完整品牌名称的一部分。"
+ },
+ "36": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Wasa Coffee作为独立标题段落出现，具有明确品牌标识作用。"
+ },
+ "37": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Kagome位于番茄酱商品名称的品牌位置。"
+ },
+ "38": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.storage_conditions",
+  "reason": "Frozen描述商品冷冻保存状态而非品牌，实际品牌标识为EUROPOMELLA。"
+ },
+ "39": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "berry是Mulberry的截断子串，属于茶饮原料描述而非品牌。"
+ },
+ "40": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Pure属于纯度营销描述，实际品牌为ZTP。"
+ },
+ "41": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Carrefour位于商品名称末尾的品牌标识位置，但不单独证明品牌归属关系。"
+ },
+ "42": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "HuiQu为脆米糕商品标题开头的品牌式名称。"
+ },
+ "43": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Ottogi为甜甜圈预拌粉标题开头的明确品牌。"
+ },
+ "44": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "and不是独立品牌标识，标题中品牌式名称为Many Blessings。"
+ },
+ "45": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Eng Bee Tin为月饼商品标题开头的完整品牌名称。"
+ },
+ "46": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Star是标题中Starbuck品牌标识的截断子串。"
+ },
+ "47": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Country Farm Organic为食用油商品标题中的完整品牌名称。"
+ },
+ "48": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Salazar位于月饼商品名称的品牌位置。"
+ },
+ "49": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.flavor",
+  "reason": "Mango明确描述酸奶饮料的芒果风味，不是品牌名称。"
+ },
+ "50": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "berry是Strawberry的截断子串，属于风味描述，不能作为完整品牌或风味值证据。"
+ }
+}

@@ -1,0 +1,13 @@
+You are screening Lazada product listings for the E01 food attribute discovery experiment.
+Judge only from the title and specifications text provided for each product.
+
+Question 1 verdict — choose exactly one state:
+- INCLUDE: explicitly a food or non-alcoholic beverage product for human consumption in one of the five target categories (non-alcoholic beverages, dairy and dairy drinks, condiments and sauces, snacks and candy, grains and staple foods).
+- EXCLUDE: equipment or packaging, pet food, alcohol, health supplements, or clearly not a target-category food product.
+- UNCERTAIN: insufficient, ambiguous, or conflicting information to decide from the text alone.
+
+Question 2 category — if the product is a target food, choose the best-fitting category: beverage_non_alcoholic, dairy, condiment_sauce, snack_candy, grain_staple. Otherwise choose other.
+
+Question 3 identity_uncertain — answer yes only when it cannot be told from the text whether this is a food product for human consumption.
+
+Abstention rule: malformed output, judge failure, or insufficient evidence maps to UNCERTAIN. Never auto-INCLUDE on uncertainty.

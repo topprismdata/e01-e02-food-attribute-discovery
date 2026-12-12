@@ -1,0 +1,258 @@
+# E01 实验总结：AI能否实现商品属性的动态发现与治理？
+
+我认为，这次实验最有价值的地方，不是证明大模型能够从商品描述中提取属性，而是揭示了一个更深层的问题：
+
+**商品属性发现的真正难点，不是信息提取，而是语义判断、知识建模、证据验证和持续治理。**
+
+这实际上是传统PIM（产品信息管理）向智能化PXM（产品体验管理）演进过程中，一个非常值得研究的基础能力。
+
+不过，需要区分两个层次：截至本会话最后一份验收报告，我们已经取得了充分的参考集构建和治理机制方面的成果，但尚未看到A2正式对照实验的最终性能数据。因此，下面主要总结已经有证据支持的研究发现，而不提前宣称AI属性发现能力已经通过正式验证。
+
+## 一、实验得到的五个核心发现
+
+### 发现1：商品属性的语义错误远比想象中严重
+
+225条非品牌机器候选证据的复核结果：
+
+<box border radius="lg" padding={3} gap={3}>
+  <row align="center">
+    <box flex={1}>
+      <caption>直接接受</caption>
+      <title size="2xl" color="success">67.1%</title>
+    </box>
+    <box flex={1}>
+      <caption>需要纠正</caption>
+      <title size="2xl" color="danger">32.9%</title>
+    </box>
+  </row>
+  <box direction="row" height={32} radius="sm" clip gap={0}>
+    <box background="#32825e" width="67.11%"/>
+    <box background="#d5a043" width="15.56%"/>
+    <box background="#c45e50" width="17.33%"/>
+  </box>
+  {#each [{label:"接受",n:151,p:"67.1%",c:"#32825e"},{label:"重新归类",n:35,p:"15.6%",c:"#d5a043"},{label:"拒绝",n:39,p:"17.3%",c:"#c45e50"}] as item}
+    <row align="center">
+      <box size="10px" radius="sm" background={item.c}/>
+      <text>{item.label}</text>
+      <spacer/>
+      **{item.n}条**
+      <box width="55px"><text textAlign="end" color="secondary">{item.p}</text></box>
+    </row>
+  {/each}
+  <caption>基于LLM语义复核及负责人整体确认，不代表独立人工盲测准确率。</caption>
+</box>
+
+其中出现了大量非常具有代表性的错误。
+
+| 商品原文 | 错误理解 | 正确理解 |
+|---|---|---|
+| Caffeine Free | 咖啡因含量为0 | 无咖啡因声明 |
+| Sodium Caseinate | 钠含量 | 酪蛋白酸钠配料 |
+| Trans Fat Free | 总脂肪为0 | 无反式脂肪声明 |
+| Add 200mL Water | 商品净容量 | 冲泡用水量 |
+| Coconut Milk | 含牛奶成分 | 植物来源椰奶 |
+| Flavor=[500g] | 商品口味 | 商品重量 |
+| Expiry_Date=[12个月] | 到期日期 | 保质期限 |
+
+这些错误不是简单的抽取错误，而是**商品知识的语义错误**。
+
+这意味着，即使使用电商平台现有的结构化字段，也不能直接认为其中的数据是正确的。
+
+### 发现2：属性发现不能完全依赖预定义规则
+
+<box border radius="lg" padding={3} gap={3}>
+  <caption>可观察证据发现过程</caption>
+  {#each [{name:"语义确认合并后",n:225},{name:"开放补查后",n:347},{name:"反证补查后",n:351}] as item,i}
+    <row align="center">
+      <box width="108px"><text size="sm">{item.name}</text></box>
+      <box flex={1}><box height={28} radius="sm" background={i===0?"#94a3b8":"#438779"} width={`${item.n/351*100}%`}/></box>
+      <title size="md" tabularNums>{item.n}</title>
+    </row>
+  {/each}
+  <divider/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>合并后净增证据</caption>
+      <title size="2xl" color="success">+56.0%</title>
+      <caption>225 → 351</caption>
+    </grid-item>
+    <grid-item>
+      <caption>评价属性单位变化</caption>
+      <title size="2xl" color="success">+19.7%</title>
+      <caption>71 → 85</caption>
+    </grid-item>
+  </grid>
+</box>
+
+独立开放补查发现了大量原有规则未识别的证据。
+
+更典型的是，机器一度认为总脂肪属性没有有效匹配，但实际上商品营养表中明确存在：
+
+`Fat, total Approx. 0.8g Approx. 1g`
+
+这个案例揭示了传统规则体系的一个根本局限：
+
+**没有提取到，不代表没有；提取到了，也不代表正确。**
+
+AI的潜在价值不仅是自动填写已有字段，还包括主动发现遗漏、识别语义冲突和提出新的属性治理要求。
+
+不过，56%的证据增长属于本次参考集补查过程的结果，还不能直接归因于AI相对于传统系统的性能提升。
+
+### 发现3：商品属性本身需要动态演进
+
+本次研究从36项规范属性扩展到42项。
+
+| 新增属性 | 解决的问题 |
+|---|---|
+| Net Content | 建立净含量统一上位概念 |
+| Net Count | 区分按件计量的商品 |
+| Caffeine Claim | 区分咖啡因声明与定量含量 |
+| Lactose Claim | 区分无乳糖声明与乳糖含量 |
+| Fat Claim | 区分脂肪声明与脂肪含量 |
+| Dietary Claim | 管理清真、纯素、无麸质等声明 |
+
+这六项不是简单增加六个数据库字段，而是完善了商品知识的表达结构。
+
+例如，一件商品声明无糖，不能因此把总糖字段填写为0；声明奶油风味，也不能因此认定实际含有奶油。
+
+这些属性属于不同性质的知识，必须分别治理。
+
+此外，在42项规范属性复核中，GPT对26项提出了修改建议。这不代表26项全部错误，但说明即使已经建立规范属性表，定义、计量单位、适用范围和属性关系仍然需要治理。
+
+### 发现4：品牌这样的基础属性也不能完全信任现有知识图谱
+
+<box border radius="lg" padding={3} gap={3}>
+  <grid columns={2}>
+    <grid-item>
+      <caption>品牌存在性判断一致</caption>
+      <title size="2xl">83.75%</title>
+      <caption>67/80件商品</caption>
+    </grid-item>
+    <grid-item>
+      <caption>品牌存在性判断分歧</caption>
+      <title size="2xl">16.25%</title>
+      <caption>13/80件商品</caption>
+    </grid-item>
+  </grid>
+  <divider/>
+  {#each [{label:"双方均识别到品牌",n:62},{label:"仅知识图谱识别到",n:8},{label:"仅GPT识别到",n:5},{label:"双方均未识别到",n:5}] as item}
+    <row align="center">
+      <box width="136px"><text size="sm">{item.label}</text></box>
+      <box flex={1}><box height={15} radius="sm" background="#829cb5" width={`${item.n/80*100}%`}/></box>
+      <text weight="medium">{item.n}</text>
+    </row>
+  {/each}
+</box>
+
+品牌是商品主数据中最基础的属性之一，但仍然出现品牌名称截断、母品牌与子品牌混淆、普通单词被识别成品牌等问题。
+
+而且，双方都识别到品牌的62件商品，也不意味着品牌名称完全一致。
+
+这说明：**已有商品知识图谱可以作为知识来源，但不能直接作为商品事实真值。**
+
+### 发现5：商品分类政策本身也是知识治理的一部分
+
+150件保留集审核中，22件边界商品需要进一步裁决。
+
+负责人最终确认20件纳入、2件排除，保留集精确率达到98.67%。
+
+但这个过程中更重要的发现是，配方奶粉、功能性饮料、食用油、植物脂奶油、糖等商品的分类，并不完全是技术问题，而是业务范围与产品本质定义的问题。
+
+AI需要能够识别这些边界，并在证据不足或者政策不明确时提交裁决，而不是强行生成确定答案。
+
+98.67%是负责人最终政策口径下的筛选结果，不是AI独立分类准确率；调整后的政策还需要一致地应用于其他样本。
+
+## 二、对智能PIM/PXM体系的启发
+
+我认为，经过这次实验，可以进一步明确传统商品信息管理和智能商品信息管理的本质区别。
+
+<box border radius="lg" padding={3} gap={3}>
+  <title size="md">传统PIM：以预定义属性为中心</title>
+  <svg viewBox="0 0 340 176" width="100%">
+    {#each [{y:4,t:"人工定义商品分类与属性模板"},{y:48,t:"人工录入或规则抽取商品信息"},{y:92,t:"字段校验与信息补全"},{y:136,t:"向不同渠道分发商品信息"}] as item,i}
+      <rect x="36" y={item.y} width="268" height="32" rx="5" fill="#94a3b8" fillOpacity=".12" stroke="#94a3b8"/>
+      <text x="170" y={item.y+20} fontSize="12" textAnchor="middle" fill="currentColor">{item.t}</text>
+      {#if i<3}<path d={`M170 ${item.y+32} v10 m-3 -4 l3 4 3 -4`} fill="none" stroke="#94a3b8"/>{/if}
+    {/each}
+  </svg>
+  <divider/>
+  <title size="md">智能PIM：以商品知识演进为中心</title>
+  <svg viewBox="0 0 340 328" width="100%">
+    {#each [{y:4,t:"多来源商品原始信息"},{y:56,t:"AI发现候选属性及原文证据"},{y:108,t:"语义判断与现有知识匹配"},{y:160,t:"复用 / 新增 / 细分 / 拒绝 / 待确认"},{y:212,t:"证据验证、专家复核与版本治理"},{y:274,t:"持续演进的商品属性知识库"}] as item,i}
+      <rect x="8" y={item.y} width="270" height="37" rx="5" fill={i===5?"#438779":"#638bb7"} fillOpacity={i===5?.17:.09} stroke={i===5?"#438779":"#638bb7"}/>
+      <text x="143" y={item.y+23} fontSize="12" fontWeight={i===5?"600":"400"} textAnchor="middle" fill="currentColor">{item.t}</text>
+      {#if i<5}<path d={`M143 ${item.y+37} V${i===4?272:item.y+50} m-4 -5 l4 5 4 -5`} fill="none" stroke="#638bb7"/>{/if}
+    {/each}
+    <path d="M278 293 H320 V74 H280 m5 -4 l-5 4 5 4" stroke="#438779" strokeWidth="1.5" strokeDasharray="4 3" fill="none"/>
+    <text transform="translate(309 184) rotate(-90)" textAnchor="middle" fontSize="11" fill="#438779">知识反馈与持续演进</text>
+  </svg>
+</box>
+
+传统PIM解决的是：**如何管理已经定义好的商品信息。**
+
+智能PIM进一步要解决的是：**应该管理哪些商品信息，这些信息是什么意思，如何证明它们成立，以及知识结构如何持续演进。**
+
+后者才是值得重点研究的方向。
+
+## 三、实验到底证明了什么？
+
+| 研究命题 | 当前结论 |
+|---|---|
+| 现有商品属性存在大量语义错误 | 已获得实证支持 |
+| 固定规则存在属性发现遗漏 | 已获得实证支持 |
+| 商品属性体系需要动态扩展 | 已获得案例支持 |
+| AI能够辅助发现和纠正属性问题 | 已获得可行性证据 |
+| 属性证据需要独立治理机制 | 已获得实证支持 |
+| AI能够自主完成可靠的属性治理 | 尚未充分证明 |
+| AI优于传统规则及人工处理 | 尚缺正式对照结果 |
+| AI能够显著降低企业商品治理成本 | 尚缺工时及成本测量 |
+| 属性知识改善推荐、搜索及GEO | 尚待下游实验验证 |
+
+## 四、这项研究的商业价值在哪里？
+
+我认为可以分为三个价值层次。
+
+<row align="start" gap={3}>
+  <box background="surface-secondary" radius="md" size="44px" align="center" justify="center"><icon name="file-input" size="xl"/></box>
+  <box flex={1} gap={1}>
+    **第一层：商品信息生产自动化**
+    
+    自动抽取、补全、标准化商品属性，减少人工录入工作。这是目前市场上比较常见的AI PIM能力。
+  </box>
+</row>
+<divider/>
+<row align="start" gap={3}>
+  <box background="surface-secondary" radius="md" size="44px" align="center" justify="center"><icon name="shield-check" size="xl"/></box>
+  <box flex={1} gap={1}>
+    **第二层：商品知识质量治理**
+    
+    识别错误属性、数据冲突、计量口径错误、属性遗漏及不合理的分类。这次实验已经揭示了大量真实需求。
+  </box>
+</row>
+<divider/>
+<row align="start" gap={3}>
+  <box background="surface-secondary" radius="md" size="44px" align="center" justify="center"><icon name="network" size="xl"/></box>
+  <box flex={1} gap={1}>
+    **第三层：商品知识体系自主演进**
+    
+    随着新商品、新品类、新消费需求及新渠道出现，系统能够主动发现需要新增、修改和细分的属性，并通过治理机制更新知识体系。
+    
+    这是最值得深入研究的差异化能力。
+  </box>
+</row>
+
+## 五、我对这次研究的总体评价
+
+这次实验值得做，而且比单纯开展一次大模型商品属性抽取准确率测试更有价值。
+
+因为它把研究对象从一个NLP任务，提升到了一个企业级商品知识治理问题。
+
+但是，目前最有说服力的实证结论仍然是**问题的存在性、严重程度及治理机制的可行性**，而非完整智能系统的性能优越性。
+
+我会将E01的核心研究命题最终概括为：
+
+> 商品属性不应当被视为一套静态、预定义的数据库字段，而应当被视为一套能够从商品原始信息中持续发现、验证、治理和演进的知识体系。
+
+**传统PIM管理商品信息，下一代智能PIM应该管理商品知识。**
+
+这就是我认为E01研究真正具有战略价值的地方。

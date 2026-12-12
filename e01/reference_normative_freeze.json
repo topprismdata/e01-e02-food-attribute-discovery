@@ -1,0 +1,7 @@
+{
+ "annotator": "executor-draft-v1",
+ "expert_review": "PENDING",
+ "sha256": "6cb17483ba5a6808e8e2e26d571e04a985a4e2ad2ee5d8676796939a8eb1b30d",
+ "entries": 42,
+ "note": "v2 per GPT E01-GPT-REVIEW-003 required corrections; B11b expert review pending; sha binds current REF-N file"
+}

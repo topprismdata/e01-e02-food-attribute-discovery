@@ -1,0 +1,252 @@
+{
+ "1224419722.VN": {
+  "state": "EXCLUDE",
+  "reason": "标题混杂床上用品及猫粮，均不属目标食品",
+  "evidence_span": "Thức Ăn Cho Mèo 1.8Kg"
+ },
+ "3538932329.SG": {
+  "state": "EXCLUDE",
+  "reason": "咖啡机不锈钢过滤篮配件",
+  "evidence_span": "Pressurized Filter Basket"
+ },
+ "303760630.SG": {
+  "state": "EXCLUDE",
+  "reason": "肉类肝酱制品不属于目标五类食品",
+  "evidence_span": "Country Pate With Espelette Pepper"
+ },
+ "3531974963.SG": {
+  "state": "EXCLUDE",
+  "reason": "美甲凝胶指甲油化妆品",
+  "evidence_span": "Gel Nail Polish French Nail Manicure"
+ },
+ "1947195475.SG": {
+  "state": "EXCLUDE",
+  "reason": "玻璃醒酒器及酒具",
+  "evidence_span": "Wine Decanter Home Small Liquor Glass"
+ },
+ "163059504.SG": {
+  "state": "EXCLUDE",
+  "reason": "户外运动便携腰包",
+  "evidence_span": "Waist Bag belt outdoor"
+ },
+ "5116637161.PH": {
+  "state": "EXCLUDE",
+  "reason": "女性复合维生素片营养补充剂",
+  "evidence_span": "120 multivitamin VC tablets for women"
+ },
+ "5025361349.PH": {
+  "state": "EXCLUDE",
+  "reason": "可折叠购物袋用品",
+  "evidence_span": "Folding shopping bags"
+ },
+ "2040727386.PH": {
+  "state": "EXCLUDE",
+  "reason": "明确为含酒精的滋补酒饮料",
+  "evidence_span": "Alcoholic Drink Mixed with Fruit Juice"
+ },
+ "394084211.PH": {
+  "state": "EXCLUDE",
+  "reason": "陶制茶壶及功夫茶具",
+  "evidence_span": "Mandy Teapot Clay Pots Tea Cooker"
+ },
+ "3134129129.VN": {
+  "state": "EXCLUDE",
+  "reason": "针对骨关节问题的胶囊类产品",
+  "evidence_span": "formulation_supplement=[Capsules]"
+ },
+ "3189197287.VN": {
+  "state": "EXCLUDE",
+  "reason": "哑铃转壶铃的健身器材配件",
+  "evidence_span": "Kettlebell Handle Convert Dumbbells"
+ },
+ "7363640920.ID": {
+  "state": "EXCLUDE",
+  "reason": "足部排毒贴护理用品",
+  "evidence_span": "Koyo Kaki Detox"
+ },
+ "4091265742.PH": {
+  "state": "EXCLUDE",
+  "reason": "胶原蛋白及生物素营养补充剂",
+  "evidence_span": "Biotin supplement 60 count"
+ },
+ "5191129084.PH": {
+  "state": "EXCLUDE",
+  "reason": "片剂型非普通食品产品",
+  "evidence_span": "Kremil-S (R) Box of 100 Tablets"
+ },
+ "4421730002.MY": {
+  "state": "EXCLUDE",
+  "reason": "水蛭油类产品不属于目标食品",
+  "evidence_span": "GRIIN MOUNTEN LEECH OIL"
+ },
+ "3499997151.SG": {
+  "state": "EXCLUDE",
+  "reason": "法国葡萄酒精选组合",
+  "evidence_span": "brand=[Pop Up Wine]"
+ },
+ "4079294208.PH": {
+  "state": "EXCLUDE",
+  "reason": "减重乳清蛋白粉及肌酸补充剂",
+  "evidence_span": "Whey Protein Powder Lean Muscle Creatine"
+ },
+ "3232435210.PH": {
+  "state": "EXCLUDE",
+  "reason": "明确为猫用兽医配方宠物食品",
+  "evidence_span": "Hepatic Feline Cat Food Dry 2kg"
+ },
+ "1124300323.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为柠檬冰茶冲调饮品",
+  "evidence_span": "Glorious Blend ICED TEA LEMON (360g)"
+ },
+ "2869937310.SG": {
+  "state": "EXCLUDE",
+  "reason": "带水龙头的大容量饮料容器",
+  "evidence_span": "3.5L Cold Kettle With Faucet"
+ },
+ "7582472263.ID": {
+  "state": "EXCLUDE",
+  "reason": "针对登革热及伤寒的草本保健制剂",
+  "evidence_span": "HERBAL DBD DAN TYPHUS"
+ },
+ "2676291532.SG": {
+  "state": "EXCLUDE",
+  "reason": "小动物专用乳酸菌营养补充剂",
+  "evidence_span": "Supplement for Small Animals 20g"
+ },
+ "2114421664.MY": {
+  "state": "EXCLUDE",
+  "reason": "儿童户外戏水玩具",
+  "evidence_span": "Portable Mini Water Pistols Outdoor"
+ },
+ "297628124.PH": {
+  "state": "EXCLUDE",
+  "reason": "陶瓷情侣茶杯及茶壶套装",
+  "evidence_span": "tea cup teapot porcelain"
+ },
+ "4705348898.MY": {
+  "state": "UNCERTAIN",
+  "reason": "美容胶原蛋白饮品与营养补充剂边界存疑",
+  "evidence_span": "ingredient=[Collagen]"
+ },
+ "3205888749.VN": {
+  "state": "EXCLUDE",
+  "reason": "明确为促进增重的丸剂产品",
+  "evidence_span": "Weight Gain Pills (Box of 100 Pills)"
+ },
+ "2860239879.SG": {
+  "state": "EXCLUDE",
+  "reason": "鹿胎盘片营养补充剂",
+  "evidence_span": "Deer Placenta Tablets (60s)"
+ },
+ "5221921060.PH": {
+  "state": "EXCLUDE",
+  "reason": "明确为生物素胶原蛋白膳食补充剂",
+  "evidence_span": "Dietary Supplement 60 Capsules"
+ },
+ "2031592154.VN": {
+  "state": "EXCLUDE",
+  "reason": "仿古陶瓷茶具套装",
+  "evidence_span": "Bộ ấm trà Bát Tràng"
+ },
+ "4704873114.MY": {
+  "state": "EXCLUDE",
+  "reason": "男性滋补及健身营养补充剂",
+  "evidence_span": "男性补充氨基酸荷尔蒙锌镁补剂"
+ },
+ "2289641763.SG": {
+  "state": "EXCLUDE",
+  "reason": "黄铜酒架及装饰用品",
+  "evidence_span": "Brass Wine Rack Decoration"
+ },
+ "3536447479.SG": {
+  "state": "EXCLUDE",
+  "reason": "陶瓷盖碗及茶壶茶具",
+  "evidence_span": "Ceramic Tea Set with Gaiwan and Teapot"
+ },
+ "2494735760.VN": {
+  "state": "EXCLUDE",
+  "reason": "风水吉祥物造型酒类产品",
+  "evidence_span": "Rượu phong thủy hình linh vật"
+ },
+ "1277003993.VN": {
+  "state": "EXCLUDE",
+  "reason": "咖啡豆研磨机设备",
+  "evidence_span": "Hạt Cà Phê Máy Xay"
+ },
+ "5217924406.PH": {
+  "state": "EXCLUDE",
+  "reason": "含谷胱甘肽的美白护肤乳液",
+  "evidence_span": "Skin Brightening Lotion 300ml"
+ },
+ "4261332012.PH": {
+  "state": "UNCERTAIN",
+  "reason": "混合代餐美容饮品及咖啡选项，归属不明",
+  "evidence_span": "Meal Replacement Drink/Beauty Burst"
+ },
+ "7748030186.ID": {
+  "state": "EXCLUDE",
+  "reason": "明确为成年犬专用宠物食品",
+  "evidence_span": "Dog Food Makanan Anjing"
+ },
+ "5188111065.PH": {
+  "state": "UNCERTAIN",
+  "reason": "婴幼儿酸奶果泥辅食与目标乳制品边界待定",
+  "evidence_span": "Greek yogurt fruit paste"
+ },
+ "466744639.VN": {
+  "state": "EXCLUDE",
+  "reason": "双温区葡萄酒冷藏柜设备",
+  "evidence_span": "Wine Fridge With Glass Door"
+ },
+ "2235317637.VN": {
+  "state": "EXCLUDE",
+  "reason": "减重用途胶囊类保健产品",
+  "evidence_span": "Kẹo Bưởi giảm cân"
+ },
+ "7363822121.ID": {
+  "state": "EXCLUDE",
+  "reason": "针对高血压的草本提取物胶囊",
+  "evidence_span": "60 Kapsul Ekstrak Mengkudu"
+ },
+ "5171022166.PH": {
+  "state": "EXCLUDE",
+  "reason": "爬行动物饲养环境装饰用品",
+  "evidence_span": "Simulation Stone for Reptiles"
+ },
+ "4759658359.ID": {
+  "state": "EXCLUDE",
+  "reason": "女士户外保暖鞋靴",
+  "evidence_span": "SLIP ON Shoes Boots Salju"
+ },
+ "316970087.SG": {
+  "state": "EXCLUDE",
+  "reason": "电动真空保鲜包装设备",
+  "evidence_span": "Vacuum Machine Fresh Storage"
+ },
+ "2054191192.SG": {
+  "state": "EXCLUDE",
+  "reason": "羊奶金枪鱼配方猫用湿粮",
+  "evidence_span": "Tuna Canned Wet Cat Food"
+ },
+ "7877644729.ID": {
+  "state": "EXCLUDE",
+  "reason": "明确为减重瘦身产品",
+  "evidence_span": "PELANGSING BADAN"
+ },
+ "2012752673.VN": {
+  "state": "EXCLUDE",
+  "reason": "明确为进口法国白兰地酒",
+  "evidence_span": "Brandy XO Nhập Khẩu Pháp"
+ },
+ "6754478412.ID": {
+  "state": "EXCLUDE",
+  "reason": "药用糖浆产品而非普通饮料",
+  "evidence_span": "LAXADINE SIRUP 110ML"
+ },
+ "2531165234.SG": {
+  "state": "EXCLUDE",
+  "reason": "湿疹及皮炎用外用乳膏",
+  "evidence_span": "DermAid Cream 0.5% 15g"
+ }
+}

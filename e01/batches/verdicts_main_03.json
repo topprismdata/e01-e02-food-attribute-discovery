@@ -1,0 +1,252 @@
+{
+ "3936964764.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为芒果味酸奶饮料",
+  "evidence_span": "Mill Yoghurt Drink Mango 180Ml"
+ },
+ "3005506225.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为即食玉米谷物早餐食品",
+  "evidence_span": "Instant Corn Chips Instant Cereal"
+ },
+ "815602257.TH": {
+  "state": "INCLUDE",
+  "reason": "伯爵袋泡茶属于饮料冲泡产品",
+  "evidence_span": "ชาเอิร์ลเกรย์ 25 ซอง"
+ },
+ "1500006362.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为云南红茶冲泡产品",
+  "evidence_span": "Loại Hồng Trà Hoang Dã"
+ },
+ "3343076129.PH": {
+  "state": "INCLUDE",
+  "reason": "猪肉烧卖属于加工面点主食",
+  "evidence_span": "Dimsum Delights Pork Siomai"
+ },
+ "2783000544.MY": {
+  "state": "INCLUDE",
+  "reason": "鱿鱼脆片属于加工休闲食品",
+  "evidence_span": "KEROPOK SOTONG 500GM"
+ },
+ "889680890.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为袋装咖啡冲泡产品",
+  "evidence_span": "Cà phê Thượng hạng túi giấy"
+ },
+ "2956069161.VN": {
+  "state": "INCLUDE",
+  "reason": "苹果醋和石榴醋属于调味食品",
+  "evidence_span": "Organic Vinegar with the Mother"
+ },
+ "2856561931.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为三合一泰式速溶茶粉",
+  "evidence_span": "3 in 1 Instant Thai Tea Powder 500g"
+ },
+ "8135876818.ID": {
+  "state": "UNCERTAIN",
+  "reason": "食用砂糖是否纳入目标调味品边界待定",
+  "evidence_span": "gula pasir rose brand/gula putih"
+ },
+ "5053065387.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为水果味糖果休闲食品",
+  "evidence_span": "glucose mints fruit candy"
+ },
+ "3118909343.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为蜜桃蜂蜜绿茶饮料",
+  "evidence_span": "Trà xanh mật ong LOF Manuka hương đào"
+ },
+ "7603786225.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为酸奶饮料",
+  "evidence_span": "Cimory Yogurt Drink 200 ml"
+ },
+ "3000587839.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为多种面条主食组合",
+  "evidence_span": "Pan Mee / Kolo Mee (8 packs)"
+ },
+ "3285241017.PH": {
+  "state": "INCLUDE",
+  "reason": "菠萝果酱属于涂抹类调味食品",
+  "evidence_span": "Pineapple Jam"
+ },
+ "3363768019.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为巴斯马蒂大米主食",
+  "evidence_span": "BASMATI(No Mixed Grain) RICE 250g"
+ },
+ "1359372890.VN": {
+  "state": "UNCERTAIN",
+  "reason": "发酵鱼制品属于调味品还是鱼肉菜肴待定",
+  "evidence_span": "Mắm Cá Mè Vinh Châu Đốc"
+ },
+ "3171418338.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为百香果酸奶味蛋糕",
+  "evidence_span": "Passion Fruit Yogurt Egg Cake Box 120g"
+ },
+ "4277542027.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为方便面主食",
+  "evidence_span": "VIT’S INSTANT NOODLE"
+ },
+ "356292028.SG": {
+  "state": "INCLUDE",
+  "reason": "黑米属于粮食主食类",
+  "evidence_span": "Black Rice 黑米 500g"
+ },
+ "301130921.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为墨西哥辣椒蘸酱",
+  "evidence_span": "RedMart Deli Jalapeno Dip 180G"
+ },
+ "8744642521.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为多口味瓶装茶饮料",
+  "evidence_span": "Frestea 350 ml lemon flavor"
+ },
+ "3755102071.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为榴莲味蛋糕零食",
+  "evidence_span": "Fudgee Barr Cake Durian 39g x 10pcs"
+ },
+ "5856928236.TH": {
+  "state": "INCLUDE",
+  "reason": "黑芝麻紫米糕属于加工休闲糕点",
+  "evidence_span": "ขนมเค้กข้าวงาดำมัลเบอรี่"
+ },
+ "5134930879.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为巧克力及威化饼干零食",
+  "evidence_span": "chocolate purple candy wafer bald cookies"
+ },
+ "3068830184.SG": {
+  "state": "UNCERTAIN",
+  "reason": "配方奶粉与普通乳制品边界待定",
+  "evidence_span": "Meiji Step Formula Milk 800g"
+ },
+ "102962894.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为韩式传统豆酱调味品",
+  "evidence_span": "Tương Đậu Truyền Thống Hàn Quốc 500g"
+ },
+ "3185644326.SG": {
+  "state": "INCLUDE",
+  "reason": "豆类面粉属于加工主食制品",
+  "evidence_span": "Alagappas Gram Dhall Flour 500g"
+ },
+ "3028465186.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为婴幼儿膨化休闲食品",
+  "evidence_span": "Baby Real Puffing Snacks x 2 pack"
+ },
+ "7845454621.ID": {
+  "state": "UNCERTAIN",
+  "reason": "仅有品牌和包装重量无法确定具体商品",
+  "evidence_span": "INDOMILK POUCH 545 GRM"
+ },
+ "301102837.SG": {
+  "state": "EXCLUDE",
+  "reason": "去皮鲜蒜属于生鲜蔬菜而非目标成品",
+  "evidence_span": "Peeled Garlic 200G"
+ },
+ "7955488908.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为切达奶酪制品",
+  "evidence_span": "MEG Cheddar Cream Keju 1 Kg"
+ },
+ "1407471681.VN": {
+  "state": "INCLUDE",
+  "reason": "奶茶及水果风味袋装冰品属于零食",
+  "evidence_span": "Kem túi vị trà sữa trân châu"
+ },
+ "758166203.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为速溶咖啡冲泡产品",
+  "evidence_span": "UCC117 กาแฟ ญี่ปุ่น ยูซีซี Instant Coffee"
+ },
+ "2856350166.SG": {
+  "state": "INCLUDE",
+  "reason": "珍珠奶茶味冰淇淋属于休闲甜品",
+  "evidence_span": "Bubble Milk Tea Ice Cream 473ml Pint"
+ },
+ "2594197672.SG": {
+  "state": "INCLUDE",
+  "reason": "酸奶涂层浆果谷物棒属于休闲食品",
+  "evidence_span": "Forest Berries Muesli Bar In Yogurt Glaze"
+ },
+ "1310838400.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为泰国大米主食",
+  "evidence_span": "SongHe Thai New Crop Rice 5kg"
+ },
+ "806648002.VN": {
+  "state": "INCLUDE",
+  "reason": "洛神花茶属于非酒精饮料冲泡产品",
+  "evidence_span": "Trà Hibiscus Đỏ 300g"
+ },
+ "3713849630.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为面向老年人的谷物主食",
+  "evidence_span": "MULTI-PROTEIN SENIOR ENERGY RICE 900G"
+ },
+ "5308694464.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为披萨风味夹心鱼肉零食",
+  "evidence_span": "Pizza Flavour Fish Snack With Cheese"
+ },
+ "632092608.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为墨西哥风味辣椒调味酱",
+  "evidence_span": "Mexican Spicy Hot Sauce (180ml)"
+ },
+ "2843369226.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为三合一巧克力冲调饮品",
+  "evidence_span": "Milo 3in1 Chocolate Powder"
+ },
+ "3416125840.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为瓶装奶茶饮料",
+  "evidence_span": "KIRIN Milk tea ชานมคิรินขวดยักษ์"
+ },
+ "2931132815.SG": {
+  "state": "UNCERTAIN",
+  "reason": "速食汤料属于调味品还是独立汤品待定",
+  "evidence_span": "KNORR HOT AND SOUR SOUP MIX"
+ },
+ "4503436139.TH": {
+  "state": "INCLUDE",
+  "reason": "猪肉馅蒸包属于加工面点主食",
+  "evidence_span": "Minced Pork Stuffed Steamed Buns"
+ },
+ "1932318341.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为烧烤玉米辣味调味粉",
+  "evidence_span": "Bumbu Tabur Rasa Balado Mix Jagung Bakar"
+ },
+ "588658142.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为五香腌制调味汁",
+  "evidence_span": "Lee Kum Kee Selected Five Spices Marinade"
+ },
+ "3089544035.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为多口味冷冻华夫饼",
+  "evidence_span": "Cowhead Belgian Waffles"
+ },
+ "8021022787.ID": {
+  "state": "UNCERTAIN",
+  "reason": "儿童营养配方粉与普通乳制品边界存疑",
+  "evidence_span": "SUSU PEDIASURE 850gr RASA VANILA"
+ },
+ "3980869772.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为奶酪风味膨化休闲食品",
+  "evidence_span": "Cheetos Crunchy Cheese 8oz"
+ }
+}

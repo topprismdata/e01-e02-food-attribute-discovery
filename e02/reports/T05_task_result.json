@@ -1,0 +1,58 @@
+{
+ "task_id": "T05",
+ "gate_result": "PASS",
+ "task_status": "TESTED",
+ "reviewer": null,
+ "test_log": "python3 -m unittest discover -s e02/tests -> Ran 59 tests OK (after final-review fix pass)",
+ "artifact_hashes": {
+  "e02/src/ingest.py": "f0df9407e9250886f76f87c155fc33f3e8eb113645cfafcc7b4d0bfc546b0563",
+  "e02/src/contract_validator.py": "5d31cf7dfe61e4133de98f17a102a674b8af18c43fc40c3f36a297d548930a4a",
+  "e02/contracts/fact_schema.json": "77435ecb32d2bf63558dead909ff912e0e696d202a47dfe0dd690f929d7308a5",
+  "e02/tests/test_ingest_snapshot.py": "28c1609250a08e30c60d5ef79df3976bf0d88f6b47e83ceb8ef6a848eaa1bb43",
+  "e02/tests/test_subject_graph.py": "9a691b8da9978496e4a8130127baa80089c0a5f85d7010c81d2ccfbcc723becc",
+  "e02/tests/test_total_units.py": "68c4cdcc8295c7bf278938d1e2a2461b7c12e28b1021be46dcd48003ec3bb28d",
+  "e02/tests/test_ingest_verify.py": "7fb838d85dea35ec4ccca47f035119fe6a2b81ee4118503ba644adbdf279e8a8",
+  "e02/reports/snapshot_cohort80/snapshot_manifest.json": "83fdaa775742317719f5f8e8ae0781ee6eb385cf63433391adc179d8490e939a"
+ },
+ "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827",
+ "counts": {
+  "evidence": 351,
+  "products": 80,
+  "source_records": 240,
+  "subjects": 80
+ },
+ "field_inventory": [
+  "product_id",
+  "product_name",
+  "highlight",
+  "description",
+  "specifications",
+  "images",
+  "description_images"
+ ],
+ "field_policy": {
+  "excluded_source_columns": [
+   "highlight",
+   "images",
+   "description_images"
+  ],
+  "included_source_columns": [
+   "product_name",
+   "description",
+   "specifications"
+  ],
+  "note": "excluded columns retained in inventory only; not imported as source_records (media/highlight fields outside T04 source_field enum)"
+ },
+ "verify_mismatches": 0,
+ "graph_errors": [],
+ "e01_sha256sums_verified": 30,
+ "blockers": [
+  "spec freeze HOLD until review+authorization per GPT-012",
+  "WP08 REF-N expert + owner signoff remain external"
+ ],
+ "observations": [
+  "KT07/KT08/KT10 partial coverage only",
+  "candidate subjects isolated from base snapshot (TC05-12)",
+  "final review fix pass: quantity validity + cycle guard fixed RED->GREEN; 6 minors deferred in SDD ledger"
+ ]
+}

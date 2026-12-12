@@ -1,0 +1,23 @@
+product_id,gpt_recommend,essence,flag,reason,owner_decision,owner_note
+8699336984.ID,INCLUDE,DIRECT_FOOD,FORMULA_MILK,原文“Formula lanjutan untuk usia 6-12 Bulan”明确为6至12月龄婴儿食用的后续配方奶粉成品。,INCLUDE,Owner decision A essence policy 2026-12-12
+3723382031.PH,INCLUDE,DIRECT_FOOD,FORMULA_MILK,原文“NIDO® ADVANCED PROTECTUS® 5+ is a powdered milk”明确为儿童食用配方奶粉，营养功效宣传不改变其食品本质。,INCLUDE,Owner decision A essence policy 2026-12-12
+2917332103.TH,INCLUDE,DIRECT_FOOD,OIL,原文“น้ำมันประกอบอาหาร”明确表示烹调用油，商品为1.8升包装花生油成品，符合食用油纳入政策。,INCLUDE,Owner decision A essence policy 2026-12-12
+3341264816.MY,INCLUDE,DIRECT_FOOD,FORMULA_MILK,原文“Susu BIOLAC susu awal bayi”明确定位为婴儿初期奶类食品，增重及促进食欲宣传不足以单独改变其食品分类。,INCLUDE,Owner decision A essence policy 2026-12-12
+7532702872.ID,EXCLUDE,SUPPLEMENT,OTHER,标题以“pembersih paru paru”“Meringankan Sesak Nafas”等清肺及缓解呼吸困难功效为主要销售定位，超出普通羊奶食品定位。,EXCLUDE,Owner decision A essence policy 2026-12-12
+8361984199.ID,UNCERTAIN,UNCLEAR,OIL,虽然标题明确标示“EXTRA VIRGIN OLIVE OIL”，但描述同时强调“Mematikan Kutu Kepala”等外用功效及多项治疗性宣传，未明确食品用途。,INCLUDE,Owner decision A essence policy 2026-12-12
+2972170789.MY,UNCERTAIN,UNCLEAR,OTHER,标题同时出现“Tomato Sauce Squeeze Bottle”和“Tomato Sauce Pasta Sauce”，缺少规格及描述，无法确定实际销售主体为番茄酱还是挤压容器。,INCLUDE,Owner decision A essence policy 2026-12-12
+2437081099.SG,INCLUDE,DIRECT_FOOD,FORMULA_MILK,原文“NAN SUPREME Stage 2 Infant Formula is a premium follow-on formula”明确为婴儿后续配方奶粉成品。,INCLUDE,Owner decision A essence policy 2026-12-12
+1405296301.VN,UNCERTAIN,UNCLEAR,OTHER,标题“trà/bột lá chanh”同时涉及柠檬叶茶及叶粉，描述又强调“sỉ và lẻ sll nguyên liệu”即原料批零销售，无法确定为冲泡茶成品还是加工原料。,INCLUDE,Owner decision A essence policy 2026-12-12
+4111136849.MY,INCLUDE,DIRECT_FOOD,FORMULA_MILK,标题“Aptamil Kid Step 4 1.2kg”及规格“Milk_Formula_Form=[Powder]”明确支持儿童配方奶粉成品定位。,INCLUDE,Owner decision A essence policy 2026-12-12
+1908167530.VN,EXCLUDE,INGREDIENT_RAW,OTHER,标题“Kem béo thực vật ICEHOT hộp 454gr”标示植物脂奶油类加工配料，未提供其作为直接食用食品或饮料成品的证据。,INCLUDE,Owner decision A essence policy 2026-12-12
+3679527998.PH,INCLUDE,DIRECT_FOOD,FORMULA_MILK,标题“Lactum for 6-12 Months Old 700g Infant Formula”明确为婴儿配方奶粉，描述中的Milk Supplement Powder未改变其婴儿配方食品定位。,INCLUDE,Owner decision A essence policy 2026-12-12
+4730790127.MY,INCLUDE,DIRECT_FOOD,OTHER,"原文“This premium instant coffee mix combines a rich, bold coffee taste with Maca”明确为冲泡饮用的速溶咖啡成品，添加玛咖及功能宣传不足以单独认定为补充剂。",INCLUDE,Owner decision A essence policy 2026-12-12
+3763356119.MY,INCLUDE,DIRECT_FOOD,OIL,标题“Country Farm Organic Extra Virgin Olive Oil 250ml”及规格所列多种包装食用植物油明确支持食用油成品定位。,INCLUDE,Owner decision A essence policy 2026-12-12
+4643885832.PH,EXCLUDE,INGREDIENT_RAW,OTHER,标题明确标示“baking materials household sugar powder”及“special decoration for edible biscuits”，商品为烘焙及饼干装饰用糖粉配料。,INCLUDE,Owner decision A essence policy 2026-12-12
+8135876818.ID,EXCLUDE,INGREDIENT_RAW,OTHER,原文“pelengkap di setiap masakan atau minuman”明确说明该晶体糖用于菜肴或饮料调配，属于进一步加工使用的食品配料。,INCLUDE,Owner decision A essence policy 2026-12-12
+1359372890.VN,INCLUDE,DIRECT_FOOD,OTHER,"原文“mắm cá mè vinh được làm thủ công hương vị vừa ăn”明确为经过加工调味的传统发酵鱼制品，“Có thể chưng, chiên”描述可选烹调方式，并非必须进一步加工的生鲜原料。",INCLUDE,Owner decision A essence policy 2026-12-12
+3068830184.SG,INCLUDE,DIRECT_FOOD,FORMULA_MILK,原文“The nutritional support formula of Meiji Step powdered milk”明确为幼儿营养配方奶粉成品，补充营养的用途不改变其配方食品本质。,INCLUDE,Owner decision A essence policy 2026-12-12
+7845454621.ID,INCLUDE,DIRECT_FOOD,OTHER,原文“SUSU KENTAL MANIS INDOMILK 545 POUCH PUTIH FULL CREM”明确为袋装甜炼乳成品，而非仅有品牌名称的未知商品。,INCLUDE,Owner decision A essence policy 2026-12-12
+301102837.SG,EXCLUDE,INGREDIENT_RAW,OTHER,标题“Peeled Garlic 200G”及规格“product_type=[Fresh]”明确为仅经去皮处理的生鲜大蒜烹饪原料。,EXCLUDE,Owner decision A essence policy 2026-12-12
+2931132815.SG,INCLUDE,DIRECT_FOOD,OTHER,原文“Simply dissolve in water and boil”明确为按说明复水煮制即可食用的预制汤品成品，而非通用加工原料。,INCLUDE,Owner decision A essence policy 2026-12-12
+8021022787.ID,INCLUDE,DIRECT_FOOD,FORMULA_MILK,标题“SUSU PEDIASURE 850gr RASA VANILA”及描述“diformulasikan untuk membantu memenuhi kebutuhan nutrisi harian si Kecil”支持儿童营养配方奶类食品定位，未明确将其作为独立保健补充剂销售。,INCLUDE,Owner decision A essence policy 2026-12-12

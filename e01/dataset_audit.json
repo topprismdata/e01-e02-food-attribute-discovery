@@ -1,0 +1,108 @@
+{
+ "head": "d0f15e3eb8eb3c870e404b5582b8c2a58b38b550",
+ "files": {
+  "lazada_autopkg_kg_nodes.csv": {
+   "path": "data/lazada_autopkg_kg_nodes.csv",
+   "sha256": "f8af1ba9dd326cd68fccd4343f6ab310d8eb99fd88dda4138579f4acf32e45cd",
+   "bytes": 43584837,
+   "rows": 133920
+  },
+  "lazada_autopkg_kg_edges.csv": {
+   "path": "data/lazada_autopkg_kg_edges.csv",
+   "sha256": "997ac65b1e049b0e58846c8eb8359927858b9d9bb45bcea8118237870387b812",
+   "bytes": 84145710,
+   "rows": 565728
+  },
+  "lazada_autopkg_product_data_url.csv": {
+   "path": "data/lazada_autopkg_product_data_url.csv",
+   "sha256": "fe0098e89148e2412ecc9e9ca623ccca3ae1fb275e3e7af0d87ae2028a77b360",
+   "bytes": 44092331,
+   "rows": 36927
+  },
+  "lazada_autopkg_product_data_file_path.csv": {
+   "path": "data/lazada_autopkg_product_data_file_path.csv",
+   "sha256": "67301cb78c7f1b3b77855d5c067af84b678f4a620ec2e9d907bd24fce8b1ff40",
+   "bytes": 71320748,
+   "rows": 36927
+  }
+ },
+ "images_classification": {
+  "lazada_autopkg_product_data_url.csv": {
+   "url": 0,
+   "local": 36005,
+   "empty": 922
+  },
+  "lazada_autopkg_product_data_file_path.csv": {
+   "url": 36801,
+   "local": 69,
+   "empty": 57
+  }
+ },
+ "authorization": {
+  "intended_use": "INTERNAL_RESEARCH",
+  "rights_status": "UNVERIFIED",
+  "external_distribution": "BLOCKED",
+  "commercial_use": "BLOCKED"
+ },
+ "nodes": {
+  "total": 133920,
+  "distinct_types": 6174,
+  "top4_rows": 82609,
+  "mid_5_40_rows": 22473,
+  "rest_rows": 28838
+ },
+ "node_110805": {
+  "node_type": "Brand",
+  "node_name": "B.K-motor",
+  "description": "The manufacturer, developer, or creator of a digital audio product or media asset; used to identify the source and origin of sound libraries, samples, or audio content.",
+  "classification": "SEMANTIC_DESCRIPTION_ANOMALY_CONFIRMED",
+  "note": "brand value usage is coherent; anomaly is the shared digital-audio description template on key 16712 propagated to value 110805; systemic pollution not established",
+  "incoming": [
+   {
+    "source": "51151",
+    "source_type": "Product",
+    "source_name": "3530954345.SG",
+    "edge_type": "has_attribute"
+   },
+   {
+    "source": "16712",
+    "source_type": "Attribute Key",
+    "source_name": "Brand",
+    "edge_type": "has_value"
+   }
+  ],
+  "outgoing": []
+ },
+ "edges": {
+  "rows": 565728,
+  "distinct_edges": 565728,
+  "orphan_rows": 0,
+  "type_counts": {
+   "has_key": 217455,
+   "has_attribute": 246995,
+   "of_type": 36715,
+   "has_value": 64563
+  },
+  "isolated_nodes": 2
+ },
+ "products_url": {
+  "rows": 36927,
+  "markets": {
+   "PH": 8984,
+   "SG": 7053,
+   "ID": 8068,
+   "MY": 4370,
+   "VN": 5788,
+   "TH": 2664
+  },
+  "nonempty": {
+   "product_id": 36927,
+   "product_name": 36927,
+   "description": 29626,
+   "description_images": 2760,
+   "images": 36005,
+   "highlight": 11906,
+   "specifications": 21365
+  }
+ }
+}

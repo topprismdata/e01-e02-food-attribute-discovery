@@ -1,0 +1,252 @@
+{
+ "2131740535.MY": {
+  "state": "INCLUDE",
+  "reason": "面包糠属于加工粮食制品",
+  "evidence_span": "Nisshin Soft Panko 200g Japan Bread Crumbs"
+ },
+ "2437081099.SG": {
+  "state": "UNCERTAIN",
+  "reason": "婴儿配方食品与普通乳制品边界待定",
+  "evidence_span": "Premium Follow-on Formula (800g)"
+ },
+ "4150051225.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为混合坚果休闲食品",
+  "evidence_span": "Daily nuts mixed nuts 250g/500g"
+ },
+ "4386242291.PH": {
+  "state": "INCLUDE",
+  "reason": "松饼预拌粉属于加工粮食制品",
+  "evidence_span": "MAYA Original Hotcake Mix"
+ },
+ "815014801.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为核桃杏仁黑豆植物饮料",
+  "evidence_span": "Sữa Óc Chó Hạnh Nhân Đậu Đen"
+ },
+ "3062830036.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为照烧调味酱",
+  "evidence_span": "Hinode Yummy Teriyaki Sauce 400ml"
+ },
+ "5211185468.PH": {
+  "state": "INCLUDE",
+  "reason": "面包糠属于加工粮食制品",
+  "evidence_span": "CJ BREADCRUMBS 450G"
+ },
+ "5266830032.TH": {
+  "state": "INCLUDE",
+  "reason": "皮塔面包属于加工主食",
+  "evidence_span": "MISSION Premium Plain Pita Bread 400g"
+ },
+ "872588802.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为薄荷草本袋泡茶饮品",
+  "evidence_span": "Herbal Teas Organic Spearmint"
+ },
+ "5773551706.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为芒果风味苏打饮料",
+  "evidence_span": "คาลพิส โซดา แมงโก้พาร์เฟ่ต์"
+ },
+ "1405296301.VN": {
+  "state": "UNCERTAIN",
+  "reason": "柠檬叶茶及粉末用途和商品边界不明确",
+  "evidence_span": "trà/bột lá chanh 5 - 30g"
+ },
+ "3517208222.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为烘烤南瓜籽休闲食品",
+  "evidence_span": "Roasted Unsalted Snack"
+ },
+ "2261218635.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为袋装番茄调味酱",
+  "evidence_span": "Guannong Xinjiang Tomato Sauce"
+ },
+ "3536478457.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为多口味月饼组合",
+  "evidence_span": "Eng Bee Tin Mooncake 4-in-1 Supreme"
+ },
+ "3032915032.MY": {
+  "state": "INCLUDE",
+  "reason": "水晶虾饺属于加工面点主食",
+  "evidence_span": "新达记 水晶蝦餃 8pcs 200g±"
+ },
+ "3103113231.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为谷物早餐食品",
+  "evidence_span": "Kelloggs Just Right Cereal 460g"
+ },
+ "4360111825.MY": {
+  "state": "INCLUDE",
+  "reason": "面包糠属于加工粮食制品",
+  "evidence_span": "Pak Long Breadcrumbs 180g"
+ },
+ "4111136849.MY": {
+  "state": "UNCERTAIN",
+  "reason": "儿童配方奶粉与普通乳制品边界待定",
+  "evidence_span": "Aptamil Kid Step 4 1.2kg"
+ },
+ "4613354749.MY": {
+  "state": "INCLUDE",
+  "reason": "甘草橄榄蜜饯属于加工休闲食品",
+  "evidence_span": "甘草橄榄蜜饯果脯"
+ },
+ "893488107.TH": {
+  "state": "INCLUDE",
+  "reason": "榛子巧克力夹心威化属于休闲食品",
+  "evidence_span": "เวเฟอร์ไส้เฮเซลนัตครีมช็อกโกแลต"
+ },
+ "268546700.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为黑豆红豆混合冲泡茶饮产品",
+  "evidence_span": "Trà Đậu Đen xanh lồng Đậu đỏ Mix 1kg"
+ },
+ "2779101404.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为即冲豆浆粉饮品",
+  "evidence_span": "Soybean Breakfast Instant Drink"
+ },
+ "3536486425.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为盒装月饼休闲食品",
+  "evidence_span": "Eng Bee Tin Mooncake 2-in-1"
+ },
+ "1883372465.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为蚝油调味品",
+  "evidence_span": "Lee Kum Kee Panda Brand Oyster Sauce"
+ },
+ "1908167530.VN": {
+  "state": "UNCERTAIN",
+  "reason": "植物奶油不一定属于目标乳制品或饮料",
+  "evidence_span": "Kem béo thực vật ICEHOT hộp 454gr"
+ },
+ "3679527998.PH": {
+  "state": "UNCERTAIN",
+  "reason": "婴儿配方食品与普通乳制品边界待定",
+  "evidence_span": "Lactum for 6-12 Months Old 700g"
+ },
+ "304446522.SG": {
+  "state": "INCLUDE",
+  "reason": "冷冻香蕉玛芬属于加工糕点食品",
+  "evidence_span": "Banana Muffins - Frozen 6x95G"
+ },
+ "3132991618.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为海鲜调味酱",
+  "evidence_span": "Adabi Seafood Sauce 340ml"
+ },
+ "3144829600.VN": {
+  "state": "INCLUDE",
+  "reason": "百奇饼干棒属于休闲食品",
+  "evidence_span": "Bánh Que Pocky"
+ },
+ "5033235332.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为即食香辣鱼豆腐零食",
+  "evidence_span": "Fish Tofu Spicy >35% Fish Content"
+ },
+ "3093740050.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为香兰茶冲泡饮品组合",
+  "evidence_span": "Combo 10 Gói Trà Sâm Dứa"
+ },
+ "4730790127.MY": {
+  "state": "UNCERTAIN",
+  "reason": "功能型咖啡与营养补充剂定位存疑",
+  "evidence_span": "Double Shot Energy Blend for Men and"
+ },
+ "3763356119.MY": {
+  "state": "UNCERTAIN",
+  "reason": "明确为食用油但目标品类归属待定",
+  "evidence_span": "Organic Extra Virgin Olive Oil 250ml"
+ },
+ "2882223217.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为山药手工切面主食",
+  "evidence_span": "Chinese Yam Handmade Sliced Noodles"
+ },
+ "4643885832.PH": {
+  "state": "UNCERTAIN",
+  "reason": "烘焙糖粉属于食品原料但品类归属待定",
+  "evidence_span": "baking materials household sugar powder"
+ },
+ "2555332534.PH": {
+  "state": "INCLUDE",
+  "reason": "冷冻巧克力熔岩蛋糕属于休闲甜点",
+  "evidence_span": "Frozen Chocolate Fondant (1pc)"
+ },
+ "2233900366.TH": {
+  "state": "INCLUDE",
+  "reason": "明确为蜂蜜风味蛋糕休闲食品",
+  "evidence_span": "นางาซากิน้ำผึ้งขนมเค้กรสเดิม"
+ },
+ "6169688859.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为红米粮食主食",
+  "evidence_span": "Beras Merah Premium 1kg"
+ },
+ "3371971256.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为奶与谷物组合冲调食品",
+  "evidence_span": "ENERGEN susu & sereal"
+ },
+ "1948951052.SG": {
+  "state": "INCLUDE",
+  "reason": "明确销售巧克力糖果而非酒精饮料",
+  "evidence_span": "14 Piece Chocolate Cocktail Chocolate"
+ },
+ "5214477000.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为切片高达奶酪乳制品",
+  "evidence_span": "Emborg Gouda Sliced Cheese (150g)"
+ },
+ "5258977213.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为黑巧克力休闲食品",
+  "evidence_span": "Choco Mucho Dark Chocolate 10s x 30 g"
+ },
+ "5155240397.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为干制面条主食",
+  "evidence_span": "Mie pangsit/mie kering merek chun"
+ },
+ "3496326599.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为菲达奶酪乳制品",
+  "evidence_span": "Monoprix Feta AOP (24 percent fat)"
+ },
+ "2778900166.MY": {
+  "state": "INCLUDE",
+  "reason": "明确为混合夹心巧克力糖果",
+  "evidence_span": "Chocolate Mixed Filling Chocolate Candy"
+ },
+ "3382884355.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为综合鲜味调味品",
+  "evidence_span": "Maggi Cukup Rasa All in One Seasoning"
+ },
+ "5018554592.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为多口味芝麻花生麻薯糕点",
+  "evidence_span": "kue mochi kacang bertabur wijen"
+ },
+ "886288413.VN": {
+  "state": "INCLUDE",
+  "reason": "明确为罐装炼乳食品",
+  "evidence_span": "Combo 6 Lon Sữa Đặc La Rosee 1kg"
+ },
+ "3470512728.SG": {
+  "state": "INCLUDE",
+  "reason": "明确为块状切达奶酪乳制品",
+  "evidence_span": "Cheddar Cheese Block 2Kg/ALBA"
+ },
+ "3971015738.PH": {
+  "state": "INCLUDE",
+  "reason": "明确为韩式炸酱面主食",
+  "evidence_span": "Jjajang Noodle Samseon"
+ }
+}

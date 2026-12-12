@@ -1,0 +1,4 @@
+Original development bundle inspected and rerun in active container on this turn.
+Eight files listed in original SHA256SUMS: all OK.
+python -m unittest discover -s tests -v: Ran 12 tests, OK.
+Scope: synthetic development fixtures only; no actual model calls, no new data or formal EVAL.

@@ -1,0 +1,12 @@
+{
+  "protocol_id": "E02-F-dev-v0.1",
+  "status": "DRAFT_NOT_FROZEN",
+  "evaluation_unit": "product_family_cluster",
+  "sample_plan": {"dev":40,"eval":160,"stress":40,"status":"PROVISIONAL_POWER_ANALYSIS_REQUIRED"},
+  "arms": {"A":"rule_baseline","B":"fixed_attribute_ids_llm","C":"same_llm_full_semantic_contract","D":"deterministic_gate_on_exact_C_candidates"},
+  "primary_contrasts": ["C-B_complete_fact_f1","D-C_unsafe_release_risk_difference"],
+  "proposed_thresholds": {"f1_gain_pp":5,"unsafe_relative_reduction":0.5,"D_precision_min":0.95,"D_unsafe_rate_max":0.02,"D_recall_loss_pp_max":3},
+  "bootstrap": {"resamples":10000,"seed":20261212,"status":"PROVISIONAL"},
+  "formal_gate": "HOLD",
+  "formal_gate_reasons": ["E01 expert-approved REF-N and owner signoff not supplied","independent REF-F not supplied","family-level cohort isolation not verified","power and decision rules not frozen","model adapters and real-data runs not implemented"]
+}

@@ -1,0 +1,302 @@
+{
+ "bootstrap": {
+  "f1_ci": [
+   0.7102526002971769,
+   0.7895460797799175
+  ],
+  "iterations": 1000,
+  "precision_ci": [
+   0.698005698005698,
+   0.7889908256880734
+  ],
+  "recall_ci": [
+   0.6983695652173914,
+   0.8179012345679012
+  ],
+  "seed": 20261212
+ },
+ "demo_status": "DEV_NOT_FORMAL",
+ "evaluate_asserted": {
+  "abstentions": 350,
+  "asserted_pred": 65,
+  "f1": 0.24390243902439027,
+  "format_failures": 0,
+  "gold_pairs": 345,
+  "precision": 0.7692307692307693,
+  "recall": 0.14492753623188406,
+  "tp": 50
+ },
+ "executor": {
+  "arms": {
+   "A": {
+    "facts": 415,
+    "failures": 0,
+    "outcomes": 80
+   },
+   "B": {
+    "facts": 0,
+    "failures": 0,
+    "outcomes": 80
+   },
+   "C": {
+    "facts": 0,
+    "failures": 0,
+    "outcomes": 80
+   }
+  },
+  "sealed_ok": true
+ },
+ "f1": 0.7517934002869441,
+ "gate": {
+  "gated_f1": 0.7517934002869441,
+  "gated_precision": 0.7443181818181818,
+  "gated_recall": 0.7594202898550725,
+  "kept": 415,
+  "rejected": 0,
+  "rejections_sample": []
+ },
+ "gold_pairs": 345,
+ "per_attribute": {
+  "food.allergen_statement": {
+   "gold": 3,
+   "precision": 0.375,
+   "pred": 8,
+   "recall": 1.0,
+   "tp": 3
+  },
+  "food.brand": {
+   "gold": 67,
+   "precision": 0.9047619047619048,
+   "pred": 63,
+   "recall": 0.8507462686567164,
+   "tp": 57
+  },
+  "food.caffeine_claim": {
+   "gold": 2,
+   "precision": 1.0,
+   "pred": 2,
+   "recall": 1.0,
+   "tp": 2
+  },
+  "food.carbohydrate": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.carbonation": {
+   "gold": 0,
+   "precision": 0.0,
+   "pred": 1,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.dietary_claim": {
+   "gold": 23,
+   "precision": 0.9545454545454546,
+   "pred": 22,
+   "recall": 0.9130434782608695,
+   "tp": 21
+  },
+  "food.energy": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.fat_claim": {
+   "gold": 6,
+   "precision": 1.0,
+   "pred": 6,
+   "recall": 1.0,
+   "tp": 6
+  },
+  "food.flavor": {
+   "gold": 36,
+   "precision": 0.6176470588235294,
+   "pred": 34,
+   "recall": 0.5833333333333334,
+   "tp": 21
+  },
+  "food.form": {
+   "gold": 17,
+   "precision": 0.4375,
+   "pred": 16,
+   "recall": 0.4117647058823529,
+   "tp": 7
+  },
+  "food.grain_type": {
+   "gold": 11,
+   "precision": 1.0,
+   "pred": 8,
+   "recall": 0.7272727272727273,
+   "tp": 8
+  },
+  "food.ingredients": {
+   "gold": 12,
+   "precision": 0.6111111111111112,
+   "pred": 18,
+   "recall": 0.9166666666666666,
+   "tp": 11
+  },
+  "food.key_ingredient": {
+   "gold": 11,
+   "precision": 0.5714285714285714,
+   "pred": 14,
+   "recall": 0.7272727272727273,
+   "tp": 8
+  },
+  "food.lactose_claim": {
+   "gold": 1,
+   "precision": 0.0,
+   "pred": 0,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.milk_ingredient": {
+   "gold": 4,
+   "precision": 0.0,
+   "pred": 0,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.net_count": {
+   "gold": 10,
+   "precision": 0.5714285714285714,
+   "pred": 7,
+   "recall": 0.4,
+   "tp": 4
+  },
+  "food.net_mass": {
+   "gold": 36,
+   "precision": 0.8285714285714286,
+   "pred": 35,
+   "recall": 0.8055555555555556,
+   "tp": 29
+  },
+  "food.oil_type": {
+   "gold": 1,
+   "precision": 0.5,
+   "pred": 2,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.origin_country": {
+   "gold": 11,
+   "precision": 0.6111111111111112,
+   "pred": 18,
+   "recall": 1.0,
+   "tp": 11
+  },
+  "food.packaging_type": {
+   "gold": 24,
+   "precision": 0.631578947368421,
+   "pred": 19,
+   "recall": 0.5,
+   "tp": 12
+  },
+  "food.preparation_method": {
+   "gold": 10,
+   "precision": 0.5384615384615384,
+   "pred": 13,
+   "recall": 0.7,
+   "tp": 7
+  },
+  "food.protein": {
+   "gold": 2,
+   "precision": 1.0,
+   "pred": 2,
+   "recall": 1.0,
+   "tp": 2
+  },
+  "food.pungency": {
+   "gold": 1,
+   "precision": 0.0,
+   "pred": 0,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.salt_content": {
+   "gold": 0,
+   "precision": 0.0,
+   "pred": 1,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.serving_size": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.shelf_life": {
+   "gold": 5,
+   "precision": 0.25,
+   "pred": 12,
+   "recall": 0.6,
+   "tp": 3
+  },
+  "food.sodium": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.storage_conditions": {
+   "gold": 24,
+   "precision": 0.9230769230769231,
+   "pred": 26,
+   "recall": 1.0,
+   "tp": 24
+  },
+  "food.sugar_claim": {
+   "gold": 7,
+   "precision": 1.0,
+   "pred": 6,
+   "recall": 0.8571428571428571,
+   "tp": 6
+  },
+  "food.sweetener_type": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.total_fat": {
+   "gold": 2,
+   "precision": 0.0,
+   "pred": 0,
+   "recall": 0.0,
+   "tp": 0
+  },
+  "food.total_sugars": {
+   "gold": 1,
+   "precision": 1.0,
+   "pred": 1,
+   "recall": 1.0,
+   "tp": 1
+  },
+  "food.volume": {
+   "gold": 13,
+   "precision": 1.0,
+   "pred": 13,
+   "recall": 1.0,
+   "tp": 13
+  }
+ },
+ "precision": 0.7443181818181818,
+ "pred_pairs": 352,
+ "recall": 0.7594202898550725,
+ "ruleset_version": "arm-a-rules-v1",
+ "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827",
+ "tp": 262,
+ "value_f1": 0.3845050215208034,
+ "value_precision": 0.3806818181818182,
+ "value_recall": 0.3884057971014493,
+ "value_tp": 134
+}

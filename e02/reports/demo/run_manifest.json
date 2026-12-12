@@ -1,0 +1,36 @@
+{
+ "code_sha256": {
+  "arm_a.py": "487271601119c840400c8bb5930c50e16996b00bccafee22304e97bd56aa2470",
+  "contract_validator.py": "5d31cf7dfe61e4133de98f17a102a674b8af18c43fc40c3f36a297d548930a4a",
+  "gate.py": "4a8a0de8470476a4b47fe683923e85483655213ab84b42df454b1400eb58ea0a",
+  "ingest.py": "f0df9407e9250886f76f87c155fc33f3e8eb113645cfafcc7b4d0bfc546b0563",
+  "ontology.py": "12c47076e793266328bcb8816d93410df5e4f8995e923ea12010536a5165ed75",
+  "run_arms.py": "a7a0429f38f3d8afc6c13fd439c76b894c05dcc80a4299d1a28e311d29c4c92c",
+  "stats_bootstrap.py": "05ef7afe8f2fb28c3b4f7580d2b63470c156656783f7f534e9f6ffedf927ddd6"
+ },
+ "counts": {
+  "evidence": 415,
+  "facts": 415,
+  "gated": 415,
+  "rejected": 0
+ },
+ "demo_status": "DEV_NOT_FORMAL",
+ "inputs_sha256": {
+  "evidence.jsonl": "2aa4c2ee63a6ab6ebbf943d0ae944f8de612ea678f18d0f83727f14ff7336c11",
+  "products.jsonl": "ed902b36852d6044397ba7de979c6ff630417fbae446c03e5e7f95cc1b40306d",
+  "ref_evidence:reference_observable_evidence_final.jsonl": "ea8272837e24512924b4b7e6d3c75e75945413892d4389b05bc96af496072ed3",
+  "snapshot_manifest.json": "83fdaa775742317719f5f8e8ae0781ee6eb385cf63433391adc179d8490e939a",
+  "source_records.jsonl": "95346c7c0c245b846806022841027290085c52fb55d802658a53dbdcc279168e",
+  "subjects.jsonl": "e818e3dfbaab7728b9ab690de82764ccd06f79d3939ba16ce90aa4a4c3531165"
+ },
+ "ontology_bundle_sha256": "92cdbb1326a51ec512fc462cbd10919ac8af4b7af0253717705ff7cc5adb08c7",
+ "outputs_sha256": {
+  "DEMO_REPORT.md": "4c47ccfb16fc4d827f577b35e5069396cceaeb045233c2dc1b7978a08adf5ab8",
+  "evidence_arm_a.jsonl": "d604fc7cd20ca19e0eeb4b4e1e9e885219a312367488ffaa6b0e147a23e004ef",
+  "facts.jsonl": "c3716a764ca2a66bd31e8a1acf7756e071e62cdd2180d144a385200be79c454c",
+  "index.html": "3607a4d765bf6053f41a8df352300c2dfcfc39d7ea0ac0200a4878518ba134e8",
+  "metrics.json": "e5486f2d162750b0c23c334353a3da85c26c4753f1cff614d0e2e03d964514b6"
+ },
+ "ruleset_version": "arm-a-rules-v1",
+ "snapshot_id": "85c4b6bd4b039b4cfa4bea0bac3599e6047b6801bc992d364e3f4eabc6499827"
+}

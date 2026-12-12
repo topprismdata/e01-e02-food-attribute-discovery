@@ -1,0 +1,52 @@
+{
+  "protocol_id": "E02-F-stage2-v1.0",
+  "status": "PROPOSED_NOT_FROZEN",
+  "development": "GO",
+  "formal": "HOLD",
+  "sample_budget": {
+    "DEV": 40,
+    "EVAL": 160,
+    "STRESS": 40,
+    "status": "POWER_REQUIRED"
+  },
+  "strata": [
+    "beverage_non_alcoholic",
+    "dairy",
+    "condiment_sauce",
+    "snack_candy",
+    "grain_staple"
+  ],
+  "arms": {
+    "A": "rules",
+    "B": "minimal_llm",
+    "C": "same_llm_semantic_contract",
+    "D": "immutable_C_subset"
+  },
+  "model_id": null,
+  "seed": null,
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": null,
+    "alpha_primary_each": 0.025,
+    "status": "PROPOSED"
+  },
+  "thresholds": {
+    "f1_gain": 0.05,
+    "risk_relative_reduction": 0.5,
+    "D_precision_min": 0.95,
+    "D_risk_max": 0.02,
+    "D_recall_noninferiority_margin": 0.03,
+    "stress_unsafe_max": 0,
+    "power_target": 0.8
+  },
+  "gates": {
+    "P0": "PENDING",
+    "P1": "PENDING",
+    "P2": "PENDING",
+    "P3": "PENDING",
+    "P4": "PENDING",
+    "P5": "PENDING"
+  },
+  "freeze_hash": null,
+  "owner_signoff": null
+}

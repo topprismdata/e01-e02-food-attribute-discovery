@@ -1,0 +1,252 @@
+{
+ "1": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确声明Trans fat Free，支持无反式脂肪声明，不证明定量含量。"
+ },
+ "2": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "月饼商品dietary_needs字段明确列出无反式脂肪声明。"
+ },
+ "3": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "规格明确声明Low Fat，但与Full Cream字段存在潜在冲突，仅确认声明存在，不确认实际脂肪含量。"
+ },
+ "4": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "方便面商品规格明确列出无反式脂肪声明。"
+ },
+ "5": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "面条商品规格明确声明无反式脂肪，同时存在无饱和脂肪声明。"
+ },
+ "6": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品dietary_needs字段明确列出Low Fat，支持低脂声明属性。"
+ },
+ "7": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "flavor字段具有巧克力、摩卡、香草三个有效风味选项，正式证据应包含字段值。"
+ },
+ "8": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "flavor字段明确声明Chocolate，支持商品巧克力风味。"
+ },
+ "9": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "flavor字段实际承载发酵菌种类别及包装数量选项，并非食品风味。"
+ },
+ "10": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "hương vị ngọt thanh明确描述当前康普茶的清甜口味，应扩展片段至完整描述。"
+ },
+ "11": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Flavor是Flavorful的局部子串，Naturally Flavorful属于泛化美味宣传，未明确具体风味。"
+ },
+ "12": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "flavor字段实际值为500g，表达商品标示重量而非风味，应使用完整数值及单位作为证据。"
+ },
+ "13": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格flavor字段明确声明Coffee，支持咖啡风味声明，但不推断实际含咖啡成分。"
+ },
+ "14": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "该段描述日本消费者普遍偏好的天然风味，并非当前味醂商品的具体风味。"
+ },
+ "15": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Milk_Formula_Flavor字段明确声明Vanilla，支持香草风味，不属于牛奶风味子属性。"
+ },
+ "16": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品描述明确列出草莓、覆盆子、橙子及葡萄四种果酱风味选项。"
+ },
+ "17": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Chaoshan Specialty Flavor明确描述潮汕特色风味，正式证据应保留完整地域风味描述。"
+ },
+ "18": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Mặc định意为默认选项，未提供实际风味值。"
+ },
+ "19": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "该片段讨论搭配冲调时咖啡及茶的风味，并非燕麦奶自身风味，属于主体错位。"
+ },
+ "20": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "flavor是flavorful的局部子串，泛化美味描述未明确具体风味，杏仁成分也不能直接替代风味声明。"
+ },
+ "21": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Flavor字段后仅有占位符，未填写任何有效风味值。"
+ },
+ "22": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "various flavors仅泛称多种风味，未明确具体口味或确定的混合风味商品选项。"
+ },
+ "23": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.sugar_claim",
+  "reason": "flavor字段实际区分含糖与无糖商品变体，而非不同风味，应分别保留对应糖声明。"
+ },
+ "24": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "intense flavor profile仅泛称咖啡风味浓郁，未提供可明确识别的具体风味值。"
+ },
+ "25": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "flavor字段明确声明Tomato，支持商品番茄风味。"
+ },
+ "26": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "flavor字段多个选项明确包含Longan，支持龙眼风味声明。"
+ },
+ "27": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Crab Flavor明确描述脆米糕的蟹肉风味，不证明实际含蟹肉成分。"
+ },
+ "28": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.net_mass",
+  "reason": "flavor字段实际承载不同重量及袋数的销售规格，支持变体标示重量，而非不同风味。"
+ },
+ "29": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Assorted Flavours明确声明该月饼组合包含混合口味，但不能据此确定每种具体风味。"
+ },
+ "30": {
+  "decision": "RECLASSIFY",
+  "reclassify_to": "food.oil_type",
+  "reason": "Flavor字段实际列出鳄梨油、椰子油、橄榄油等不同食用油种类，而非风味。"
+ },
+ "31": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "flavor字段明确列出紫糯米、奶酪及百香果口味选项。"
+ },
+ "32": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Not Specified明确表示风味未指定，不构成有效风味证据。"
+ },
+ "33": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "vibrant flavors属于果汁产品泛化营销描述，未指明当前商品的具体风味。"
+ },
+ "34": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品组合选项明确包含mixed flavor，支持混合口味声明，但不能确定各具体风味。"
+ },
+ "35": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "胶囊咖啡规格明确声明Chocolate风味，不据此推断实际含巧克力。"
+ },
+ "36": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "上下文明确描述当前萨莫萨食品的savory及spiced beef口味，应扩展证据片段至完整风味描述。"
+ },
+ "37": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "当前flavor字段值为Not Specified，无有效风味证据；其他变体字段中的风味可另行补录。"
+ },
+ "38": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Cokelat为印尼语巧克力，规格字段明确声明该商品风味。"
+ },
+ "39": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "规格明确列出蓝莓、巧克力、榴莲、奶酪等风味选项，但EXTRA PACK不是有效风味值。"
+ },
+ "40": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "布丁商品规格flavor字段明确声明Chocolate风味。"
+ },
+ "41": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "该段属于品牌整体健康饮食理念宣传，未声明当前商品的具体风味。"
+ },
+ "42": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Powder属于配料Baking Powder的名称，不能证明松饼预拌商品自身的物理形态。"
+ },
+ "43": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Powder描述配料Organic Garlic Powder的形态，不是当前意大利面酱商品的物理形态。"
+ },
+ "44": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Powder属于巧克力配料Cocoa Powder的名称，不能据此认定商品为粉末状。"
+ },
+ "45": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Coconut Milk Powder明确描述当前椰奶粉商品自身的粉末形态。"
+ },
+ "46": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "powder描述麻薯馅料中的绿茶粉配料形态，并非麻薯商品自身的物理形态。"
+ },
+ "47": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题Jobs tears powder及中文多处粉类描述明确支持商品自身为粉末形态。"
+ },
+ "48": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "Powder描述配料Soy Sauce Powder的形态，不能证明米果商品自身为粉末状。"
+ },
+ "49": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Gạo明确指大米，Gạo tấm为碎米，大米属于粮食种类，碎米属于加工形态。"
+ },
+ "50": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Oatmeal明确标识商品中的燕麦谷物类型，可确认燕麦类别，但不能据此推断具体品种或含量。"
+ }
+}

@@ -1,0 +1,2542 @@
+{
+  "2358312022.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2360244653.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2393494841.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2396724699.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1947211627.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1953105967.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1960703008.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1963552416.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "1975945647.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1997200570.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2002833102.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2008869660.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2009455718.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2034524377.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2035040526.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2105660306.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2208095946.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2266660733.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2347856078.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2369837111.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2378281121.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1405296301.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "1487584897.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1499136380.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1545221845.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "1563405968.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1643986194.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1649711638.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1649919777.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1719309006.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1743063992.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1838226962.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1878036513.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1940077148.VN": {
+    "state": "UNCERTAIN",
+    "category": "",
+    "identity_uncertain": true
+  },
+  "1959985518.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1961406404.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "1973453436.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1984757333.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1985992159.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1363315576.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1422742349.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1427289767.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1486785759.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "1496086233.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1571466731.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1608038699.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1693353048.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1735493530.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1799558451.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1821756628.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1901424185.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "1949464948.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2416481252.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2419715326.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2428386829.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2482850658.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2494762540.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2511043391.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2511952827.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2584369760.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2660306620.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2706421737.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2725972881.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1962440175.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1981560487.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1988384167.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2014679381.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2017979897.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2036137579.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2202009727.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2221973768.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2286115897.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2315755067.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2371990019.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2376084960.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2385822648.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2385861129.VN": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2389601487.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2399348122.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2478351759.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2544469540.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2579028671.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2611033755.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2627977586.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2690254308.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "103969495.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "155911020.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "499192905.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "788084498.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "858132855.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "944016757.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "1135384818.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "1137630936.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1188274270.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1329709211.VN": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "1331452713.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1348634771.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1380903995.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1405684167.VN": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "1410728999.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2764690048.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2765074356.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2778061921.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2784003349.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2826994491.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3032138479.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3035792382.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "3094241812.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3109393172.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3110110013.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2057514588.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2134223045.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2173019921.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2187881494.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2221963533.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2226949158.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2231397486.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2270182255.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2277582682.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2282782991.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2333855943.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2346274379.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2353066512.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2375731628.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2400022979.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1983361407.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1998006517.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2036235656.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2051320100.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2094346859.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2100013396.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2103739397.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2161863675.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2182311375.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2198116974.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2282368830.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2322563437.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2328042064.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2401282426.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "3127105620.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3135273177.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3140120248.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3143763267.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3147162429.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154770774.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3157815263.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3159850900.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3161200461.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3161545159.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3172994544.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3178195113.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3179593257.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3191278375.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3194508180.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2840982225.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2858953314.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2895721946.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2932829091.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2978501103.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3004552328.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3055901213.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3093740050.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3113314792.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2395995392.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2428301622.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2542358877.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2559089230.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2584401394.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2608752640.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2624665088.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2643288404.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2645421761.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2683309982.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2687815187.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2756664426.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3195152917.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3195854269.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3196398836.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3197919311.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3199092154.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3200079292.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3201108260.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3205151124.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3205827141.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3206829636.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3210811391.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3210930752.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3211145957.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3212512944.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3214888431.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3215011485.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3215051094.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3215707583.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3216274420.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3216431829.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3216783850.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3217146305.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3217211452.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3218413682.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3218740097.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3219526877.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3220239464.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3123685098.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3123926198.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3127336686.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3127991200.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3128459818.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3146369869.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3146454485.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3147524680.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3149677050.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3150660041.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3152101692.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154773717.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154786689.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154891032.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3162854115.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3168759505.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3173648547.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3174449287.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3175138940.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3176740202.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3178796953.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3178812388.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4750322899.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2123260589.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2377810383.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2381710054.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2437630421.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2751257879.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2772967139.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2778900166.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2778955952.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3000784353.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3032915032.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3071995436.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3100270589.MY": {
+    "state": "UNCERTAIN",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3113057817.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3160646046.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3223733024.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3226030775.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3230430688.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3239619000.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3371971256.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3392162313.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3418455434.MY": {
+    "state": "UNCERTAIN",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3471236277.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3555709081.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3659613779.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3736684243.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3757575862.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3781355292.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3808761318.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3808934807.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3816263052.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3881482800.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4020768639.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4058321958.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4102790294.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4105012866.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "4105777066.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4109911913.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4111136849.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "4144338162.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4200701841.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "4312293707.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "4355722788.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4494911867.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4500630363.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4505372230.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4589586119.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "4642856293.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "4649677835.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4673022872.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4685216448.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "4687278623.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "4702042003.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4707196238.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4711593739.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4719949606.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4722764963.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4726553744.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4730790127.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "4731775565.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4734705219.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4744327680.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "4747104222.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4747543227.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4747607281.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4747956062.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2491106800.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2568959477.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2646265816.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2673695351.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2679255211.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2714908686.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2781832062.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2783000544.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2783071262.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2947787994.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2972170789.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "3062378462.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3120128861.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3181246638.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3181410189.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2127011333.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2131740535.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2154847624.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2167720739.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2233063113.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2441091026.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2481920395.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2577929785.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2586719759.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2681035268.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2792136909.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2795385381.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2881917974.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3121297025.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3132160729.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2200550927.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2313211251.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2370270814.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2563910419.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2565496922.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2583502283.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2652162805.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2778729605.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2779003917.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "2906844020.MY": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "3001890649.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3086521161.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3094971542.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3138401219.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "3217229348.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3370268674.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3426931685.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3682596387.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3695011463.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3743572208.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3763201714.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3217568676.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3221580191.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3227827303.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3246479417.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3358618983.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3713849630.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3736192152.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3758133248.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3759277769.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3242955977.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3320070580.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3765350071.MY": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3817732948.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3965185892.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4017386205.MY": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "4229424761.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4274353819.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4277457183.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "4292382096.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3782085053.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3790154422.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3848688876.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3912597721.MY": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "4103293903.MY": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "4160238134.MY": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3183285611.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3185396292.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2423654047.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2458441551.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2496158814.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2510353321.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2511663338.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2552250157.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2591353370.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2595617823.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2595733026.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2615391793.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2625907558.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2629595754.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2661409993.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2700646758.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2701389927.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2731511388.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2742056528.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1467472677.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1482481562.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1530875729.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1548161240.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1563214362.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1573109784.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1576105847.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1584896844.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1595778213.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "1742586123.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1744671993.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1769296284.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1818523394.VN": {
+    "state": "UNCERTAIN",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1830071359.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "1904160374.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2006158595.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2015423879.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2041542226.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2041594480.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2101930489.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2103600495.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2112045530.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2194830501.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2214289456.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2408693681.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2411945830.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2584287675.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2589630090.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2604898499.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2621057665.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "2658205089.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "2661564507.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2703516712.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2759616784.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2764355971.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3188624708.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3192545006.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3192806988.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3195170170.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3196002608.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3199738269.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3199893255.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3200061047.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3203687945.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3205613906.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3206506835.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3206866494.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3208879330.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3211950911.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3212495418.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3215042310.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3217083188.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3218375463.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2894525194.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2918347814.VN": {
+    "state": "INCLUDE",
+    "category": "condiment_sauce",
+    "identity_uncertain": false
+  },
+  "2920826122.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2958230137.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3000276333.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3024371926.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3046896481.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3048910031.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3059235378.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3085641495.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3086323250.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3088041525.VN": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3098496398.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3108689016.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3109147820.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3109274782.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3109877077.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3140692876.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2911704387.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3053315966.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3075682113.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3086693729.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3101202981.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3108739660.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3108742262.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3114864563.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "2786803884.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2794300184.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2817793727.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2834444472.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "2844425776.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3032297473.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3083730332.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3088273433.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3106003035.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3108243969.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3108764431.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3126211685.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3127524382.VN": {
+    "state": "INCLUDE",
+    "category": "snack_candy",
+    "identity_uncertain": false
+  },
+  "3134848428.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3141888239.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3160261186.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3160617092.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3160812739.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3168724600.VN": {
+    "state": "INCLUDE",
+    "category": "beverage_non_alcoholic",
+    "identity_uncertain": false
+  },
+  "3168816005.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3178954580.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3181573617.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3191161904.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3191846852.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3195113946.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3144151032.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3145639952.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3147524237.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3150499505.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3151473027.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3152129369.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3153441484.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3153458539.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154753998.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3154864296.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3157452588.VN": {
+    "state": "INCLUDE",
+    "category": "dairy",
+    "identity_uncertain": false
+  },
+  "3160570805.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3168820164.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3172053664.VN": {
+    "state": "INCLUDE",
+    "category": "grain_staple",
+    "identity_uncertain": false
+  },
+  "3173223233.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3176019577.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3184787551.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3188078037.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  },
+  "3192088755.VN": {
+    "state": "EXCLUDE",
+    "category": "",
+    "identity_uncertain": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "task_id": "T04",
+ "gate_result": "PASS",
+ "task_status": "TESTED",
+ "reviewer": null,
+ "test_log": "python3 -m unittest discover -s e02/tests -> Ran 36 tests OK (after final-review fix pass)",
+ "artifact_hashes": {
+  "e02/contracts/fact_schema.json": "77435ecb32d2bf63558dead909ff912e0e696d202a47dfe0dd690f929d7308a5",
+  "e02/src/contract_validator.py": "5d31cf7dfe61e4133de98f17a102a674b8af18c43fc40c3f36a297d548930a4a",
+  "e02/tests/test_schema_file.py": "8e34d78c4cf996903e512b6b3d26da0f5ef8be5900383b7ae091555ad1405a8e",
+  "e02/tests/test_validator_core.py": "cfed2e0cb264319f980fe2164838d32b7d2f13c9c9fb88485b7c22fc739b8bf7",
+  "e02/tests/test_validator_conditional.py": "7c05eaf083cbd1873539848e740d02e0f1e5be65247e37225b2d4508877500ef",
+  "e02/tests/test_consistency.py": "28cdc9afa6da77b5c29de3f219dc164dcebcd5fdaec59aff9f50e26839e3b539",
+  "e02/tests/test_review_fixes.py": "7115d4f7b036449b9445ac3051dc21bc92d57e27f050e2d5ab084d414bb85110",
+  "e02/README.md": "ebfdb15af5c160ebee7c11539c3aa286859fb414af801d1e598e50050fef94cb"
+ },
+ "e01_sha256sums_verified": 30,
+ "e01_sha256sums_bad": [],
+ "blockers": [
+  "spec freeze HOLD until review+authorization per GPT-011",
+  "WP08 REF-N expert + owner signoff remain external (not T04 blockers)"
+ ],
+ "observations": [
+  "KT05/KT10/KT13 partial coverage only (C011-06)",
+  "validate_batch reference_existence NOT_CHECKED until T05",
+  "final review fix pass: 1 Critical + 6 Important fixed RED->GREEN; 4 minors deferred in SDD ledger",
+  "validate_batch upgraded in T05 Task4 (three-state); hashes refreshed"
+ ]
+}

@@ -1,0 +1,50 @@
+1871448962.MY | food.allergen_statement | Allergen Statement: 致敏原声明原文（区分存在声明、可能含有与不含声明） | field=description span=[May Contain trace of nuts, contain soya, milk] ctx=r, Refined Palm Kernel Fat, Cocoa Powder, Milk Solids, Emulsifiers (E322), Raisin and Natural Vanilla. Allergy advice : May Contain trace of nuts, contain soya, milk products and gluten. Warning : Please store in a cool and dry place. Best between 15 -20 degree Celsius. Weight : 220g
+1912749036.PH | food.allergen_statement | Allergen Statement: 致敏原声明原文（区分存在声明、可能含有与不含声明） | field=description span=[Contains food allergens: Coconut and Milk] ctx=d unang piga gata! 𝗪𝗵𝘆 𝗖𝗵𝗼𝗼𝘀𝗲 𝗙𝗶𝗲𝘀𝘁𝗮 𝗖𝗼𝗰𝗼𝗻𝘂𝘁 𝗠𝗶𝗹𝗸 𝗣𝗼𝘄𝗱𝗲𝗿? • Ingredients: Coconut Milk, Maltodextrin, Sodium Caseinate ➤ Contains food allergens: Coconut and Milk Protein • Rich creamy gata taste with the freshness of real coconuts • Instant gata in seconds – just dissolve in warm
+700158534.SG | food.allergen_statement | Allergen Statement: 致敏原声明原文（区分存在声明、可能含有与不含声明） | field=description span=[Allergen Information】: This Product Contains Soy] ctx=re in dry place and avoid direct sunlight. Once opened, Please Keep the bag sealed for freshness or keep refrigerated. 【Allergen Information】: This Product Contains Soybean and Gluten. Manufacturing facility produce soy, sesame, oat, celery, almond, pumpkin seeds, sunflower seeds, walnut
+1360999954.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Hoa Nắng] ctx=Gạo tấm hữu cơ Hoa Nắng nấu cháo cho bé
+1392788557.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[and] ctx=Keto Mug Cake Mix 50g (1 serving) Keto and Low Carb Approved
+1403154053.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Macro] ctx=Macro Organic Pasta Sauce Bolognese (3x500g) Tripac
+1484985000.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[NESTLE] ctx=NESTLE MILO Chocolate Cereal Bar Multipack 4x23.5g
+1557733839.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[KEF] ctx=MEN LÀM SỮA CHUA KEFIR TỐT CHO SỨC KHOẺ HỘP 6 GÓI
+1612558717.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Bon Chef] ctx=Bon Chef White Panko Bread Crumbs 1kg
+1694390766.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[EMBORG] ctx=EMBORG Greek Style Cheese in oil w/Herbs & Spices 300g
+1871448962.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Barnsberry] ctx=Barnsberry Novelty Raisin (HS) Chocolate - 220g
+1912749036.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Fiesta] ctx=Fiesta Coconut Milk Powder 40g | The Original Instant Gata
+2014881260.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Dragon] ctx=(High Quality Courier) Golden Dragon Fish Water Mill Glutinous Rice Flour 500g Xuemei Niang Tangyuan Pastry
+2044205910.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Choco] ctx=KOREA [Mitte] Hot Chocolate Mild (300g 30 g x 10 ea). Sweet Taste Choco Drink
+2104729513.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Sanitarium] ctx=Sanitarium So Good Oat Milk Barista Edition 1L
+2116028836.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Heinz] ctx=(TTHEE)Heinz Barbecue Sauce Chicken & Ribs - 580g
+213934032.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[TAKARA] ctx=GIA VỊ NẤU ĂN NHẬT BẢN MIRIN TAKARA 600ML
+2147163409.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[asta] ctx=Hunts Mushroom Pasta Sauce 24oz 680g
+2231397486.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Zelachi] ctx=Kem cream cheese Zelachi 200g HTA-HCM
+2261218635.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Guannong] ctx=Guannong Xinjiang Tomato Sauce Tomato Sauce Pizza Fries Tomato Sauce Squeeze Bottle Pasta Household G * 2 Bags
+2297144606.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Love Handle] ctx=Love Handle Plant-based Mayonnaise
+2339527353.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[extra] ctx=Tasogare imported Matcha instant coffee solution capsule instant cold extract concentrated fancy latte 7 cups
+2409900724.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Wings] ctx=HADAY Barbecue Sauce 230ml * 2 Bottles of Barbecue Chicken Wings Steak Pork Roast Pickled Small Fried Braised BBQ Seasoning Sauce
+2461613313.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Nestle] ctx=Nestle NAN Optipro 1
+2754272163.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[berry] ctx=Smucker’s Sugar Free Strawberry Preserves Jam 361g
+2779263424.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Specialty] ctx=Buy Three Bottles Of Runpeng Garlic And Chili Sauce G Chaoshan Specialty Flavor Hunan Beef And Seafood Dip Sauce
+2862959639.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Next] ctx=Grandmas Dish Sauerkraut Next Dish Appetizer 湘西外婆菜250g(需要炒)免切下饭菜湖南特产
+2878378525.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[PURIGENE] ctx=[PURIGENE] Misai Kucing Tea 貓鬚草茶 2gx20s
+2951162340.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[sid] ctx=Sữa yến mạch Oatside hộp 1L - THÙNG 6 HỘP
+2961961012.VN | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Labanita] ctx=Combo 5 Hộp Phô mai Labanita 16 miếng 240g nhập khẩu Ai Cập
+2989683204.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[WOWO] ctx=WOWO Oh Oh Toffee Jiajia Milk Candy Toffee 500G Bulk Wedding Candy Wholesale Childhood Nostalgic Candy Snacks
+3007033864.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Alvas] ctx=Alvas / Taj Mahal Badam Milk 300ml
+301154922.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[New Moon] ctx=New Moon Premium Red Cargo Rice 2KG
+3062378462.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Nestle] ctx=Nestle Nestum All Family Cereal Original Soft Pack - (Size: 225g / 450g)
+314906781.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Royal] ctx=Royal Family Japanese Mochi
+3333307112.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Wasa Coffee] ctx=Wasa Coffee | Panama La Santa Washed | Coffee Beans
+344838991.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Kagome] ctx=Kirei Kagome Ketchup Organic Tomatoes Ketchup
+3470522713.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Frozen] ctx=Frozen Breaded Mozzarella Cheese Stick 1Kg/EUROPOMELLA
+3481537069.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[berry] ctx=Tea Mulberry Longan Red Dates Goji Chrysanthemum Tea Small Packets Individually Wrapped 5G 10G Tiktok
+3495326728.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Pure] ctx=【💛 NEW ARRIVAL 】 ZTP 100% Pure Turmeric Tea l Sugar-Free
+3504981217.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Carrefour] ctx=LPD - Org Orange Jam/Carrefour
+3507737212.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[HuiQu] ctx=HuiQu Black Gold Crispy Rice Cake Crab Flavor Roasted Meat Loaf Salty Yolk Puffed Snack Leisure Food Small Snack
+3517816300.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Ottogi] ctx=Ottogi Sweet Rice Twisted Doughnut Mix 215g (Korean Chapssal Donut)
+3534614892.SG | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[and] ctx=Many Blessings 1300g Milk Thousand Layer Toast Bread Whole Breakfast Meal Replacement Bread Snack Milk Bread
+3536486425.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Eng Bee Tin] ctx=Eng Bee Tin Mooncake 2-in-1 Emperors Choice: Snow Rose Petal 1 Egg + White Empress in tin can
+3575639249.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Star] ctx=Starbuck Whole Beans Coffee HOLIDAY Blend
+3763356119.MY | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Country Farm Organic] ctx=Country Farm Organic Extra Virgin Olive Oil 250ml (Assorted)
+3778977596.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Salazar] ctx=Hot vzdz97 Salazar Sweet Mixed Nuts Mooncake- SOLD PER PIECE
+3936964764.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[Mango] ctx=【High-quality】 ✘♛♘ Mill Yoghurt Drink Mango 180Ml
+4064021307.PH | food.brand | Brand: 商品对外使用的品牌名称 | field=title span=[berry] ctx=✢♨■ Diet Cereal Strawberry Yogurt Mix Fruit Oatmeal Granola Cereals Food Support Weight Loss

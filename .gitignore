@@ -1,0 +1,4 @@
+AutoPKG/
+__pycache__/
+*.pyc
+*.log

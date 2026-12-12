@@ -1,0 +1,252 @@
+{
+ "2385220693.VN": {
+  "state": "EXCLUDE",
+  "reason": "宝可梦集换式卡牌游戏套装",
+  "evidence_span": "Pokémon TCG: Scarlet Violet Booster"
+ },
+ "4120354826.PH": {
+  "state": "EXCLUDE",
+  "reason": "便携游戏机及移动电源设备",
+  "evidence_span": "Portable Retro Game Console"
+ },
+ "5428116120.TH": {
+  "state": "EXCLUDE",
+  "reason": "中泰语言词典图书",
+  "evidence_span": "หนังสือ พจนานุกรม จีน ไทย"
+ },
+ "2921594802.VN": {
+  "state": "EXCLUDE",
+  "reason": "汽车发动机故障诊断仪器",
+  "evidence_span": "Engine Failure Scanner OBD2 Scanner"
+ },
+ "5247451750.PH": {
+  "state": "EXCLUDE",
+  "reason": "木制储蓄盒及家居收纳用品",
+  "evidence_span": "Reusable Money Box Wooden Handmade"
+ },
+ "8393662186.ID": {
+  "state": "EXCLUDE",
+  "reason": "女士刺绣休闲外套服装",
+  "evidence_span": "Jazzela Embroidered Outerwear"
+ },
+ "1215968731.ID": {
+  "state": "EXCLUDE",
+  "reason": "折叠自行车交通用品",
+  "evidence_span": "Sepeda Lipat Java Neo 2 Alloy"
+ },
+ "4585381034.MY": {
+  "state": "EXCLUDE",
+  "reason": "切割绘图机替换刀片配件",
+  "evidence_span": "Cutting Plotter Replacement Blades"
+ },
+ "2379894377.VN": {
+  "state": "EXCLUDE",
+  "reason": "犬用防咬金属嘴套用品",
+  "evidence_span": "giỏ kim loại mõm chó"
+ },
+ "8284028386.ID": {
+  "state": "EXCLUDE",
+  "reason": "儿童及成人万圣节角色服装",
+  "evidence_span": "Kostum Maid Helloween Anak dan Dewasa"
+ },
+ "567544435.TH": {
+  "state": "EXCLUDE",
+  "reason": "游泳训练浮板运动用品",
+  "evidence_span": "Swimming Board Safari SP-004 Rabbit"
+ },
+ "215557119.SG": {
+  "state": "EXCLUDE",
+  "reason": "摩托车及户外运动骑行手套",
+  "evidence_span": "Bike Outdoor Sports Gloves"
+ },
+ "636740934.ID": {
+  "state": "EXCLUDE",
+  "reason": "直流电源适配器",
+  "evidence_span": "Adaptor 12v DC 10A"
+ },
+ "3448387608.PH": {
+  "state": "UNCERTAIN",
+  "reason": "明确为食用植物油但目标品类归属待定",
+  "evidence_span": "Kirkland Signature Vegetable Oil 2.84L"
+ },
+ "6411134010.ID": {
+  "state": "EXCLUDE",
+  "reason": "健康研究方法学图书",
+  "evidence_span": "Metodologi Penelitian Kesehatan"
+ },
+ "8299910255.ID": {
+  "state": "INCLUDE",
+  "reason": "明确为美禄风味加工香蕉甜点零食",
+  "evidence_span": "Pisang Lumer Milo Chuhasa"
+ },
+ "3282682249.PH": {
+  "state": "EXCLUDE",
+  "reason": "丰田汽车燃油过滤器配件",
+  "evidence_span": "Fuel Filter Part Number 23390-0L070"
+ },
+ "5709842587.ID": {
+  "state": "EXCLUDE",
+  "reason": "婴儿防蚊蚊帐用品",
+  "evidence_span": "Kelambu Bayi Murah Anti Nyamuk"
+ },
+ "4245311224.MY": {
+  "state": "EXCLUDE",
+  "reason": "汽车前部进气格栅配件",
+  "evidence_span": "Car Front Hood Kidney Double Line Grill"
+ },
+ "2364565377.VN": {
+  "state": "EXCLUDE",
+  "reason": "手腕脚踝负重健身器材",
+  "evidence_span": "Adjustable Wrist Weights"
+ },
+ "8620122583.ID": {
+  "state": "EXCLUDE",
+  "reason": "用于瘀伤的外用药物凝胶",
+  "evidence_span": "ThromboGel obat memar 10gr"
+ },
+ "1148264556.ID": {
+  "state": "EXCLUDE",
+  "reason": "玩具射击目标袋配件",
+  "evidence_span": "Target Pouch for Nerf Elite"
+ },
+ "3194329269.VN": {
+  "state": "EXCLUDE",
+  "reason": "圣诞树装饰挂钩用品",
+  "evidence_span": "Christmas Tree Decorating Hooks"
+ },
+ "5230042995.PH": {
+  "state": "EXCLUDE",
+  "reason": "烟雾报警器防护罩配件",
+  "evidence_span": "fire_alarm_type=[Smoke Detector]"
+ },
+ "3503528201.SG": {
+  "state": "EXCLUDE",
+  "reason": "美白牙膏口腔护理用品",
+  "evidence_span": "MUJI Medicated Whitening Toothpaste"
+ },
+ "1644852933.VN": {
+  "state": "EXCLUDE",
+  "reason": "车载便携折叠应急厕所用品",
+  "evidence_span": "Nhà Vệ Sinh Xe Ô Tô Di Động"
+ },
+ "5239156117.PH": {
+  "state": "EXCLUDE",
+  "reason": "水质及硬度检测仪器",
+  "evidence_span": "Water Quality Analyzer TDS Tester"
+ },
+ "4319700702.ID": {
+  "state": "EXCLUDE",
+  "reason": "氦气气球及场景装饰用品",
+  "evidence_span": "Balon Helium"
+ },
+ "3180949384.VN": {
+  "state": "EXCLUDE",
+  "reason": "衣物防霉防虫香包用品",
+  "evidence_span": "TÚI THƠM QUẦN ÁO CHỐNG NẤM MỐC"
+ },
+ "4332662391.ID": {
+  "state": "EXCLUDE",
+  "reason": "单反相机渐变滤镜配件",
+  "evidence_span": "SLR Kamera Bentuk Persegi Filter ND"
+ },
+ "371041319.MY": {
+  "state": "EXCLUDE",
+  "reason": "不锈钢伸缩抓痒按摩用品",
+  "evidence_span": "Bear Claw Back Scratcher"
+ },
+ "521062869.ID": {
+  "state": "EXCLUDE",
+  "reason": "头发拉直造型设备",
+  "evidence_span": "Hair Auto Straightener Salon"
+ },
+ "3171599443.VN": {
+  "state": "EXCLUDE",
+  "reason": "超声波电子驱蚊灯设备",
+  "evidence_span": "Ultrasonic Electronic Mosquito Repellent"
+ },
+ "4012638847.PH": {
+  "state": "EXCLUDE",
+  "reason": "佳能数码相机橡胶维修配件",
+  "evidence_span": "Digital Camera Repair Part"
+ },
+ "4331066866.ID": {
+  "state": "EXCLUDE",
+  "reason": "儿童声光互动玩具",
+  "evidence_span": "Mainan Goyang Suara dan Cahaya"
+ },
+ "5698999944.TH": {
+  "state": "EXCLUDE",
+  "reason": "自动伸缩棘轮行李固定绑带",
+  "evidence_span": "Retractable Auto Ratchet Strap"
+ },
+ "463080247.ID": {
+  "state": "EXCLUDE",
+  "reason": "入耳式有线耳机设备",
+  "evidence_span": "Earphone In Ear Headphone"
+ },
+ "3428436423.MY": {
+  "state": "EXCLUDE",
+  "reason": "西柚味烧酒属于酒精饮料",
+  "evidence_span": "Jinro Grapefruit Soju 360ML"
+ },
+ "2716147868.SG": {
+  "state": "EXCLUDE",
+  "reason": "电子礼品卡而非具体食品",
+  "evidence_span": "Unpackt S$30 e-Gift Card"
+ },
+ "2077242951.MY": {
+  "state": "EXCLUDE",
+  "reason": "婴幼儿遮阳帽服饰",
+  "evidence_span": "Baby Bucket Hat"
+ },
+ "137825648.SG": {
+  "state": "EXCLUDE",
+  "reason": "男士秋冬休闲鞋靴",
+  "evidence_span": "Men s Boots Breathable"
+ },
+ "5206024614.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车LED尾部制动灯配件",
+  "evidence_span": "Rear Stop Tail Third Brake Light Lamp"
+ },
+ "3196484152.MY": {
+  "state": "EXCLUDE",
+  "reason": "汽车及机械喷漆用气动喷枪",
+  "evidence_span": "JAPAN MUZI PNEUMATIC SPRAY GUN"
+ },
+ "3964862177.PH": {
+  "state": "EXCLUDE",
+  "reason": "自拍杆及三脚架摄影配件",
+  "evidence_span": "Selfie Stick tripod monopod stand"
+ },
+ "145438122.SG": {
+  "state": "EXCLUDE",
+  "reason": "韩式时尚西装外套",
+  "evidence_span": "Korean Korea fashion suit jackets"
+ },
+ "438987070.ID": {
+  "state": "EXCLUDE",
+  "reason": "本田摩托车遥控钥匙硅胶保护套",
+  "evidence_span": "Silikon Remote Kunci Honda Pcx"
+ },
+ "4243519982.MY": {
+  "state": "EXCLUDE",
+  "reason": "汽车动力转向系统储油壶配件",
+  "evidence_span": "Power Steering Pump Oil Tank"
+ },
+ "1384618754.ID": {
+  "state": "EXCLUDE",
+  "reason": "伊莱克斯冰箱家电",
+  "evidence_span": "kulkas Electrolux EBB 3500 MG"
+ },
+ "6160864129.ID": {
+  "state": "EXCLUDE",
+  "reason": "儿童发光星形毛绒玩具",
+  "evidence_span": "Boneka Bintang LED"
+ },
+ "4704240537.ID": {
+  "state": "EXCLUDE",
+  "reason": "纯棉卡通儿童毛巾用品",
+  "evidence_span": "Katun Murni Handuk Kecil"
+ }
+}

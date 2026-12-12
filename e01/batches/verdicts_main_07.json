@@ -1,0 +1,252 @@
+{
+ "5800754342.TH": {
+  "state": "EXCLUDE",
+  "reason": "文件分类收纳文具",
+  "evidence_span": "stationery_filing_type=[Document Box File]"
+ },
+ "1486078681.PH": {
+  "state": "EXCLUDE",
+  "reason": "水龙头过滤净水设备",
+  "evidence_span": "Kitchen Tap Water Filter"
+ },
+ "4685336809.MY": {
+  "state": "EXCLUDE",
+  "reason": "遥控车电池低电压报警器",
+  "evidence_span": "Lipo battery low voltage alarm"
+ },
+ "3539228725.SG": {
+  "state": "EXCLUDE",
+  "reason": "眼镜防滑鼻托配件",
+  "evidence_span": "Glasses Nose Pad Non-slip Nosepads"
+ },
+ "304246843.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车应急警示灯设备",
+  "evidence_span": "Emergency Warning Car Strobe Light"
+ },
+ "7552608482.ID": {
+  "state": "EXCLUDE",
+  "reason": "印尼语杂志出版物",
+  "evidence_span": "Majalah Tempo Ed 12-18 Juni 2023"
+ },
+ "2871175304.SG": {
+  "state": "EXCLUDE",
+  "reason": "不锈钢保温摇摇杯及水瓶",
+  "evidence_span": "26oz Shaker Cup Water Bottle"
+ },
+ "5058248949.PH": {
+  "state": "EXCLUDE",
+  "reason": "DJ控制器表面保护膜",
+  "evidence_span": "DJ Controller Disc Player Film"
+ },
+ "3759665063.TH": {
+  "state": "EXCLUDE",
+  "reason": "汽车启动系统配件",
+  "evidence_span": "Starter Battery Pack"
+ },
+ "4986467582.PH": {
+  "state": "EXCLUDE",
+  "reason": "壁挂式木制钥匙收纳盒",
+  "evidence_span": "Wall Wooden Key Storage Box"
+ },
+ "8710288685.ID": {
+  "state": "EXCLUDE",
+  "reason": "汽车车轴盖配件",
+  "evidence_span": "DOP AS RODA UNTUK MOBIL HILUX REVO"
+ },
+ "3013746793.SG": {
+  "state": "EXCLUDE",
+  "reason": "切配鲜包菜不属于目标食品成品",
+  "evidence_span": "Cut Vegetables] D10 Cabbage 包菜"
+ },
+ "1353518469.VN": {
+  "state": "EXCLUDE",
+  "reason": "女士高腰西裤服装",
+  "evidence_span": "Cạp Cao Quần Tây Nữ"
+ },
+ "5240159762.PH": {
+  "state": "EXCLUDE",
+  "reason": "男童宗教主题角色服装",
+  "evidence_span": "BIBLICAL SAINTS COSTUMES FOR BOYS"
+ },
+ "5207740032.PH": {
+  "state": "EXCLUDE",
+  "reason": "软件及物联网设备定制开发服务",
+  "evidence_span": "ERP藍牙app小程序開發定製"
+ },
+ "536870698.VN": {
+  "state": "EXCLUDE",
+  "reason": "冰球球杆运动器材",
+  "evidence_span": "Gậy chơi Khuc Côn Cầu Sân Băng"
+ },
+ "3191380944.VN": {
+  "state": "EXCLUDE",
+  "reason": "户外导航指南针设备",
+  "evidence_span": "SUUNTO Multifunctional Compass"
+ },
+ "4405744880.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车车门及内饰拆卸工具",
+  "evidence_span": "Car Door Removal Tool"
+ },
+ "2591177012.PH": {
+  "state": "EXCLUDE",
+  "reason": "电脑椅及办公座椅家具",
+  "evidence_span": "Student Desk Chair Reclining Office Chair"
+ },
+ "3542942025.SG": {
+  "state": "EXCLUDE",
+  "reason": "镀金胸针及首饰配件",
+  "evidence_span": "Fashion Jewelry Accessories"
+ },
+ "2596687864.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车橡胶限位及垫高配件",
+  "evidence_span": "WIGO RUBBER STOPPER / LIFTER"
+ },
+ "8627120813.ID": {
+  "state": "EXCLUDE",
+  "reason": "便签纸及办公文具",
+  "evidence_span": "stationery_flag_type=[Sticky Notes]"
+ },
+ "3553642207.SG": {
+  "state": "EXCLUDE",
+  "reason": "幼童牛仔背带裤服装",
+  "evidence_span": "Denim Clothing Overalls Dungarees"
+ },
+ "171943212.PH": {
+  "state": "EXCLUDE",
+  "reason": "电脑USB摄像头设备",
+  "evidence_span": "USB 2.0 PC Webcam"
+ },
+ "1006322031.SG": {
+  "state": "INCLUDE",
+  "reason": "冻干苹果脆片属于加工休闲食品",
+  "evidence_span": "Freeze-Dried - Fruit Crisps Fuji Apples"
+ },
+ "114074600.TH": {
+  "state": "EXCLUDE",
+  "reason": "解压益智玩具",
+  "evidence_span": "Fidget Cube"
+ },
+ "2653370278.VN": {
+  "state": "UNCERTAIN",
+  "reason": "洛神花浓缩汁的饮用或加工用途不明",
+  "evidence_span": "Nước Cốt Atiso Đỏ 500g"
+ },
+ "2500278664.SG": {
+  "state": "EXCLUDE",
+  "reason": "辅助行走医用拐杖",
+  "evidence_span": "Walking Aid Crutches"
+ },
+ "2655337784.SG": {
+  "state": "EXCLUDE",
+  "reason": "节日红包及礼品包装用品",
+  "evidence_span": "Ramadan Packet Raya Envelope"
+ },
+ "5062551692.PH": {
+  "state": "EXCLUDE",
+  "reason": "工业拉力试验机夹具",
+  "evidence_span": "Tensile testing machine fixture"
+ },
+ "4476949972.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车音响安装面框配件",
+  "evidence_span": "Car Radio Fascia"
+ },
+ "4725333958.MY": {
+  "state": "EXCLUDE",
+  "reason": "汽车挡风玻璃拆卸工具",
+  "evidence_span": "Windshield Removal Tools Kit"
+ },
+ "5274387132.PH": {
+  "state": "EXCLUDE",
+  "reason": "儿童滑板车及学步玩具",
+  "evidence_span": "childrens scooter can sit and push"
+ },
+ "4736880353.ID": {
+  "state": "EXCLUDE",
+  "reason": "婴幼儿尿布及护理用品",
+  "evidence_span": "Bantalan Popok Sekali Pakai"
+ },
+ "3543767917.SG": {
+  "state": "EXCLUDE",
+  "reason": "电子设备散热风扇及外壳",
+  "evidence_span": "Active Cooling PWM Fan"
+ },
+ "3460710092.SG": {
+  "state": "EXCLUDE",
+  "reason": "韩国米酒制作套装不属目标五类",
+  "evidence_span": "Makgeolli Making Kit"
+ },
+ "5171830754.PH": {
+  "state": "EXCLUDE",
+  "reason": "智能手表替换表带",
+  "evidence_span": "Strap for Huawei Watch Fit 3"
+ },
+ "3985747289.PH": {
+  "state": "EXCLUDE",
+  "reason": "电脑独立显卡硬件",
+  "evidence_span": "8GB GDDR6 Graphics Card 3060Ti"
+ },
+ "4041899386.PH": {
+  "state": "EXCLUDE",
+  "reason": "日抛近视隐形眼镜",
+  "evidence_span": "Soft Hydrophilic Contact Lenses"
+ },
+ "5114567897.PH": {
+  "state": "EXCLUDE",
+  "reason": "汽车导航及行车记录设备",
+  "evidence_span": "navigation intelligent car recorder"
+ },
+ "5243185182.PH": {
+  "state": "EXCLUDE",
+  "reason": "韩式烧烤盘烹饪器具",
+  "evidence_span": "Korean Style Stone BBQ Pan"
+ },
+ "412296135.ID": {
+  "state": "EXCLUDE",
+  "reason": "电子烟用充电电池",
+  "evidence_span": "18650 2600mAh 3.7V"
+ },
+ "2184951671.PH": {
+  "state": "EXCLUDE",
+  "reason": "摩托车制动系统维修配件",
+  "evidence_span": "Motorcycle Brake Master Repair Kit"
+ },
+ "4221186988.MY": {
+  "state": "EXCLUDE",
+  "reason": "板球训练球棒运动器材",
+  "evidence_span": "SG Cricket Catching Practice Bat"
+ },
+ "3211210258.SG": {
+  "state": "EXCLUDE",
+  "reason": "便携式折叠蓝牙键盘",
+  "evidence_span": "Foldable Bluetooth Keyboard with Touchpad"
+ },
+ "481332519.MY": {
+  "state": "EXCLUDE",
+  "reason": "手持无线吸尘器设备",
+  "evidence_span": "Handheld Wireless Vacuum Cleaner"
+ },
+ "258035991.PH": {
+  "state": "EXCLUDE",
+  "reason": "电子消费券而非具体食品商品",
+  "evidence_span": "P300 Worth Voucher (SMS eVoucher)"
+ },
+ "103126445.SG": {
+  "state": "EXCLUDE",
+  "reason": "汽车制动液非食品",
+  "evidence_span": "DOT 3 BRAKE FLUID 500ml"
+ },
+ "6393490681.ID": {
+  "state": "EXCLUDE",
+  "reason": "卧室照明装饰灯具",
+  "evidence_span": "Lampu Modern Minimalis"
+ },
+ "163153187.MY": {
+  "state": "EXCLUDE",
+  "reason": "射频识别门禁卡用品",
+  "evidence_span": "RFID Access Card Tag ID Proximity Card"
+ }
+}

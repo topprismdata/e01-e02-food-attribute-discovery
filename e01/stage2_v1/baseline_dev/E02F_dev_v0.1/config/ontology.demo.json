@@ -1,0 +1,10 @@
+{
+  "status":"SYNTHETIC_SUBSET_NOT_REF_N",
+  "attributes": {
+    "food.total_fat":{"kind":"QUANTITATIVE_CLAIM","unit":"g","basis":["PER_100_G","PER_100_ML","PER_SERVING","PER_PACKAGE"],"subject":["PRODUCT","VARIANT"],"pattern":"(?i)(total\\s+fat|fat,\\s*total)"},
+    "food.caffeine_content":{"kind":"QUANTITATIVE_CLAIM","unit":"mg","basis":["PER_100_G","PER_100_ML","PER_SERVING","PER_PACKAGE"],"subject":["PRODUCT","VARIANT"],"pattern":"(?i)caffeine"},
+    "food.caffeine_claim":{"kind":"QUALITATIVE_CLAIM","unit":null,"basis":["NONE"],"subject":["PRODUCT","VARIANT"],"pattern":"(?i)caffeine[- ]free"},
+    "food.net_mass":{"kind":"QUANTITATIVE_CLAIM","unit":"g","basis":["NONE"],"subject":["UNIT","CASE"],"pattern":"(?i)net\\s+(mass|weight)"},
+    "food.net_count":{"kind":"QUANTITATIVE_CLAIM","unit":"items","basis":["NONE"],"subject":["CASE"],"pattern":"(?i)contains"}
+  }
+}

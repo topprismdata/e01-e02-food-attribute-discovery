@@ -1,0 +1,295 @@
+{"product_id": "1871448962.MY", "original_attribute_id": "food.allergen_statement", "applied_decision": "ACCEPT", "final_attribute_id": "food.allergen_statement", "reason": "明确属于致敏原声明，但片段截断，正式记录应补全原文并区分可能含有与明确含有。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.allergen_statement", "applied_decision": "ACCEPT", "final_attribute_id": "food.allergen_statement", "reason": "明确声明商品含椰子及乳蛋白致敏原，正式记录应补全Milk Protein。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.allergen_statement", "applied_decision": "ACCEPT", "final_attribute_id": "food.allergen_statement", "reason": "明确属于商品致敏原声明，正式记录应补全Soybean and Gluten。"}
+{"product_id": "1360999954.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1557733839.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1612558717.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1694390766.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2044205910.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2104729513.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2116028836.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "213934032.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2147163409.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2231397486.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2261218635.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2297144606.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2339527353.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2409900724.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2461613313.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2779263424.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2862959639.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2878378525.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2961961012.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "2989683204.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3007033864.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "301154922.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3062378462.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "314906781.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3333307112.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "344838991.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3470522713.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3481537069.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "3495326728.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3504981217.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3507737212.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3517816300.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3534614892.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3536486425.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3575639249.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3763356119.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3778977596.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "3936964764.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "4064021307.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "4110529415.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "412990256.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "4705346942.MY", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "5018140477.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "5096393770.TH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "5146250338.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "5218216497.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "7934976406.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "7936112903.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "7949848146.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "7969442018.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "8324626115.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "8719012415.ID", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "886288413.VN", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "893488107.TH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "EXPLICIT"}
+{"product_id": "901910023.PH", "original_attribute_id": "food.brand", "applied_decision": "REPLACED_BY_INDEPENDENT_BRAND", "independent_brand_state": "NOT_FOUND"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.caffeine_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.caffeine_claim", "reason": "商品dietary_needs字段明确声明Caffeine Free，仅支持无咖啡因声明，不证明定量含量。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.caffeine_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.caffeine_claim", "reason": "商品规格明确列出Caffeine Free，支持咖啡因声明属性。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.carbohydrate", "applied_decision": "ACCEPT", "final_attribute_id": "food.carbohydrate", "reason": "营养信息明确列出Carbohydrate及克数，支持定量总碳水化合物属性；计量基准仍须完整提取。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.carbonation", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "SPARKLING位于商家多类商品推广标签中，并非该方便面的含气状态声明。"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "商品dietary_needs字段明确声明Halal。"}
+{"product_id": "1557733839.VN", "original_attribute_id": "food.dietary_claim", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "vegan出现在与其他发酵菌种产品比较的语境中，并非当前商品的饮食声明。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "商品规格明确列出Halal饮食声明。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "椰奶粉商品dietary_needs字段明确声明Halal。"}
+{"product_id": "2116028836.PH", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "烧烤调味酱商品规格明确列出Halal声明。"}
+{"product_id": "2297144606.SG", "original_attribute_id": "food.dietary_claim", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "片段疑似品牌整体宣传，缺少明确指向当前蛋黄酱商品的主体证据。"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "燕麦奶商品dietary_needs字段明确声明Vegan。"}
+{"product_id": "3062378462.MY", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "谷物早餐商品规格明确列出Halal饮食声明。"}
+{"product_id": "3470522713.SG", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "商品dietary_needs字段明确声明Gluten Free，支持饮食声明属性。"}
+{"product_id": "3763356119.MY", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "食用油商品规格明确声明Halal，但不单独证明各变体均获得认证。"}
+{"product_id": "4705346942.MY", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "鱼肉脆片商品规格明确列出Halal声明。"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "牛奶商品dietary_needs字段明确声明Halal。"}
+{"product_id": "5146250338.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "胶囊咖啡商品规格明确列出Halal饮食声明。"}
+{"product_id": "5218216497.PH", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "牛肉萨莫萨商品规格明确声明Halal。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "方便面商品dietary_needs字段明确声明Halal。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "美禄冲调饮品规格明确列出HALAL声明。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "商品描述明确声明Vegan product，主体为当前食品。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "商品描述明确声明产品获得Halal认证，支持声明属性，但不独立验证认证真实性。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "面条商品dietary_needs字段明确列出HALAL声明。"}
+{"product_id": "7934976406.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "Produk HALAL MUI明确声明当前蚝油商品的清真认证信息。"}
+{"product_id": "7936112903.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "SERTIFIKASI HALAL明确指向Aoka面包商品的清真认证声明。"}
+{"product_id": "8324626115.ID", "original_attribute_id": "food.dietary_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.dietary_claim", "reason": "PRODUK HALAL明确声明当前布丁商品为清真食品。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.energy", "applied_decision": "ACCEPT", "final_attribute_id": "food.energy", "reason": "营养表明确声明每100g能量约201kJ，并另列每份能量252kJ，数值、单位及计量基准均有支持。"}
+{"product_id": "3517816300.SG", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "商品规格明确声明Trans fat Free，支持无反式脂肪声明，不证明定量含量。"}
+{"product_id": "3536486425.PH", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "月饼商品dietary_needs字段明确列出无反式脂肪声明。"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "规格明确声明Low Fat，但与Full Cream字段存在潜在冲突，仅确认声明存在，不确认实际脂肪含量。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "方便面商品规格明确列出无反式脂肪声明。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "面条商品规格明确声明无反式脂肪，同时存在无饱和脂肪声明。"}
+{"product_id": "901910023.PH", "original_attribute_id": "food.fat_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.fat_claim", "reason": "商品dietary_needs字段明确列出Low Fat，支持低脂声明属性。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "flavor字段具有巧克力、摩卡、香草三个有效风味选项，正式证据应包含字段值。"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "flavor字段明确声明Chocolate，支持商品巧克力风味。"}
+{"product_id": "1557733839.VN", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "flavor字段实际承载发酵菌种类别及包装数量选项，并非食品风味。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "hương vị ngọt thanh明确描述当前康普茶的清甜口味，应扩展片段至完整描述。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Flavor是Flavorful的局部子串，Naturally Flavorful属于泛化美味宣传，未明确具体风味。"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.flavor", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "flavor字段实际值为500g，表达商品标示重量而非风味，应使用完整数值及单位作为证据。"}
+{"product_id": "2104729513.PH", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "商品规格flavor字段明确声明Coffee，支持咖啡风味声明，但不推断实际含咖啡成分。"}
+{"product_id": "213934032.VN", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "该段描述日本消费者普遍偏好的天然风味，并非当前味醂商品的具体风味。"}
+{"product_id": "2461613313.SG", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "Milk_Formula_Flavor字段明确声明Vanilla，支持香草风味，不属于牛奶风味子属性。"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "商品描述明确列出草莓、覆盆子、橙子及葡萄四种果酱风味选项。"}
+{"product_id": "2779263424.MY", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "Chaoshan Specialty Flavor明确描述潮汕特色风味，正式证据应保留完整地域风味描述。"}
+{"product_id": "2839025409.VN", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Mặc định意为默认选项，未提供实际风味值。"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "该片段讨论搭配冲调时咖啡及茶的风味，并非燕麦奶自身风味，属于主体错位。"}
+{"product_id": "3007033864.SG", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "flavor是flavorful的局部子串，泛化美味描述未明确具体风味，杏仁成分也不能直接替代风味声明。"}
+{"product_id": "3062378462.MY", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Flavor字段后仅有占位符，未填写任何有效风味值。"}
+{"product_id": "314906781.SG", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "various flavors仅泛称多种风味，未明确具体口味或确定的混合风味商品选项。"}
+{"product_id": "3206745077.SG", "original_attribute_id": "food.flavor", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.sugar_claim", "reason": "flavor字段实际区分含糖与无糖商品变体，而非不同风味，应分别保留对应糖声明。"}
+{"product_id": "3333307112.SG", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "intense flavor profile仅泛称咖啡风味浓郁，未提供可明确识别的具体风味值。"}
+{"product_id": "344838991.SG", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "flavor字段明确声明Tomato，支持商品番茄风味。"}
+{"product_id": "3481537069.SG", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "flavor字段多个选项明确包含Longan，支持龙眼风味声明。"}
+{"product_id": "3507737212.SG", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "Crab Flavor明确描述脆米糕的蟹肉风味，不证明实际含蟹肉成分。"}
+{"product_id": "3534614892.SG", "original_attribute_id": "food.flavor", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "flavor字段实际承载不同重量及袋数的销售规格，支持变体标示重量，而非不同风味。"}
+{"product_id": "3536486425.PH", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "Assorted Flavours明确声明该月饼组合包含混合口味，但不能据此确定每种具体风味。"}
+{"product_id": "3763356119.MY", "original_attribute_id": "food.flavor", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.oil_type", "reason": "Flavor字段实际列出鳄梨油、椰子油、橄榄油等不同食用油种类，而非风味。"}
+{"product_id": "451156664.VN", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "flavor字段明确列出紫糯米、奶酪及百香果口味选项。"}
+{"product_id": "4705346942.MY", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Not Specified明确表示风味未指定，不构成有效风味证据。"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "vibrant flavors属于果汁产品泛化营销描述，未指明当前商品的具体风味。"}
+{"product_id": "5018140477.PH", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "商品组合选项明确包含mixed flavor，支持混合口味声明，但不能确定各具体风味。"}
+{"product_id": "5146250338.ID", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "胶囊咖啡规格明确声明Chocolate风味，不据此推断实际含巧克力。"}
+{"product_id": "5218216497.PH", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "上下文明确描述当前萨莫萨食品的savory及spiced beef口味，应扩展证据片段至完整风味描述。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "当前flavor字段值为Not Specified，无有效风味证据；其他变体字段中的风味可另行补录。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "Cokelat为印尼语巧克力，规格字段明确声明该商品风味。"}
+{"product_id": "7936112903.ID", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "规格明确列出蓝莓、巧克力、榴莲、奶酪等风味选项，但EXTRA PACK不是有效风味值。"}
+{"product_id": "8324626115.ID", "original_attribute_id": "food.flavor", "applied_decision": "ACCEPT", "final_attribute_id": "food.flavor", "reason": "布丁商品规格flavor字段明确声明Chocolate风味。"}
+{"product_id": "901910023.PH", "original_attribute_id": "food.flavor", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "该段属于品牌整体健康饮食理念宣传，未声明当前商品的具体风味。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.form", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Powder属于配料Baking Powder的名称，不能证明松饼预拌商品自身的物理形态。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.form", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Powder描述配料Organic Garlic Powder的形态，不是当前意大利面酱商品的物理形态。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.form", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Powder属于巧克力配料Cocoa Powder的名称，不能据此认定商品为粉末状。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.form", "applied_decision": "ACCEPT", "final_attribute_id": "food.form", "reason": "Coconut Milk Powder明确描述当前椰奶粉商品自身的粉末形态。"}
+{"product_id": "314906781.SG", "original_attribute_id": "food.form", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "powder描述麻薯馅料中的绿茶粉配料形态，并非麻薯商品自身的物理形态。"}
+{"product_id": "3206745077.SG", "original_attribute_id": "food.form", "applied_decision": "ACCEPT", "final_attribute_id": "food.form", "reason": "标题Jobs tears powder及中文多处粉类描述明确支持商品自身为粉末形态。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.form", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Powder描述配料Soy Sauce Powder的形态，不能证明米果商品自身为粉末状。"}
+{"product_id": "1360999954.VN", "original_attribute_id": "food.grain_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.grain_type", "reason": "Gạo明确指大米，Gạo tấm为碎米，大米属于粮食种类，碎米属于加工形态。"}
+{"product_id": "4064021307.PH", "original_attribute_id": "food.grain_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.grain_type", "reason": "Oatmeal明确标识商品中的燕麦谷物类型，可确认燕麦类别，但不能据此推断具体品种或含量。"}
+{"product_id": "4110529415.MY", "original_attribute_id": "food.grain_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.grain_type", "reason": "Oatmeal明确标识燕麦粮食类型，但不证明具体燕麦品种或含量。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.grain_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.grain_type", "reason": "Brown Rice明确支持大米粮食类型，其中Brown属于加工特征，应与粮食种类区分。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Vanilla Mug Cake Ingredients后列出具体成分及对应营养信息，当前上下文支持商品配料表，正式证据应包含完整列表。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.ingredients", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Thành phần后主要列出有机酸、维生素及酶等组成成分，无法可靠确认其为商品实际投料配料表。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Ingredients标签后明确列出糖、棕榈仁脂、可可粉等商品配料，应保留完整列表。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "明确列出椰奶、麦芽糊精及酪蛋白酸钠，属于当前椰奶粉商品配料表。"}
+{"product_id": "2231397486.VN", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Thành phần后明确列出巴氏杀菌乳、乳脂奶油、盐及稳定剂等商品配料。"}
+{"product_id": "3504981217.SG", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Ingredient标签后明确列出蔗糖、有机橙子、果胶及柠檬酸等商品配料。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Ingredients明确列出有机乳和有机糖，属于当前炼乳商品配料表。"}
+{"product_id": "886288413.VN", "original_attribute_id": "food.ingredients", "applied_decision": "ACCEPT", "final_attribute_id": "food.ingredients", "reason": "Thành phần明确列出奶粉、糖、纯净水及维生素，应与后续营养信息分开截取。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.key_ingredient", "applied_decision": "ACCEPT", "final_attribute_id": "food.key_ingredient", "reason": "Made from 100% Fresh Coconut明确突出新鲜椰子为关键原料，应扩展至完整声明，不据此认定成品椰子含量为100%。"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.key_ingredient", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.dietary_claim", "reason": "100% nguồn gốc thực vật表示百分百植物来源，支持植物基饮食声明，但未指明具体关键成分。"}
+{"product_id": "2961961012.VN", "original_attribute_id": "food.key_ingredient", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.milk_ingredient", "reason": "100% từ sữa明确声明商品以乳为原料，适用更具体的乳成分子属性，应补全原文片段，不重复计分。"}
+{"product_id": "344838991.SG", "original_attribute_id": "food.key_ingredient", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "100% natural仅为天然属性宣传，不是具体成分名称；相邻made with organic tomatoes可另行提取为关键成分证据。"}
+{"product_id": "3495326728.SG", "original_attribute_id": "food.key_ingredient", "applied_decision": "ACCEPT", "final_attribute_id": "food.key_ingredient", "reason": "100% Pure Turmeric Tea完整语境明确突出姜黄原料，应扩展片段至Turmeric，不据此独立验证纯度。"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.key_ingredient", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "100% natural juices属于泛化天然果汁宣传，未明确声明当前商品的具体关键成分。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.key_ingredient", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "100% AUTHENTIC描述商家所售韩国商品的真实性，不涉及当前方便面的实际成分。"}
+{"product_id": "8324626115.ID", "original_attribute_id": "food.key_ingredient", "applied_decision": "ACCEPT", "final_attribute_id": "food.key_ingredient", "reason": "Di buat dari及100%gula asli明确突出使用真正的糖作为原料，不证明糖占成品质量的100%。"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.lactose_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.lactose_claim", "reason": "không lactose明确声明不含乳糖，仅支持定性乳糖声明，不证明定量乳糖含量。"}
+{"product_id": "1912749036.PH", "original_attribute_id": "food.milk_ingredient", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Coconut Milk为植物来源椰奶，不属于牛奶成分；同一配料表中的Sodium Caseinate可另行作为乳成分证据。"}
+{"product_id": "2297144606.SG", "original_attribute_id": "food.milk_ingredient", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Soy milk为植物来源豆奶，不能作为牛奶或乳源成分证据。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.milk_ingredient", "applied_decision": "ACCEPT", "final_attribute_id": "food.milk_ingredient", "reason": "Ingredients: Organic Milk明确将有机乳列为商品实际配料，支持乳成分属性。"}
+{"product_id": "7949848146.ID", "original_attribute_id": "food.milk_ingredient", "applied_decision": "ACCEPT", "final_attribute_id": "food.milk_ingredient", "reason": "Made With Fresh Milk明确声明商品使用鲜乳原料，应补全声明片段，不据此推断定量乳成分含量。"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "4x23.5g明确声明每件谷物棒质量23.5g及组合数量，应保留完整包装层级，归入净质量子属性。"}
+{"product_id": "1612558717.MY", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "标题1kg为面包糠商品标示质量，适用净质量子属性，不重复计入Net Content。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "330ML明确为康普茶商品标示容量，适用净体积子属性。"}
+{"product_id": "1694390766.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "300g为奶酪商品标示质量，适用净质量子属性，但不能据此推断沥干重量。"}
+{"product_id": "1743063992.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "220ml明确为每袋牛奶的标示容量，48袋为外层组合数量，应保留单件与整箱层级区别。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "220g为当前巧克力商品标示质量，适用净质量子属性。"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "Net content: 500g明确声明商品净质量，适用净质量子属性。"}
+{"product_id": "2104729513.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "1L为燕麦奶商品标示容量，适用净体积子属性。"}
+{"product_id": "2116028836.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "580g为烧烤调味酱商品标示质量，适用净质量子属性，不应换算为体积。"}
+{"product_id": "213934032.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "600ML为味醂商品标示容量，适用净体积子属性。"}
+{"product_id": "2147163409.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "680g明确标示意大利面酱商品质量，与标题24oz并列，应归入净质量子属性。"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "361g为草莓果酱商品标示质量，适用净质量子属性。"}
+{"product_id": "2839025409.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "Chai 450G明确表示每瓶辣椒酱标示质量450g，应保留两瓶组合的包装层级。"}
+{"product_id": "3007033864.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "300ml为杏仁奶商品标示容量，适用净体积子属性。"}
+{"product_id": "301154922.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "2KG为大米商品标示质量，适用净质量子属性。"}
+{"product_id": "3495326728.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "Net Weight: 2g x 30 tea bags明确声明每袋茶净质量2g，应保留完整规格；30袋可另行登记净数量。"}
+{"product_id": "3936964764.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "180Ml为芒果酸奶饮料商品标示容量，适用净体积子属性。"}
+{"product_id": "4110529415.MY", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "Total net content=[720g]明确声明商品总净质量，应归入净质量子属性。"}
+{"product_id": "412990256.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "525g为谷物早餐商品标示质量，适用净质量子属性。"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "3L为橙子胡萝卜饮料商品标示容量，适用净体积子属性。"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "1L为巧克力牛奶商品标示容量，适用净体积子属性。"}
+{"product_id": "5096393770.TH", "original_attribute_id": "food.net_content", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "10PCS仅明确SIZE销售规格数量，无法区分内容物净数量与独立包装数量，不宜直接计入净含量。"}
+{"product_id": "5218216497.PH", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_count", "reason": "Lollipop Size明确列出10件、2件及6件食品数量选项，支持商品净数量属性，应保留变体范围。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "标题800 g明确声明袋装美禄商品标示质量，适用净质量子属性；与其他字段的重量差异应另行核查。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.net_content", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Unit: 1 pcs描述单个销售包装单位，不证明包装内实际食品净数量，也不属于净质量或净体积。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "净重明确声明米果商品净质量280g，适用净质量子属性。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "397g为有机炼乳商品标示质量，适用净质量子属性，不重复计入结构性父属性。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "1kg为面条商品标示质量，应归入净质量子属性，不重复计入结构性父属性。"}
+{"product_id": "7934976406.ID", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.volume", "reason": "510ML为蚝油商品标示容量，适用净体积子属性。"}
+{"product_id": "886288413.VN", "original_attribute_id": "food.net_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.net_mass", "reason": "Mỗi Lon 1kg明确声明每罐炼乳质量为1kg，应保留六罐组合包装层级。"}
+{"product_id": "5096393770.TH", "original_attribute_id": "food.net_count", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "SIZE字段仅标示10PCS，无法明确数量对应食品内容物还是销售包装单位。"}
+{"product_id": "5218216497.PH", "original_attribute_id": "food.net_count", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_count", "reason": "Lollipop Size明确列出10件、2件及6件食品数量选项，支持净数量属性。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.net_count", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Unit: 1 pcs描述单个销售包装单位，不能证明包装内食品的实际净数量。"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "4x23.5g明确标示每件谷物棒质量为23.5g，应保留完整组合规格。"}
+{"product_id": "1612558717.MY", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "标题1kg明确标示面包糠商品质量，支持净质量属性。"}
+{"product_id": "1694390766.PH", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "300g为奶酪商品标示质量，支持净质量属性，但不能据此确定沥干重量。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "220g明确标示当前巧克力商品质量，并非配料或食谱用量。"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "Net content: 500g直接声明当前糯米粉商品净质量。"}
+{"product_id": "2116028836.PH", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "580g为当前烧烤调味酱商品标示质量。"}
+{"product_id": "2147163409.SG", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "标题24oz 680g明确标示意大利面酱商品质量，应保留原始计量表达。"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "361g为草莓果酱商品标示质量，支持净质量属性。"}
+{"product_id": "2839025409.VN", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "Chai 450G明确标示每瓶辣椒酱质量450g，应与两瓶组合数量区分。"}
+{"product_id": "301154922.SG", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "2KG明确标示当前大米商品质量。"}
+{"product_id": "3495326728.SG", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "Net Weight: 2g x 30 tea bags明确声明每袋茶净质量2g，应保留完整组合规格。"}
+{"product_id": "4110529415.MY", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "Total net content=[720g]直接声明商品总净质量720g。"}
+{"product_id": "412990256.PH", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "525g明确标示当前谷物早餐商品质量。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "标题明确标示袋装美禄商品质量800g，仅确认该声明存在，不独立确认实际净质量。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "净重标签明确声明当前米果商品净质量为280g。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "397g明确标示当前有机炼乳商品质量。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "1kg为当前面条商品标示质量，支持净质量属性。"}
+{"product_id": "886288413.VN", "original_attribute_id": "food.net_mass", "applied_decision": "ACCEPT", "final_attribute_id": "food.net_mass", "reason": "Mỗi Lon 1kg明确声明每罐炼乳质量1kg，不应误认为六罐组合总质量。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.oil_type", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "Olive Oil仅为意大利面酱配料表中的油脂成分，不代表商品自身的油脂类型。"}
+{"product_id": "3763356119.MY", "original_attribute_id": "food.oil_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.oil_type", "reason": "Extra Virgin Olive Oil明确描述商品自身为特级初榨橄榄油，支持油脂种类属性。"}
+{"product_id": "1360999954.VN", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Xuất xứ : Việt Nam明确声明当前碎米商品原产国为越南，应保留完整字段值。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.origin_country", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "该段描述康普茶约两千年前起源于远东的历史，并非当前商品原产国声明。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Country of Origin : Malaysia明确声明当前巧克力商品原产国为马来西亚。"}
+{"product_id": "2461613313.SG", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Made in Netherlands明确声明商品生产国为荷兰，Nestle Australia不应误作原产国。"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "made in USA明确提供果酱商品的美国制造来源声明，应补全国家名称片段。"}
+{"product_id": "2961961012.VN", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Xuất xứ: Ai Cập明确声明当前奶酪商品原产国为埃及。"}
+{"product_id": "3504981217.SG", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Country of Origin : FRANCE明确声明当前橙子果酱商品原产国为法国。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "made in the USA直接修饰当前California Farms炼乳商品，支持美国原产声明。"}
+{"product_id": "886288413.VN", "original_attribute_id": "food.origin_country", "applied_decision": "ACCEPT", "final_attribute_id": "food.origin_country", "reason": "Xuất xứ: Malaysia明确声明当前炼乳商品原产国为马来西亚。"}
+{"product_id": "2261218635.SG", "original_attribute_id": "food.packaging_type", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "标题同时出现Squeeze Bottle与2 Bags，包装类型及层级存在歧义，不能可靠确认瓶装属性。"}
+{"product_id": "2409900724.SG", "original_attribute_id": "food.packaging_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.packaging_type", "reason": "230ml * 2 Bottles明确声明烧烤酱采用瓶装，并包含两瓶组合规格。"}
+{"product_id": "2779263424.MY", "original_attribute_id": "food.packaging_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.packaging_type", "reason": "Three Bottles Of Runpeng Garlic And Chili Sauce明确指向当前调味酱的瓶装形式。"}
+{"product_id": "3536486425.PH", "original_attribute_id": "food.packaging_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.packaging_type", "reason": "in tin can明确声明当前月饼组合使用金属罐包装，应保留完整包装描述。"}
+{"product_id": "5668518176.ID", "original_attribute_id": "food.packaging_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.packaging_type", "reason": "Pouch 800 g明确描述当前美禄冲调饮品采用袋装形式。"}
+{"product_id": "3333307112.SG", "original_attribute_id": "food.preparation_method", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "brew device和brew recipe仅泛称影响咖啡品尝结果的变量，未提供具体冲泡方式。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.protein", "applied_decision": "ACCEPT", "final_attribute_id": "food.protein", "reason": "Protein 10g明确提供香草口味商品的定量蛋白质声明，计量基准应结合完整营养信息确认。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.protein", "applied_decision": "ACCEPT", "final_attribute_id": "food.protein", "reason": "营养表明确声明每100g蛋白质约1.8g、每份约2.2g，具有数值、单位及计量基准。"}
+{"product_id": "2839025409.VN", "original_attribute_id": "food.pungency", "applied_decision": "ACCEPT", "final_attribute_id": "food.pungency", "reason": "Cay Đậm明确描述商品浓烈辣味，支持定性辣度属性，应保留完整描述，不推断具体辣度数值。"}
+{"product_id": "4110529415.MY", "original_attribute_id": "food.salt_content", "applied_decision": "RECLASSIFY", "final_attribute_id": "food.flavor", "reason": "salty描述燕麦商品的咸味，720g为商品质量而非食盐含量，不支持定量食盐属性。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.serving_size", "applied_decision": "ACCEPT", "final_attribute_id": "food.serving_size", "reason": "Serving Size 50g及1 mug cake per serving明确声明每份食用量及对应份量描述。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.shelf_life", "applied_decision": "ACCEPT", "final_attribute_id": "food.shelf_life", "reason": "Hạn sử dụng及自生产日起的描述支持保质期限属性存在，但缺少时间单位，仅达到E1，不得自行补为12个月。"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.shelf_life", "applied_decision": "ACCEPT", "final_attribute_id": "food.shelf_life", "reason": "Shelf life: 365 days明确声明商品保质期限为365天，应补全时间单位。"}
+{"product_id": "2951162340.VN", "original_attribute_id": "food.shelf_life", "applied_decision": "ACCEPT", "final_attribute_id": "food.shelf_life", "reason": "Expiry_Date字段实际值为12 Tháng即12个月，语义属于保质期限而非具体到期日期。"}
+{"product_id": "2961961012.VN", "original_attribute_id": "food.shelf_life", "applied_decision": "ACCEPT", "final_attribute_id": "food.shelf_life", "reason": "明确声明自生产日起保质12个月，与前文开封后一个月内食用完毕的要求应分别记录。"}
+{"product_id": "3575639249.PH", "original_attribute_id": "food.shelf_life", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "BB Date: 4 august 2023为具体最佳食用日期，LONG SHELF LIFE仅为泛化宣传，未声明实际保质期限。"}
+{"product_id": "7936112903.ID", "original_attribute_id": "food.shelf_life", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "shelf_expiry=[2024]仅提供到期年份，既非完整到期日期，也不能确定保质期限。"}
+{"product_id": "1403154053.SG", "original_attribute_id": "food.sodium", "applied_decision": "ACCEPT", "final_attribute_id": "food.sodium", "reason": "营养信息明确列出Sodium及253mg、316mg两个定量数值，支持钠含量属性，正式记录应绑定原始计量基准。"}
+{"product_id": "1360999954.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "chất bảo quản意为防腐剂，原文声明不使用防腐剂，并未描述商品储存条件。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "storage_type_gr字段明确声明Cupboard储存类型，应保留完整字段值。"}
+{"product_id": "1484985000.MY", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "商品规格明确声明Cupboard储存类型，未具体区分开封前后条件。"}
+{"product_id": "1557733839.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "原文明确说明未用完的Kefir菌种可以放入冰箱冷藏保存，支持剩余菌种的储存条件。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "Hướng dẫn bảo quản: Ngăn mát tủ lạnh明确要求冰箱冷藏，支持商品储存条件。"}
+{"product_id": "1871448962.MY", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "明确要求阴凉干燥处储存，并声明最佳温度为15至20摄氏度。"}
+{"product_id": "2014881260.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "storage_type_gr=[Cupboard]明确提供当前糯米粉商品的储存类型声明。"}
+{"product_id": "2104729513.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "商品规格明确声明Cupboard储存类型，但不能据此推断开封后也适用。"}
+{"product_id": "2116028836.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "烧烤调味酱商品storage_type_gr字段明确声明Cupboard储存类型。"}
+{"product_id": "2297144606.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "Storage Guidelines明确要求Keep frozen，并规定八周内使用，应完整保留储存条件及期限限制。"}
+{"product_id": "2701389927.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "REJECT", "final_attribute_id": "", "reason": "chất bảo quản (202)描述商品配料中的防腐剂，不属于储存条件声明。"}
+{"product_id": "2878378525.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "原文明确要求避免阳光直射并置于阴凉干燥处，支持商品储存条件。"}
+{"product_id": "2961961012.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "奶酪商品storage_type_gr字段明确声明Cupboard储存类型，不推断开封后条件。"}
+{"product_id": "344838991.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "Storage Guidelines明确要求远离阳光直射、高温及潮湿环境。"}
+{"product_id": "3481537069.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "规格明确声明Frozen冷冻储存类型，仅确认原文声明存在，不独立验证该条件是否合理。"}
+{"product_id": "3763356119.MY", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "食用油商品规格明确提供Cupboard储存类型声明。"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "商品规格明确声明Chilled冷藏储存类型，但同组品牌字段存在异常，应保留来源质量风险。"}
+{"product_id": "4840866048.TH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "酸奶商品storage_type_gr字段明确声明Chilled冷藏储存类型。"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "巧克力牛奶商品规格明确声明Chilled冷藏储存类型。"}
+{"product_id": "5146250338.ID", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "胶囊咖啡商品storage_type_gr字段明确声明Cupboard储存类型。"}
+{"product_id": "700158534.SG", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "明确要求干燥处储存，并说明开封后保持袋口密封或冷藏，应分别登记两个阶段的储存要求。"}
+{"product_id": "730716598.VN", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "原文明确声明阴凉干燥处储存，并要求开封后冷藏，支持分阶段储存条件。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "面条商品规格明确声明Cupboard储存类型，应保留完整字段及其值。"}
+{"product_id": "7936112903.ID", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "面包商品storage_type_gr字段明确声明Cupboard储存类型。"}
+{"product_id": "901910023.PH", "original_attribute_id": "food.storage_conditions", "applied_decision": "ACCEPT", "final_attribute_id": "food.storage_conditions", "reason": "布丁商品规格明确声明Cupboard储存类型，未具体说明开封后要求。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "dietary_needs字段明确声明Sugar Free，支持无糖声明，不证明实际总糖含量或合规达标。"}
+{"product_id": "2754272163.MY", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "Sugar Free直接修饰当前草莓果酱商品，属于明确的无糖声明。"}
+{"product_id": "3206745077.SG", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "商品规格明确提供无糖变体，应将声明绑定对应变体，不能推广至含糖版本。"}
+{"product_id": "3495326728.SG", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "商品中英文名称均明确声明无糖，支持糖相关声明属性，不证明定量糖含量。"}
+{"product_id": "5263045984.PH", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "方便面商品dietary_needs字段明确列出Sugar Free，仅确认原文无糖声明存在。"}
+{"product_id": "767944585.ID", "original_attribute_id": "food.sugar_claim", "applied_decision": "ACCEPT", "final_attribute_id": "food.sugar_claim", "reason": "面条商品规格明确列出Sugar Free，支持无糖声明属性，但不证明实际糖含量。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.sweetener_type", "applied_decision": "ACCEPT", "final_attribute_id": "food.sweetener_type", "reason": "Sucralose明确列于商品配料表中，为三氯蔗糖甜味剂；同表Erythritol也可另行登记，不推断含量。"}
+{"product_id": "1392788557.PH", "original_attribute_id": "food.total_sugars", "applied_decision": "ACCEPT", "final_attribute_id": "food.total_sugars", "reason": "Total Sugars 1.2g明确声明香草口味商品的定量总糖含量，不能等同添加糖含量，计量基准须另行绑定。"}
+{"product_id": "1653791248.VN", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "标题330ML明确标示当前康普茶饮品容量，支持净体积属性。"}
+{"product_id": "1743063992.VN", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "220ml明确标示每袋牛奶容量，应与48袋整箱组合数量区分。"}
+{"product_id": "2104729513.PH", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "标题1L为当前燕麦奶商品标示容量，支持净体积属性。"}
+{"product_id": "213934032.VN", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "600ML明确标示当前味醂商品容量，并非制作食谱中的使用量。"}
+{"product_id": "3007033864.SG", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "300ml为当前杏仁奶商品标示容量，支持净体积属性。"}
+{"product_id": "3936964764.PH", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "180Ml明确标示当前芒果酸奶饮料商品容量。"}
+{"product_id": "4779447511.PH", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "3L明确标示当前橙子胡萝卜饮料商品容量，支持净体积属性。"}
+{"product_id": "492026027.PH", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "标题1L明确标示当前巧克力牛奶商品容量。"}
+{"product_id": "7934976406.ID", "original_attribute_id": "food.volume", "applied_decision": "ACCEPT", "final_attribute_id": "food.volume", "reason": "510ML明确标示当前蚝油商品容量，属于净体积而非净质量，不应直接跨单位换算。"}

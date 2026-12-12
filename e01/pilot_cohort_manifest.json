@@ -1,0 +1,484 @@
+{
+ "seed": 20261212,
+ "quotas": {
+  "beverage_non_alcoholic": [
+   5,
+   11
+  ],
+  "dairy": [
+   5,
+   11
+  ],
+  "condiment_sauce": [
+   5,
+   11
+  ],
+  "snack_candy": [
+   5,
+   11
+  ],
+  "grain_staple": [
+   4,
+   12
+  ]
+ },
+ "counts": {
+  "beverage_non_alcoholic": {
+   "dev": 5,
+   "eval": 11
+  },
+  "dairy": {
+   "dev": 5,
+   "eval": 11
+  },
+  "condiment_sauce": {
+   "dev": 5,
+   "eval": 11
+  },
+  "snack_candy": {
+   "dev": 5,
+   "eval": 11
+  },
+  "grain_staple": {
+   "dev": 4,
+   "eval": 12
+  }
+ },
+ "shortages": {},
+ "coverage": {
+  "dev": {
+   "n": 24,
+   "has_specifications_ratio": 0.625,
+   "variant_unclear": 2,
+   "markets": {
+    "MY": 5,
+    "VN": 5,
+    "PH": 4,
+    "SG": 6,
+    "ID": 3,
+    "TH": 1
+   },
+   "thai_char_products": 1,
+   "viet_char_products": 5
+  },
+  "eval": {
+   "n": 56,
+   "has_specifications_ratio": 0.7678571428571429,
+   "variant_unclear": 9,
+   "markets": {
+    "VN": 9,
+    "PH": 14,
+    "SG": 19,
+    "MY": 4,
+    "TH": 4,
+    "ID": 6
+   },
+   "thai_char_products": 3,
+   "viet_char_products": 7
+  }
+ },
+ "dev": [
+  {
+   "product_id": "1612558717.MY",
+   "category": "grain_staple",
+   "family_key": "bon-bread-chef-crumbs-panko-white@MY"
+  },
+  {
+   "product_id": "1743063992.VN",
+   "category": "dairy",
+   "family_key": "48-bịch-có-milk-sữa-th@VN"
+  },
+  {
+   "product_id": "1871448962.MY",
+   "category": "snack_candy",
+   "family_key": "barnsberry-chocolate-hs-novelty-raisin@MY"
+  },
+  {
+   "product_id": "1912749036.PH",
+   "category": "dairy",
+   "family_key": "coconut-fiesta-gata-instant-milk-original@PH"
+  },
+  {
+   "product_id": "213934032.VN",
+   "category": "condiment_sauce",
+   "family_key": "bản-gia-mirin-nhật-nấu-takara@VN"
+  },
+  {
+   "product_id": "2221973768.VN",
+   "category": "beverage_non_alcoholic",
+   "family_key": "25-500gr-best-choice-cúc-hoa@VN"
+  },
+  {
+   "product_id": "2261218635.SG",
+   "category": "condiment_sauce",
+   "family_key": "bags-bottle-fries-guannong-household-pasta@SG"
+  },
+  {
+   "product_id": "2754272163.MY",
+   "category": "condiment_sauce",
+   "family_key": "free-jam-preserves-smucker-strawberry-sugar@MY"
+  },
+  {
+   "product_id": "2862959639.SG",
+   "category": "condiment_sauce",
+   "family_key": "appetizer-dish-grandmas-next-sauerkraut-免切下饭菜湖南特产@SG"
+  },
+  {
+   "product_id": "2961961012.VN",
+   "category": "dairy",
+   "family_key": "16-ai-combo-cập-hộp-khẩu@VN"
+  },
+  {
+   "product_id": "3062378462.MY",
+   "category": "grain_staple",
+   "family_key": "all-cereal-family-nestle-nestum-original@MY"
+  },
+  {
+   "product_id": "3333307112.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "beans-coffee-la-panama-santa-wasa@SG"
+  },
+  {
+   "product_id": "344838991.SG",
+   "category": "condiment_sauce",
+   "family_key": "kagome-ketchup-kirei-organic-tomatoes@SG"
+  },
+  {
+   "product_id": "3470522713.SG",
+   "category": "snack_candy",
+   "family_key": "breaded-cheese-europomella-frozen-mozzarella-stick@SG"
+  },
+  {
+   "product_id": "3481537069.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "chrysanthemum-dates-goji-individually-longan-mulberry@SG"
+  },
+  {
+   "product_id": "3575639249.PH",
+   "category": "beverage_non_alcoholic",
+   "family_key": "beans-blend-coffee-holiday-starbuck-whole@PH"
+  },
+  {
+   "product_id": "3936964764.PH",
+   "category": "dairy",
+   "family_key": "drink-high-mango-mill-quality-yoghurt@PH"
+  },
+  {
+   "product_id": "412990256.PH",
+   "category": "grain_staple",
+   "family_key": "apple-baked-cereals-kixx-pie@PH"
+  },
+  {
+   "product_id": "4705346942.MY",
+   "category": "snack_candy",
+   "family_key": "1226-besut-ikan-keping-keropok-kuala@MY"
+  },
+  {
+   "product_id": "5668518176.ID",
+   "category": "beverage_non_alcoholic",
+   "family_key": "3in1-800-activ-cokelat-dengan-go@ID"
+  },
+  {
+   "product_id": "767944585.ID",
+   "category": "grain_staple",
+   "family_key": "gomak-kuning-lidi-medan-mie@ID"
+  },
+  {
+   "product_id": "8324626115.ID",
+   "category": "snack_candy",
+   "family_key": "100gr-camilan-cokelat-enak-lembut-pudding@ID"
+  },
+  {
+   "product_id": "886288413.VN",
+   "category": "dairy",
+   "family_key": "combo-la-lon-malaysia-mỗi-rosee@VN"
+  },
+  {
+   "product_id": "893488107.TH",
+   "category": "snack_candy",
+   "family_key": "sa-saleเวเฟอร-ขนมนำเข-จากสว-ตคร-ตเซอร@TH"
+  }
+ ],
+ "eval": [
+  {
+   "product_id": "1360999954.VN",
+   "category": "grain_staple",
+   "family_key": "bé-cho-cháo-cơ-gạo-hoa@VN"
+  },
+  {
+   "product_id": "1392788557.PH",
+   "category": "grain_staple",
+   "family_key": "and-approved-cake-carb-keto-low@PH"
+  },
+  {
+   "product_id": "1403154053.SG",
+   "category": "condiment_sauce",
+   "family_key": "3x500g-bolognese-macro-organic-pasta-sauce@SG"
+  },
+  {
+   "product_id": "1484985000.MY",
+   "category": "snack_candy",
+   "family_key": "4x23-bar-cereal-chocolate-milo-multipack@MY"
+  },
+  {
+   "product_id": "1557733839.VN",
+   "category": "dairy",
+   "family_key": "cho-chua-gói-hộp-kefir-khoẻ@VN"
+  },
+  {
+   "product_id": "1653791248.VN",
+   "category": "beverage_non_alcoholic",
+   "family_key": "bất-dừa-kombucha-trà-tử@VN"
+  },
+  {
+   "product_id": "1694390766.PH",
+   "category": "dairy",
+   "family_key": "cheese-emborg-greek-herbs-in-oil@PH"
+  },
+  {
+   "product_id": "2014881260.SG",
+   "category": "grain_staple",
+   "family_key": "courier-dragon-fish-flour-glutinous-golden@SG"
+  },
+  {
+   "product_id": "2044205910.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "10-30-choco-chocolate-drink-ea@SG"
+  },
+  {
+   "product_id": "2104729513.PH",
+   "category": "dairy",
+   "family_key": "barista-edition-good-milk-oat-sanitarium@PH"
+  },
+  {
+   "product_id": "2116028836.PH",
+   "category": "condiment_sauce",
+   "family_key": "barbecue-chicken-heinz-ribs-sauce-tthee@PH"
+  },
+  {
+   "product_id": "2147163409.SG",
+   "category": "condiment_sauce",
+   "family_key": "hunts-mushroom-pasta-sauce@SG"
+  },
+  {
+   "product_id": "2231397486.VN",
+   "category": "dairy",
+   "family_key": "cheese-cream-hcm-hta-kem-zelachi@VN"
+  },
+  {
+   "product_id": "2297144606.SG",
+   "category": "condiment_sauce",
+   "family_key": "based-handle-love-mayonnaise-plant@SG"
+  },
+  {
+   "product_id": "2339527353.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "capsule-coffee-cold-concentrated-cups-extract@SG"
+  },
+  {
+   "product_id": "2409900724.SG",
+   "category": "condiment_sauce",
+   "family_key": "barbecue-bbq-bottles-braised-chicken-fried@SG"
+  },
+  {
+   "product_id": "2461613313.SG",
+   "category": "dairy",
+   "family_key": "nan-nestle-optipro@SG"
+  },
+  {
+   "product_id": "2701389927.VN",
+   "category": "condiment_sauce",
+   "family_key": "chin-chiên-gia-gà-lẩu-nướng@VN"
+  },
+  {
+   "product_id": "2779263424.MY",
+   "category": "condiment_sauce",
+   "family_key": "and-beef-bottles-buy-chaoshan-chili@MY"
+  },
+  {
+   "product_id": "2839025409.VN",
+   "category": "condiment_sauce",
+   "family_key": "cay-chai-combo-knorr-tròn-tương@VN"
+  },
+  {
+   "product_id": "2878378525.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "2gx20s-kucing-misai-purigene-tea-貓鬚草茶@SG"
+  },
+  {
+   "product_id": "2951162340.VN",
+   "category": "beverage_non_alcoholic",
+   "family_key": "hộp-mạch-oatside-sữa-thùng-yến@VN"
+  },
+  {
+   "product_id": "2989683204.PH",
+   "category": "snack_candy",
+   "family_key": "bulk-candy-childhood-jiajia-milk-nostalgic@PH"
+  },
+  {
+   "product_id": "3007033864.SG",
+   "category": "dairy",
+   "family_key": "alvas-badam-mahal-milk-taj@SG"
+  },
+  {
+   "product_id": "301154922.SG",
+   "category": "grain_staple",
+   "family_key": "cargo-moon-new-premium-red-rice@SG"
+  },
+  {
+   "product_id": "314906781.SG",
+   "category": "snack_candy",
+   "family_key": "family-japanese-mochi-royal@SG"
+  },
+  {
+   "product_id": "3206745077.SG",
+   "category": "grain_staple",
+   "family_key": "jobs-powder-tears-熟红豆薏米枸杞粉红枣粉代餐粉粥粉薏仁粉早餐食品冲饮代餐粉@SG"
+  },
+  {
+   "product_id": "3495326728.SG",
+   "category": "beverage_non_alcoholic",
+   "family_key": "100-arrival-free-new-pure-sugar@SG"
+  },
+  {
+   "product_id": "3504981217.SG",
+   "category": "condiment_sauce",
+   "family_key": "carrefour-jam-lpd-orange-org@SG"
+  },
+  {
+   "product_id": "3507737212.SG",
+   "category": "snack_candy",
+   "family_key": "black-cake-crab-crispy-flavor-food@SG"
+  },
+  {
+   "product_id": "3517816300.SG",
+   "category": "grain_staple",
+   "family_key": "chapssal-donut-doughnut-korean-mix-ottogi@SG"
+  },
+  {
+   "product_id": "3534614892.SG",
+   "category": "grain_staple",
+   "family_key": "blessings-bread-breakfast-layer-many-meal@SG"
+  },
+  {
+   "product_id": "3536486425.PH",
+   "category": "snack_candy",
+   "family_key": "bee-can-choice-egg-emperors-empress@PH"
+  },
+  {
+   "product_id": "3763356119.MY",
+   "category": "condiment_sauce",
+   "family_key": "assorted-country-extra-farm-oil-olive@MY"
+  },
+  {
+   "product_id": "3778977596.PH",
+   "category": "snack_candy",
+   "family_key": "hot-mixed-mooncake-nuts-per-piece@PH"
+  },
+  {
+   "product_id": "4064021307.PH",
+   "category": "grain_staple",
+   "family_key": "cereal-cereals-diet-food-fruit-granola@PH"
+  },
+  {
+   "product_id": "4110529415.MY",
+   "category": "grain_staple",
+   "family_key": "and-bean-black-cereal-coarse-date@MY"
+  },
+  {
+   "product_id": "451156664.VN",
+   "category": "dairy",
+   "family_key": "chua-cẩmphô-dây-maichanh-nếp-sữa@VN"
+  },
+  {
+   "product_id": "4779447511.PH",
+   "category": "beverage_non_alcoholic",
+   "family_key": "active-carrot-fontana-nectar-orange-prism@PH"
+  },
+  {
+   "product_id": "4840866048.TH",
+   "category": "dairy",
+   "family_key": "ตธรรมชาต-เอโร-โยเก-โลกร@TH"
+  },
+  {
+   "product_id": "492026027.PH",
+   "category": "dairy",
+   "family_key": "arla-chocolate-milk@PH"
+  },
+  {
+   "product_id": "5018140477.PH",
+   "category": "snack_candy",
+   "family_key": "bare-candy-celebrity-childrens-chocolate-christmas@PH"
+  },
+  {
+   "product_id": "5096393770.TH",
+   "category": "grain_staple",
+   "family_key": "10-beef-braised-instant-noodles-packs@TH"
+  },
+  {
+   "product_id": "5146250338.ID",
+   "category": "beverage_non_alcoholic",
+   "family_key": "excelso-gold-kapsul-kopi-robusta-unakaffe@ID"
+  },
+  {
+   "product_id": "5218216497.PH",
+   "category": "snack_candy",
+   "family_key": "beef-lollipop-samosa@PH"
+  },
+  {
+   "product_id": "5263045984.PH",
+   "category": "grain_staple",
+   "family_key": "and-fried-noodles-ramyun-shin-stir@PH"
+  },
+  {
+   "product_id": "5788017956.TH",
+   "category": "snack_candy",
+   "family_key": "10-100-กร-กล-ขภาพจากเม-ของหวานแห@TH"
+  },
+  {
+   "product_id": "700158534.SG",
+   "category": "snack_candy",
+   "family_key": "black-brown-cracker-jing-rice-si@SG"
+  },
+  {
+   "product_id": "730716598.VN",
+   "category": "dairy",
+   "family_key": "california-condensed-farms-milk-organic-sweetened@VN"
+  },
+  {
+   "product_id": "7934976406.ID",
+   "category": "condiment_sauce",
+   "family_key": "cap-panda-saus-tiram@ID"
+  },
+  {
+   "product_id": "7936112903.ID",
+   "category": "grain_staple",
+   "family_key": "aoka-dan-lembut-lumer-roti@ID"
+  },
+  {
+   "product_id": "7949848146.ID",
+   "category": "dairy",
+   "family_key": "125-bag-coloring-cooler-dan-diamond@ID"
+  },
+  {
+   "product_id": "7969442018.ID",
+   "category": "beverage_non_alcoholic",
+   "family_key": "by-drink-jelly-kipantry-milk@ID"
+  },
+  {
+   "product_id": "815602257.TH",
+   "category": "beverage_non_alcoholic",
+   "family_key": "25-งส-ชาเอ-ซอง-ทไวน-ลเกรย@TH"
+  },
+  {
+   "product_id": "8719012415.ID",
+   "category": "beverage_non_alcoholic",
+   "family_key": "160-api-bubuk-gr-kapal-kopi@ID"
+  },
+  {
+   "product_id": "901910023.PH",
+   "category": "snack_candy",
+   "family_key": "added-back-carb-chia-chocolate-diabetic@PH"
+  }
+ ]
+}

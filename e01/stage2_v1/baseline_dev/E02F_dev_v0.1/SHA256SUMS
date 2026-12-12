@@ -1,0 +1,8 @@
+74c4f17f98ca17210af7adf75b198c9a647a4a09203d3ddcac2101bcd5bbf6db  ./README.md
+c486a2253505024d58b661e4c4d2e83d7a340bb18bc950568ab3406ff354417e  ./config/ontology.demo.json
+6c6be27e91929d7862476904e0cd565cb9f54d986c699b25627320edb98626a0  ./config/protocol.json
+5ade586f126324c79d66e55eda5f6ee7c3b20cf91e81dad8866e8dbfc899023e  ./demo/smoke_result.json
+f9e52f13bdd61f3fb811414f9e45f61c9578d51100f2580a86ba4d27f75a4aa4  ./docs/experiment_protocol.md
+1de24e5b4c7d9d0f11816aa848f0b1d348bcddfb049a04fbbee8fa41365154fb  ./src/engine.py
+965c5d35104fa89cd97b3a6229dd5b8e4d9b2073e475af2468dd97212184ec69  ./src/run_demo.py
+e261ed1a71bf646d6df7807873be7e529a9d8a4625bca53626a3e49aa629ce66  ./tests/test_engine.py

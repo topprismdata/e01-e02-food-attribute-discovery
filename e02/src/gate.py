@@ -1,0 +1,123 @@
+"""E02-F T10 deterministic evidence gate: binding + semantic checks (no model calls)."""
+import re
+from decimal import Decimal, InvalidOperation
+
+try:
+    from contract_validator import validate_record
+    from ontology import DIMENSION_BY_UNIT
+except ImportError:
+    from e02.src.contract_validator import validate_record
+    from e02.src.ontology import DIMENSION_BY_UNIT
+
+CLAIM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
+               "food.lactose_claim", "food.dietary_claim"}
+DAIRY_TOKENS = ("cream", "butter", "cheese", "casein", "whey", "lactose", "yogurt")
+
+
+def _window(raw, start, end, before=40, after=40):
+    lo = start - before
+    if 0 > lo:
+        lo = 0
+    return raw[lo:end + after]
+
+
+def _decimal_or_none(value):
+    try:
+        d = Decimal(str(value))
+    except (InvalidOperation, ValueError):
+        return None
+    return d if d.is_finite() else None
+
+
+def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=None):
+    ev_by_id = {e["evidence_id"]: e for e in evidence_records}
+    src_by_id = {s["source_id"]: s for s in source_records}
+    subj_by_id = {s["subject_id"]: s for s in subjects} if subjects is not None else None
+    kept = []
+    rejected = []
+    seen_keys = set()
+    for fact in facts:
+        reasons = []
+        codes = validate_record(fact, "candidate_fact")
+        if codes:
+            reasons.append("T04:" + ",".join(sorted(set(codes))))
+        for evid in fact.get("evidence_ids") or []:
+            ev = ev_by_id.get(evid)
+            if ev is None:
+                reasons.append("EVIDENCE_MISSING")
+                continue
+            src = src_by_id.get(ev.get("source_id"))
+            if src is None:
+                reasons.append("SOURCE_MISSING")
+                continue
+            if src["product_id"] != fact.get("product_id"):
+                reasons.append("PRODUCT_MISMATCH")
+            if ev.get("source_sha256") != src["sha256"]:
+                reasons.append("SOURCE_SHA_MISMATCH")
+            start, end = ev.get("start"), ev.get("end")
+            span_ok = (isinstance(start, int) and not isinstance(start, bool)
+                       and isinstance(end, int) and not isinstance(end, bool)
+                       and start >= 0 and (end - start) > 0)
+            if not span_ok:
+                reasons.append("SPAN_TYPE")
+            elif src["raw_text"][start:end] != ev.get("quote"):
+                reasons.append("QUOTE_MISMATCH")
+            if span_ok:
+                window = _window(src["raw_text"], start, end).lower()
+                before = src["raw_text"][max(0, start - 30):start].lower()
+                attr = fact.get("attribute_id")
+                if attr in CLAIM_ATTRS and fact.get("normalized_value") is not None:
+                    reasons.append("CLAIM_AS_QUANTITY")
+                if attr == "food.sodium" and "caseinate" in window:
+                    reasons.append("SODIUM_NOT_QUANTITY")
+                if attr == "food.volume" and re.search(r"\badd\b.{0,25}\bwater\b", window, re.S):
+                    reasons.append("PREPARATION_VOLUME")
+                if attr == "food.flavor" and fact.get("normalized_value") is not None:
+                    reasons.append("FLAVOR_AS_MASS")
+                if attr == "food.milk_ingredient" and "coconut" in window:
+                    if not any(tok in window for tok in DAIRY_TOKENS):
+                        reasons.append("MILK_SOURCE_UNRESOLVED")
+                if attr in CLAIM_ATTRS and ("does not contain" in window or "不含" in window):
+                    reasons.append("NEGATED_CLAIM")
+        if subj_by_id is not None:
+            subj = subj_by_id.get(fact.get("subject_id"))
+            if subj is None:
+                reasons.append("SUBJECT_UNKNOWN")
+            elif subj["product_id"] != fact.get("product_id"):
+                reasons.append("SUBJECT_PRODUCT_MISMATCH")
+            elif subj.get("subject_kind") != fact.get("subject_kind"):
+                reasons.append("SUBJECT_KIND_MISMATCH")
+        if attrs is not None and fact.get("normalized_value") is not None:
+            rec = attrs.get(fact.get("attribute_id")) or {}
+            dim = rec.get("dimension")
+            unit = fact.get("unit")
+            if dim not in (None, "NONE", "UNKNOWN") and unit:
+                if DIMENSION_BY_UNIT.get(unit) != dim:
+                    reasons.append("UNIT_DIMENSION_MISMATCH")
+        dup_key = (fact.get("product_id"), fact.get("subject_id"), fact.get("attribute_id"),
+                   str(fact.get("normalized_value")), str(fact.get("raw_value")),
+                   tuple(fact.get("evidence_ids") or []))
+        if dup_key in seen_keys:
+            reasons.append("DUPLICATE_FACT")
+        seen_keys.add(dup_key)
+        if reasons:
+            rejected.append({"fact_id": fact.get("fact_id"), "reasons": sorted(set(reasons))})
+        else:
+            kept.append(fact)
+    groups = {}
+    for f in kept:
+        if f.get("status") == "ASSERTED" and f.get("normalized_value") is not None:
+            key = (f["product_id"], f["subject_id"], f["attribute_id"])
+            groups.setdefault(key, []).append(f)
+    conflict_ids = set()
+    for key, members in groups.items():
+        values = {_decimal_or_none(f["normalized_value"]) for f in members}
+        values.discard(None)
+        if len(values) > 1:
+            for f in members:
+                conflict_ids.add(f["fact_id"])
+    if conflict_ids:
+        kept = [f for f in kept if f["fact_id"] not in conflict_ids]
+        for fid in sorted(conflict_ids):
+            rejected.append({"fact_id": fid, "reasons": ["CONFLICT_VALUE"]})
+    return kept, rejected

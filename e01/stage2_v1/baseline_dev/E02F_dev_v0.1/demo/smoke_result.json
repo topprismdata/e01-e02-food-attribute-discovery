@@ -1,0 +1,52 @@
+{
+  "status": "SYNTHETIC_SMOKE_TEST_NOT_RESEARCH_RESULT",
+  "arms": {
+    "A": {
+      "tp": 2,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.5,
+      "f1": 0.5714285714285714,
+      "reference_mismatch_rate": 0.3333333333333333
+    },
+    "B": {
+      "tp": 1,
+      "fp": 2,
+      "fn": 3,
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1": 0.2857142857142857,
+      "reference_mismatch_rate": 0.6666666666666666
+    },
+    "C": {
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "f1": 0.8,
+      "reference_mismatch_rate": 0.3333333333333333
+    },
+    "D": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "reference_mismatch_rate": 0.0
+    }
+  },
+  "D_gate_reasons": {
+    "PASS": 4,
+    "VALUE_NOT_IN_EVIDENCE": 1,
+    "BASIS_NOT_IN_EVIDENCE": 1
+  },
+  "limitations": [
+    "A/B/C candidates are hand-authored fixtures",
+    "No model calls",
+    "Strict reference span equivalence demo only",
+    "Reference mismatch is not an independent safety outcome"
+  ]
+}

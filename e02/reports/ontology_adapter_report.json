@@ -1,0 +1,15 @@
+{
+ "adapter_approval_status": "DRAFT_UNAPPROVED",
+ "bundle_sha256": "92cdbb1326a51ec512fc462cbd10919ac8af4b7af0253717705ff7cc5adb08c7",
+ "derived_field_notes": [
+  "dimension/allowed_units derived from controlled unit table (DEV_DERIVED)",
+  "risk_policy UNASSESSED; requirement_level preserved nested, never mapped to risk",
+  "not_equivalent_to preserved as bundle semantic_constraints (machine-readable)"
+ ],
+ "entry_count": 42,
+ "formal_evaluation_allowed": false,
+ "ontology_approval_gate": "HOLD",
+ "semantic_constraint_count": 12,
+ "source_approval_status": "PENDING",
+ "source_sha256": "6cb17483ba5a6808e8e2e26d571e04a985a4e2ad2ee5d8676796939a8eb1b30d"
+}

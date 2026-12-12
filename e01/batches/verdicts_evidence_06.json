@@ -1,0 +1,227 @@
+{
+ "1": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "BB Date: 4 august 2023为具体最佳食用日期，LONG SHELF LIFE仅为泛化宣传，未声明实际保质期限。"
+ },
+ "2": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "shelf_expiry=[2024]仅提供到期年份，既非完整到期日期，也不能确定保质期限。"
+ },
+ "3": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "营养信息明确列出Sodium及253mg、316mg两个定量数值，支持钠含量属性，正式记录应绑定原始计量基准。"
+ },
+ "4": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "chất bảo quản意为防腐剂，原文声明不使用防腐剂，并未描述商品储存条件。"
+ },
+ "5": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "storage_type_gr字段明确声明Cupboard储存类型，应保留完整字段值。"
+ },
+ "6": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确声明Cupboard储存类型，未具体区分开封前后条件。"
+ },
+ "7": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "原文明确说明未用完的Kefir菌种可以放入冰箱冷藏保存，支持剩余菌种的储存条件。"
+ },
+ "8": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Hướng dẫn bảo quản: Ngăn mát tủ lạnh明确要求冰箱冷藏，支持商品储存条件。"
+ },
+ "9": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确要求阴凉干燥处储存，并声明最佳温度为15至20摄氏度。"
+ },
+ "10": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "storage_type_gr=[Cupboard]明确提供当前糯米粉商品的储存类型声明。"
+ },
+ "11": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确声明Cupboard储存类型，但不能据此推断开封后也适用。"
+ },
+ "12": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "烧烤调味酱商品storage_type_gr字段明确声明Cupboard储存类型。"
+ },
+ "13": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Storage Guidelines明确要求Keep frozen，并规定八周内使用，应完整保留储存条件及期限限制。"
+ },
+ "14": {
+  "decision": "REJECT",
+  "reclassify_to": "",
+  "reason": "chất bảo quản (202)描述商品配料中的防腐剂，不属于储存条件声明。"
+ },
+ "15": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "原文明确要求避免阳光直射并置于阴凉干燥处，支持商品储存条件。"
+ },
+ "16": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "奶酪商品storage_type_gr字段明确声明Cupboard储存类型，不推断开封后条件。"
+ },
+ "17": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Storage Guidelines明确要求远离阳光直射、高温及潮湿环境。"
+ },
+ "18": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "规格明确声明Frozen冷冻储存类型，仅确认原文声明存在，不独立验证该条件是否合理。"
+ },
+ "19": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "食用油商品规格明确提供Cupboard储存类型声明。"
+ },
+ "20": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确声明Chilled冷藏储存类型，但同组品牌字段存在异常，应保留来源质量风险。"
+ },
+ "21": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "酸奶商品storage_type_gr字段明确声明Chilled冷藏储存类型。"
+ },
+ "22": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "巧克力牛奶商品规格明确声明Chilled冷藏储存类型。"
+ },
+ "23": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "胶囊咖啡商品storage_type_gr字段明确声明Cupboard储存类型。"
+ },
+ "24": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "明确要求干燥处储存，并说明开封后保持袋口密封或冷藏，应分别登记两个阶段的储存要求。"
+ },
+ "25": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "原文明确声明阴凉干燥处储存，并要求开封后冷藏，支持分阶段储存条件。"
+ },
+ "26": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "面条商品规格明确声明Cupboard储存类型，应保留完整字段及其值。"
+ },
+ "27": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "面包商品storage_type_gr字段明确声明Cupboard储存类型。"
+ },
+ "28": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "布丁商品规格明确声明Cupboard储存类型，未具体说明开封后要求。"
+ },
+ "29": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "dietary_needs字段明确声明Sugar Free，支持无糖声明，不证明实际总糖含量或合规达标。"
+ },
+ "30": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Sugar Free直接修饰当前草莓果酱商品，属于明确的无糖声明。"
+ },
+ "31": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品规格明确提供无糖变体，应将声明绑定对应变体，不能推广至含糖版本。"
+ },
+ "32": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "商品中英文名称均明确声明无糖，支持糖相关声明属性，不证明定量糖含量。"
+ },
+ "33": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "方便面商品dietary_needs字段明确列出Sugar Free，仅确认原文无糖声明存在。"
+ },
+ "34": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "面条商品规格明确列出Sugar Free，支持无糖声明属性，但不证明实际糖含量。"
+ },
+ "35": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Sucralose明确列于商品配料表中，为三氯蔗糖甜味剂；同表Erythritol也可另行登记，不推断含量。"
+ },
+ "36": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "Total Sugars 1.2g明确声明香草口味商品的定量总糖含量，不能等同添加糖含量，计量基准须另行绑定。"
+ },
+ "37": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题330ML明确标示当前康普茶饮品容量，支持净体积属性。"
+ },
+ "38": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "220ml明确标示每袋牛奶容量，应与48袋整箱组合数量区分。"
+ },
+ "39": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题1L为当前燕麦奶商品标示容量，支持净体积属性。"
+ },
+ "40": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "600ML明确标示当前味醂商品容量，并非制作食谱中的使用量。"
+ },
+ "41": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "300ml为当前杏仁奶商品标示容量，支持净体积属性。"
+ },
+ "42": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "180Ml明确标示当前芒果酸奶饮料商品容量。"
+ },
+ "43": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "3L明确标示当前橙子胡萝卜饮料商品容量，支持净体积属性。"
+ },
+ "44": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "标题1L明确标示当前巧克力牛奶商品容量。"
+ },
+ "45": {
+  "decision": "ACCEPT",
+  "reclassify_to": "",
+  "reason": "510ML明确标示当前蚝油商品容量，属于净体积而非净质量，不应直接跨单位换算。"
+ }
+}

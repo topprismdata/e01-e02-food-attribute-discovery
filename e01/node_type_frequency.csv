@@ -1,0 +1,6175 @@
+node_type,count,share_pct
+Product,36927,27.5739
+Product Type,16733,12.4948
+Attribute Key,15964,11.9205
+Brand,12985,9.6961
+Compatibility,4319,3.2251
+Overall Dimensions,2447,1.8272
+Dimension (Length X Width X Height),1734,1.2948
+Color,1500,1.1201
+Material,1405,1.0491
+Type,890,0.6646
+Weight Unit Options,721,0.5384
+Flavor,691,0.5160
+Title,610,0.4555
+Ingredients,554,0.4137
+Capacity,534,0.3987
+Length (Extended),496,0.3704
+Application,493,0.3681
+Subject,457,0.3412
+Key Ingredient,373,0.2785
+Author,355,0.2651
+Model Number,343,0.2561
+Intended Location,330,0.2464
+Active Ingredient,317,0.2367
+Benefits,314,0.2345
+Special Feature,303,0.2263
+Shade Name,289,0.2158
+Profile,257,0.1919
+Diameter,250,0.1867
+Key Nutrients,247,0.1844
+Height,242,0.1807
+Age Range,225,0.1680
+Finish Type,223,0.1665
+Surface Texture,210,0.1568
+Included Components,207,0.1546
+Scented / Unscented,206,0.1538
+Design Type,201,0.1501
+Mounting Type,184,0.1374
+Dimensions (Width),183,0.1366
+Variety,183,0.1366
+Function,180,0.1344
+Working Load Limit (WLL),179,0.1337
+Design Era,171,0.1277
+Design,171,0.1277
+Design Pattern,168,0.1254
+Closure Type,163,0.1217
+Serving Size,159,0.1187
+Sheet Count,157,0.1172
+Horsepower,147,0.1098
+Tire Size,147,0.1098
+Design Theme,145,0.1083
+Aroma,142,0.1060
+Motor Power (Watts),138,0.1030
+Safety Features,136,0.1016
+Artist,135,0.1008
+Included Accessories,130,0.0971
+Dosage Form,129,0.0963
+Operating Temperature Range,123,0.0918
+Genre,120,0.0896
+Primary Flavor,120,0.0896
+Gauge,115,0.0859
+Material Composition,114,0.0851
+Key Benefits,108,0.0806
+Power Source,98,0.0732
+Functionality,98,0.0732
+Fit,98,0.0732
+Design Style,92,0.0687
+Product Form,89,0.0665
+Screen Size Compatibility,89,0.0665
+Power Requirement,89,0.0665
+Dosage Per Serving,88,0.0657
+Design Feature,86,0.0642
+Quantity Per Pack,81,0.0605
+Wash Cycle Type,81,0.0605
+Battery Life,80,0.0597
+Special Formulation,79,0.0590
+Included Tools,79,0.0590
+Denomination,79,0.0590
+Material Compatibility,78,0.0582
+Control System,77,0.0575
+Tool Type,77,0.0575
+Hose Outer Diameter,75,0.0560
+Application Type,74,0.0553
+Volume,74,0.0553
+Character Match,73,0.0545
+Alcohol By Volume (ABV),73,0.0545
+Ruggedness,70,0.0523
+Application Area,69,0.0515
+Additives,69,0.0515
+Runtime (Hours),68,0.0508
+Application Method,65,0.0485
+Connectivity Technology,65,0.0485
+Design Features,64,0.0478
+Target Audience,63,0.0470
+Processor Type,63,0.0470
+Nutrient Fortification,62,0.0463
+Features,62,0.0463
+Attachments Included,61,0.0455
+Mount Type,59,0.0441
+Shoe Size,59,0.0441
+Shelf Life,57,0.0426
+Form Factor,57,0.0426
+Depth,57,0.0426
+Handle Type,57,0.0426
+Noise Emission Level,57,0.0426
+Service Type,56,0.0418
+Herb Name,56,0.0418
+Adjustable,55,0.0411
+Cooking Modes,55,0.0411
+Product Dimension,55,0.0411
+Resolution Output,54,0.0403
+Voltage Rating,54,0.0403
+Origin Country,53,0.0396
+Net Weight (Lb),53,0.0396
+Recommended Use,53,0.0396
+Lens Color,51,0.0381
+Outer Diameter (Wheel Center Bore),51,0.0381
+Lid Type,50,0.0373
+Vehicle Compatibility,50,0.0373
+Compatibility Model,50,0.0373
+Additional Features,49,0.0366
+Release Year,48,0.0358
+Source Region,48,0.0358
+Scent Profile,48,0.0358
+Allergen-Free Status,48,0.0358
+Thread Size,47,0.0351
+Wheel Size,46,0.0343
+Number Of Servings,45,0.0336
+Magnification Power,45,0.0336
+Ingredient Highlight,45,0.0336
+Material Type,45,0.0336
+Material (Frame),44,0.0329
+Processor,44,0.0329
+Operating System,43,0.0321
+Scent Type,42,0.0314
+Suction Power,41,0.0306
+Handle Design,41,0.0306
+RPM Rating,41,0.0306
+Maximum Temperature,40,0.0299
+Current Rating,40,0.0299
+Accessories Included,40,0.0299
+Valve Type,39,0.0291
+Nozzle Type,39,0.0291
+Contents,38,0.0284
+Frequency Response,38,0.0284
+Neckline,38,0.0284
+Part Number,38,0.0284
+Species Specific,38,0.0284
+Club Loft,38,0.0284
+Fortified With,38,0.0284
+Target Surface Type,38,0.0284
+Measurement Range,37,0.0276
+Color Temperature,37,0.0276
+Shade Range,36,0.0269
+Activation Method,36,0.0269
+Capacitance Value,36,0.0269
+Audio Output Power,35,0.0261
+Treatment Area,35,0.0261
+Frame Color,35,0.0261
+Tool-Less Installation,35,0.0261
+Catalog Number,35,0.0261
+Lock Type,34,0.0254
+Waterproofing Class,34,0.0254
+Occasion,34,0.0254
+Fitment Type,34,0.0254
+Nutrient Composition,34,0.0254
+Base Botanicals,34,0.0254
+Clock Speed,33,0.0246
+Content Type,33,0.0246
+Skill Development Focus,33,0.0246
+Blade Pattern,33,0.0246
+Probiotic Strain,33,0.0246
+Jet Size,33,0.0246
+Format,32,0.0239
+Interactive Features,32,0.0239
+Page Size,32,0.0239
+Vehicle Model,32,0.0239
+Stain Type Targeted,32,0.0239
+Grip Type,31,0.0231
+Varietal,31,0.0231
+Indicator Lights,31,0.0231
+Driver Size,31,0.0231
+Charging Time,31,0.0231
+Pockets Type,31,0.0231
+Output Voltage,31,0.0231
+Usage Recommendation,31,0.0231
+Handle Material,31,0.0231
+Set Includes,31,0.0231
+Technology,31,0.0231
+Open Length,31,0.0231
+Number Of Teeth,31,0.0231
+Ports,30,0.0224
+Liner Type,30,0.0224
+Cup Size,30,0.0224
+Base Type,30,0.0224
+Herbal Benefit,30,0.0224
+Duration,30,0.0224
+Fat Content (Per Serving),30,0.0224
+Added Ingredients,30,0.0224
+Active Herbal Ingredients,30,0.0224
+Compatible Printer Model,30,0.0224
+Case Material,29,0.0217
+Battery Capacity,29,0.0217
+Skill Focus,29,0.0217
+Frequency Range,29,0.0217
+Hydraulic System Pressure,29,0.0217
+Duration Of Effect,29,0.0217
+Vegetable Content,29,0.0217
+Species,28,0.0209
+Inlet/Outlet Size,28,0.0209
+Ingredient Type,28,0.0209
+Measurement Type,27,0.0202
+Care Instruction,27,0.0202
+Set Size,27,0.0202
+Cable Length (Inches),27,0.0202
+Precision Class,27,0.0202
+Cooling System,27,0.0202
+Socket Size Range,27,0.0202
+Additive Type,27,0.0202
+Tip Type,27,0.0202
+Maximum SD Card Capacity,26,0.0194
+Read Speed,26,0.0194
+Formula Type,26,0.0194
+Build Material,26,0.0194
+Video Pass Through Resolution,26,0.0194
+Sensor Type,26,0.0194
+Ingredient Base,26,0.0194
+Adjustment Type,26,0.0194
+GPU,26,0.0194
+Diet Type,26,0.0194
+Shaft Length,26,0.0194
+Lens Width,26,0.0194
+Gasket Seal,26,0.0194
+Indication,26,0.0194
+Region Support,26,0.0194
+Processing Method,26,0.0194
+Free Length,26,0.0194
+Rod Length,26,0.0194
+Focal Length,25,0.0187
+Weight Range,25,0.0187
+Units Of Measure,25,0.0187
+Attachment Type,25,0.0187
+Modes,25,0.0187
+Life Stage,25,0.0187
+Activity Type,25,0.0187
+Function Type,25,0.0187
+Protein Content (Per Serving),25,0.0187
+Groupset Brand,25,0.0187
+Ingredient Composition,25,0.0187
+Gear System,25,0.0187
+Dust Capacity,25,0.0187
+Ornamentation,25,0.0187
+Sensor Types Included,25,0.0187
+Bottle Size,24,0.0179
+Lifetime,24,0.0179
+Fit Style,24,0.0179
+Heating Method,24,0.0179
+Pattern Type,24,0.0179
+Smart Features,24,0.0179
+Learning Objective,24,0.0179
+Sweetener Type,24,0.0179
+Additive Technology,24,0.0179
+Contaminant Type,24,0.0179
+Type Of Cheese,24,0.0179
+Barcode Symbology Support,24,0.0179
+Tip Size,24,0.0179
+Suitability,24,0.0179
+Sound Characteristic,23,0.0172
+Drive Capacity Support,23,0.0172
+Vehicle Type,23,0.0172
+Interior Lining,23,0.0172
+Compartmentalization,23,0.0172
+Performance Benefit,23,0.0172
+Functions,23,0.0172
+Application Surface,23,0.0172
+Cleaning Action,23,0.0172
+Audio Decoding Format,23,0.0172
+Strength,23,0.0172
+Signal Bandwidth,23,0.0172
+Skin Type Compatibility,22,0.0164
+Field Of Vision,22,0.0164
+Compartment Count,22,0.0164
+Charm Included,22,0.0164
+Cleaning Type,22,0.0164
+Hose Length,22,0.0164
+Grit Type,22,0.0164
+Caloric Content (Per Serving),22,0.0164
+Fruit Type,22,0.0164
+Diameter (Unshrunk),22,0.0164
+Sweetness Level,21,0.0157
+Additive Features,21,0.0157
+Language Of Service,21,0.0157
+Audio Features,21,0.0157
+Blade Type,21,0.0157
+Application Frequency,21,0.0157
+Usage Environment,21,0.0157
+Academic Level,21,0.0157
+Customization Options,21,0.0157
+Usage Restrictions,21,0.0157
+Technology Type,21,0.0157
+Timer Capacity,21,0.0157
+Flower Type,21,0.0157
+Fragrance Notes,21,0.0157
+Ease Of Cleaning,20,0.0149
+Connectivity (Wireless),20,0.0149
+Flexibility,20,0.0149
+Padding,20,0.0149
+Waistband Type,20,0.0149
+Max Current,20,0.0149
+Insulation Type,20,0.0149
+Geographic Coverage,20,0.0149
+Performance Feature,20,0.0149
+Handle Length,20,0.0149
+Nozzle Tip Size,20,0.0149
+Target Insect,20,0.0149
+Subtitle Language,20,0.0149
+Wire Diameter,20,0.0149
+Template Type,20,0.0149
+Fluid Specification,20,0.0149
+Special Edition,19,0.0142
+Target Concern,19,0.0142
+Opening Mechanism,19,0.0142
+Laptop Compatibility,19,0.0142
+Rear I/O Ports,19,0.0142
+Switch Type,19,0.0142
+Range Per Charge,19,0.0142
+Power Consumption (Watts),19,0.0142
+Shoe Type,19,0.0142
+Figure Type,19,0.0142
+Club Length,19,0.0142
+Water Tank Capacity,19,0.0142
+Number Of Speeds,19,0.0142
+Socket Size,19,0.0142
+Viscosity Grade,19,0.0142
+Raw Or Roasted,19,0.0142
+Cut,19,0.0142
+Folded Dimensions,19,0.0142
+Label,19,0.0142
+Controls,18,0.0134
+Scale,18,0.0134
+Speed Settings,18,0.0134
+Fill Type,18,0.0134
+Input Connectivity,18,0.0134
+Light Function,18,0.0134
+Performance Standard,18,0.0134
+Heat Function,18,0.0134
+Tire Type,18,0.0134
+Results Timeframe,18,0.0134
+Cooling Capacity (Btu/H),18,0.0134
+Frame Geometry,18,0.0134
+Spectrum Of Activity,18,0.0134
+Tip Width,18,0.0134
+Signal-To-Noise Ratio,17,0.0127
+Chemistry,17,0.0127
+Seat Type,17,0.0127
+Key Type Supported,17,0.0127
+User Interface Type,17,0.0127
+Terminal Style,17,0.0127
+Fan Color,17,0.0127
+Strap Material,17,0.0127
+Clip Type,17,0.0127
+Gemstone Type,17,0.0127
+Response Time,17,0.0127
+Eco-Friendly Features,17,0.0127
+Lubrication Requirement,17,0.0127
+Mesh Size,17,0.0127
+Blade Width,17,0.0127
+Belt Size,17,0.0127
+Product Name,17,0.0127
+Filling Type,17,0.0127
+Bulb Shape,17,0.0127
+Color Scheme,17,0.0127
+Carrier Compatibility,17,0.0127
+Operating Mode,17,0.0127
+Languages Supported,17,0.0127
+Floor Compatibility,16,0.0119
+Machine Construction,16,0.0119
+Breathability,16,0.0119
+Loaf Settings,16,0.0119
+Max Speed,16,0.0119
+Fitness Tracking,16,0.0119
+Inputs,16,0.0119
+Reinforcements,16,0.0119
+Case/Package Type,16,0.0119
+Case Diameter,16,0.0119
+Protection Type,16,0.0119
+Bristle Material,16,0.0119
+Core Material,16,0.0119
+Input Voltage Range,16,0.0119
+Filter Size,16,0.0119
+Lamp Shape,16,0.0119
+Hair Benefit,16,0.0119
+Substrate Type,16,0.0119
+Color Palette,16,0.0119
+Infused Ingredients,16,0.0119
+Load Index,16,0.0119
+Coffee Type,15,0.0112
+Consistency,15,0.0112
+Drying Time,15,0.0112
+Illustrations,15,0.0112
+Source,15,0.0112
+Signal Type,15,0.0112
+Sleeve Type,15,0.0112
+Upper Material,15,0.0112
+Chuck Size,15,0.0112
+Chemical Base,15,0.0112
+Applicator Type,15,0.0112
+Certification Validity,15,0.0112
+Wheel Type,15,0.0112
+Tread Pattern,15,0.0112
+Range,15,0.0112
+Compatible Vehicle Make,15,0.0112
+Resistance Level,15,0.0112
+Tea Type,15,0.0112
+Wheel Color,15,0.0112
+Water Content,15,0.0112
+Device Compatibility,15,0.0112
+Insulation Material,15,0.0112
+Interactive Elements,15,0.0112
+Weight Per Segment,15,0.0112
+Supplement Type,15,0.0112
+Cooking Time,15,0.0112
+Subject Area,15,0.0112
+Added Supplements,15,0.0112
+DPI (Dots Per Inch),14,0.0105
+Memory Type,14,0.0105
+Set Composition,14,0.0105
+Cuisine Type,14,0.0105
+Pet Type,14,0.0105
+Charging Speed,14,0.0105
+Resource Type,14,0.0105
+Heat Retention Duration,14,0.0105
+Lens Technology,14,0.0105
+Water Reservoir Capacity,14,0.0105
+Protection Features,14,0.0105
+Plant Type,14,0.0105
+Warranty Length,14,0.0105
+Fixture Type,14,0.0105
+Audio Codec Support,14,0.0105
+Included Hardware,14,0.0105
+Educational Focus,14,0.0105
+Cut Type,14,0.0105
+Operating System Version,14,0.0105
+Fast Charging Technology,14,0.0105
+Yield,14,0.0105
+Herbal Notes,14,0.0105
+Transmission Model,14,0.0105
+Aroma Profile,14,0.0105
+Age Classification,14,0.0105
+Supported Functions,14,0.0105
+Number Of Disks,13,0.0097
+Harvest Year,13,0.0097
+Oil Type,13,0.0097
+Charging Method,13,0.0097
+Number Of Ports,13,0.0097
+Cable Type,13,0.0097
+Foldability Design,13,0.0097
+Maximum Extension Length,13,0.0097
+Dial Color,13,0.0097
+Game Type,13,0.0097
+Frame Type,13,0.0097
+Voltage Measurement Range,13,0.0097
+Power Supply Type,13,0.0097
+Shank Diameter,13,0.0097
+Grip Style,13,0.0097
+Number Of Pads,13,0.0097
+Light Source Technology,13,0.0097
+Portability Feature,13,0.0097
+Sole Type,13,0.0097
+Buckle Type,13,0.0097
+End Connection Size,13,0.0097
+Size (Assembled),13,0.0097
+Socket Type,13,0.0097
+Thermal Design Power (TDP),13,0.0097
+Door Type,13,0.0097
+Seasoning,13,0.0097
+Valve Material,13,0.0097
+Carbohydrate Content (Per Serving),13,0.0097
+Target Muscle Group,13,0.0097
+Knife Types Included,13,0.0097
+Air Purification Technology,13,0.0097
+Mechanism Type,13,0.0097
+Absorption Technology,13,0.0097
+Compatible Components,13,0.0097
+Absorbency Level,12,0.0090
+Resistance Type,12,0.0090
+Maximum User Weight,12,0.0090
+Speaker Type,12,0.0090
+Hair Texture,12,0.0090
+Charging Standard,12,0.0090
+Seafood Composition,12,0.0090
+Lens Mount,12,0.0090
+Interface Type,12,0.0090
+Time Range,12,0.0090
+Maximum Data Transfer Rate,12,0.0090
+Number Of Blades,12,0.0090
+Lens Material,12,0.0090
+Protection Level,12,0.0090
+Control Output Type,12,0.0090
+Ink Color,12,0.0090
+Gauge (Awg),12,0.0090
+Filter Life,12,0.0090
+Light Mode,12,0.0090
+Brush Tip Type,12,0.0090
+Operating Pressure Range,12,0.0090
+Beam Distance (Meters),12,0.0090
+Naturalness,12,0.0090
+Edge Matching,12,0.0090
+Vehicle Year,12,0.0090
+Pump Type,12,0.0090
+Storage Conditions,12,0.0090
+Color Options,12,0.0090
+Dispensing Mechanism,12,0.0090
+Culinary Use,12,0.0090
+Dosage Per Tablet,12,0.0090
+Print Speed (Pages Per Minute),12,0.0090
+Region Availability,12,0.0090
+Coating Type,12,0.0090
+Connector Types,12,0.0090
+Juice Base,12,0.0090
+Species Suitability,12,0.0090
+Firing Mechanism,12,0.0090
+UPC,12,0.0090
+Seat Dimensions,12,0.0090
+Sensor Compatibility,12,0.0090
+Cask Finish,12,0.0090
+Input Disc Support,12,0.0090
+Exercise Functions,12,0.0090
+Indoor Unit Width,12,0.0090
+Label Color,12,0.0090
+Study Features,12,0.0090
+Sound Frequency Range,11,0.0082
+Focus Mode,11,0.0082
+Length (Collapsed),11,0.0082
+Frame Rate,11,0.0082
+Season,11,0.0082
+Helmet Type,11,0.0082
+Skill Level,11,0.0082
+Impedance,11,0.0082
+Core Height,11,0.0082
+Sole Material,11,0.0082
+Compatible Engine Type,11,0.0082
+Coverage Area,11,0.0082
+Interior Layout,11,0.0082
+Brake System,11,0.0082
+Viewing Angle,11,0.0082
+Food Form,11,0.0082
+Animal Type,11,0.0082
+Motion Type,11,0.0082
+Working Height Range,11,0.0082
+Padding Type,11,0.0082
+Container Type,11,0.0082
+Handle Color,11,0.0082
+Brush Size,11,0.0082
+Aesthetic Design,11,0.0082
+Net Size,11,0.0082
+Number Of Channels,11,0.0082
+Latency,11,0.0082
+Cleaning Method,11,0.0082
+Bristle Type,11,0.0082
+Outlet Diameter,11,0.0082
+Scalp Care,11,0.0082
+Contents Type,11,0.0082
+Interior Organization,11,0.0082
+Rim Diameter,11,0.0082
+Pre-Programmed Workouts,11,0.0082
+Bracelet Size,11,0.0082
+Cycle Time,11,0.0082
+Input/Output Interface,11,0.0082
+Herb Part Used,11,0.0082
+Taste Profile,11,0.0082
+Redemption Method,11,0.0082
+Sheet Capacity,11,0.0082
+Number Of Gears,11,0.0082
+Core Technology,11,0.0082
+Wavelength Range,11,0.0082
+Lie,11,0.0082
+Stability Features,10,0.0075
+Body Type,10,0.0075
+Bridge Type,10,0.0075
+Support Type,10,0.0075
+Camera Lens Type,10,0.0075
+Lens Coating,10,0.0075
+RAM,10,0.0075
+Audio Output Support,10,0.0075
+Ignition Type,10,0.0075
+Dish Type,10,0.0075
+Moisture Content,10,0.0075
+Reclining Range,10,0.0075
+Light Source Shape,10,0.0075
+Player Count,10,0.0075
+Puzzle Size,10,0.0075
+Sound Type,10,0.0075
+Cleanability,10,0.0075
+Device Type,10,0.0075
+Size Category,10,0.0075
+Moisture Level,10,0.0075
+Screen Type,10,0.0075
+Streaming Services Supported,10,0.0075
+Fluid Type,10,0.0075
+Brake System Compatibility,10,0.0075
+Shock Absorption,10,0.0075
+Formula,10,0.0075
+Song Count,10,0.0075
+Button Type,10,0.0075
+Customization Level,10,0.0075
+Sensitivity,10,0.0075
+Frame Style,10,0.0075
+Number Of Shelves,10,0.0075
+Effect Type,10,0.0075
+Salt Content,10,0.0075
+Pressure Measurement Range,10,0.0075
+Output Types,10,0.0075
+Spin Speed,10,0.0075
+Sun Protection Level,10,0.0075
+Audio Support,10,0.0075
+Number Of Rungs,10,0.0075
+Hole Pattern,10,0.0075
+Bottom Bracket Interface,10,0.0075
+Target Odor Type,10,0.0075
+API Service Rating,10,0.0075
+On-Board Peripherals,10,0.0075
+Seat Height,10,0.0075
+Poseability,10,0.0075
+Disc Diameter,10,0.0075
+Component Type,10,0.0075
+Test Functions,10,0.0075
+String Tension,10,0.0075
+Usage Duration,10,0.0075
+Compatibility With Pets,10,0.0075
+Set Type,10,0.0075
+Beam Angle,10,0.0075
+Cleaning Mechanism,10,0.0075
+Preparation Type,10,0.0075
+Fabric Type Compatibility,10,0.0075
+Cleaning Technology,10,0.0075
+Parasite Type Prevented,10,0.0075
+Compatible System,10,0.0075
+Cooling Design,10,0.0075
+Stitch Type Support,10,0.0075
+Steeping Time,10,0.0075
+Installation Position,10,0.0075
+Electrical Rating,10,0.0075
+Bridge Size (mm),10,0.0075
+Pain Relief Type,10,0.0075
+Components Included,10,0.0075
+Hose Type,10,0.0075
+Setup Difficulty,10,0.0075
+Visual Design,10,0.0075
+Target Use,10,0.0075
+Seat Size,10,0.0075
+Light Color Options,10,0.0075
+Gel Color,10,0.0075
+Hook Size,10,0.0075
+Battery Cell Type,9,0.0067
+Nail Type Suitability,9,0.0067
+Write Speed,9,0.0067
+Test Type,9,0.0067
+Voltage Range,9,0.0067
+Body Style,9,0.0067
+Distortion Level,9,0.0067
+Dress Length,9,0.0067
+Memory Size,9,0.0067
+Illustration Style,9,0.0067
+Number Of Display Outputs,9,0.0067
+Spring Type,9,0.0067
+Motor Type Supported,9,0.0067
+Dslr Body Material,9,0.0067
+Video Codecs,9,0.0067
+Plug Type Compatibility,9,0.0067
+Health Monitoring,9,0.0067
+Set Configuration,9,0.0067
+Uv Resistance,9,0.0067
+Fuel Type,9,0.0067
+Juice Type Compatibility,9,0.0067
+Sun Protection Factor (Spf),9,0.0067
+Ink Type,9,0.0067
+Speed,9,0.0067
+Condition,9,0.0067
+Glass Type,9,0.0067
+Notification Method,9,0.0067
+Opening Type,9,0.0067
+Preservatives Added,9,0.0067
+Filtration Type,9,0.0067
+Filter Material,9,0.0067
+Ball Type,9,0.0067
+Organic Selection,9,0.0067
+Toy Type,9,0.0067
+Position,9,0.0067
+Bearing Type,9,0.0067
+Straw Type,9,0.0067
+Input Type,9,0.0067
+Cover Material,9,0.0067
+Target User,9,0.0067
+Control Mechanism,9,0.0067
+Spool Size,9,0.0067
+Gemstone Color,9,0.0067
+Weave,9,0.0067
+Environmental Resistance,9,0.0067
+Number Of Lights,9,0.0067
+Plant Variety,9,0.0067
+Preservation Method,9,0.0067
+Charging Mode,9,0.0067
+Product Material,9,0.0067
+Usage Occasion,9,0.0067
+Network Standards Compliance,9,0.0067
+Included Services,9,0.0067
+Body Metrics Tracked,9,0.0067
+Attachment Interface,9,0.0067
+Kit Type,9,0.0067
+Unlock Method,9,0.0067
+Cutting Length,9,0.0067
+Product Weight,9,0.0067
+Lead Diameter,9,0.0067
+Preheat Time,9,0.0067
+Species Specificity,9,0.0067
+Sun Protection,9,0.0067
+Maintenance Requirement,9,0.0067
+Cooking Technology,9,0.0067
+Repair Type,9,0.0067
+Fuel Type Compatibility,9,0.0067
+Roof Type Compatibility,9,0.0067
+Indoor Unit Depth,9,0.0067
+Club Number,9,0.0067
+Top Notes,9,0.0067
+Treatment Duration,9,0.0067
+Bag Size,9,0.0067
+Shade Color,9,0.0067
+Food Pairing,9,0.0067
+Sport Compatibility,9,0.0067
+Screen Mesh Size,9,0.0067
+Axis,9,0.0067
+Vitamin Type,9,0.0067
+Graphics Included,9,0.0067
+Programmable Memory Support,9,0.0067
+Filter Type,8,0.0060
+Card Format,8,0.0060
+Speed Class Rating,8,0.0060
+ISO Range,8,0.0060
+Neck Material,8,0.0060
+Back And Sides Material,8,0.0060
+Reading Level,8,0.0060
+Backing Type,8,0.0060
+Image Stabilization,8,0.0060
+Voltage Compatibility,8,0.0060
+Terrain Type,8,0.0060
+Orientation,8,0.0060
+Clarity Level,8,0.0060
+Encryption Support,8,0.0060
+Interface Options,8,0.0060
+Strap Style,8,0.0060
+Handlebar Type,8,0.0060
+Maximum Torque,8,0.0060
+Shaft Diameter,8,0.0060
+Effects,8,0.0060
+Built-In Effects,8,0.0060
+Recording Mode,8,0.0060
+Plug Style,8,0.0060
+Adapter Type,8,0.0060
+Dishwasher Safe Components,8,0.0060
+Drive Type,8,0.0060
+Core Type,8,0.0060
+Case Type,8,0.0060
+Strap Type,8,0.0060
+Curriculum Alignment,8,0.0060
+Food Type,8,0.0060
+Clasp Type,8,0.0060
+Fill Type Compatibility,8,0.0060
+Dried Fruits,8,0.0060
+Frame Shape,8,0.0060
+Number Of Balls,8,0.0060
+Bluetooth Version,8,0.0060
+Number Of Colors,8,0.0060
+Built-In Features,8,0.0060
+Transmission Distance,8,0.0060
+Button Layout,8,0.0060
+String Gauge,8,0.0060
+Audio File Formats Supported,8,0.0060
+Ball Compatibility,8,0.0060
+Cleaning Power,8,0.0060
+Maximum Head,8,0.0060
+Backrest Style,8,0.0060
+Craftsmanship,8,0.0060
+Compression Level,8,0.0060
+Room Type,8,0.0060
+Game Compatibility,8,0.0060
+Pitch,8,0.0060
+Ventilation Features,8,0.0060
+Mounting Position,8,0.0060
+Print Temperature Range,8,0.0060
+Target Environment,8,0.0060
+Actuation Type,8,0.0060
+Plate Weight,8,0.0060
+Control Mode,8,0.0060
+Farming Method,8,0.0060
+Use Case,8,0.0060
+Mounting Option,8,0.0060
+Grip Size,8,0.0060
+Sheet Size Compatibility,8,0.0060
+Milestone Type,8,0.0060
+In-Room Amenities,8,0.0060
+Line Capacity,8,0.0060
+Compatible Vent Size,8,0.0060
+Protection Duration,8,0.0060
+Shade Shape,8,0.0060
+Data Plan Type,8,0.0060
+Camera Resolution (Rear),8,0.0060
+Camera (Front),8,0.0060
+Additive-Free Claims,8,0.0060
+Dosage Size,8,0.0060
+Handle Shape,8,0.0060
+Mango Ripeness Used,8,0.0060
+Pad Size,8,0.0060
+Source Animal,8,0.0060
+Fatty Acid Composition,8,0.0060
+Control Functions,8,0.0060
+Console Features,8,0.0060
+pH Neutrality,8,0.0060
+Fabric Type,8,0.0060
+Exterior Features,8,0.0060
+Service Scope,8,0.0060
+Spray Type,8,0.0060
+Regional Origin,8,0.0060
+Toppings,8,0.0060
+Voltage Range (DC),8,0.0060
+Power Handling Capacity,8,0.0060
+Call Features,8,0.0060
+Gain (dB),8,0.0060
+Spoke Length,8,0.0060
+Monitoring Features,8,0.0060
+Roller Width,8,0.0060
+Scent Inspiration,8,0.0060
+Number Of Drawers,7,0.0052
+Body,7,0.0052
+Stretch,7,0.0052
+Aperture Control,7,0.0052
+Fingerboard Material,7,0.0052
+Remote Access,7,0.0052
+Trigger Type,7,0.0052
+Edges,7,0.0052
+Ply Count,7,0.0052
+Update Frequency,7,0.0052
+Engine Compatibility,7,0.0052
+Temperature Control,7,0.0052
+Connector B,7,0.0052
+Weight Distribution,7,0.0052
+Artificial Intelligence Engine,7,0.0052
+Sensory Feature,7,0.0052
+Tube Length,7,0.0052
+Engine Displacement,7,0.0052
+UV Output,7,0.0052
+Stretchability,7,0.0052
+Minimum Focus Distance,7,0.0052
+Flow Control,7,0.0052
+File Format (Video),7,0.0052
+Exterior Pocket Configuration,7,0.0052
+Watch Type,7,0.0052
+Mobility,7,0.0052
+Mounting Options,7,0.0052
+Compatible Systems,7,0.0052
+Ankle Support,7,0.0052
+Dispenser Type,7,0.0052
+Vinegar Type,7,0.0052
+Bead Shape,7,0.0052
+Paint Type,7,0.0052
+Quantity Per Kit,7,0.0052
+Input Ports,7,0.0052
+Compartment Configuration,7,0.0052
+Brush Type,7,0.0052
+Massage Type,7,0.0052
+Grading,7,0.0052
+Assembly Level,7,0.0052
+Game Modes,7,0.0052
+Interior Features,7,0.0052
+Grip Material,7,0.0052
+Dry Cycle Options,7,0.0052
+Light Direction,7,0.0052
+Light Appearance,7,0.0052
+Compatible Devices,7,0.0052
+Noodle Type,7,0.0052
+Brushing Mode,7,0.0052
+CRI (Color Rendering Index),7,0.0052
+Duty Type,7,0.0052
+Resistance Properties,7,0.0052
+Filtration Technology,7,0.0052
+Lead Type,7,0.0052
+Mode Of Action,7,0.0052
+Suspension Linkage,7,0.0052
+Results Expectation,7,0.0052
+Number Of Holes,7,0.0052
+Lens Construction,7,0.0052
+Max Turbo Frequency,7,0.0052
+Hood Type,7,0.0052
+Gear Ratio,7,0.0052
+Exterior Finish,7,0.0052
+Volume Range,7,0.0052
+Solution Type,7,0.0052
+Smartphone Integration,7,0.0052
+Mop Type,7,0.0052
+Rind Type,7,0.0052
+Shelf Type,7,0.0052
+Camera Compatibility,7,0.0052
+Balance Type,7,0.0052
+Max Memory Speed,7,0.0052
+Knobs,7,0.0052
+Head Design,7,0.0052
+Regional Style,7,0.0052
+Nut Type,7,0.0052
+Brush Diameter,7,0.0052
+Current Draw,7,0.0052
+Nib Size,7,0.0052
+Primary Function,7,0.0052
+Skin Concern,7,0.0052
+Light Type,7,0.0052
+Sample Rate,7,0.0052
+Tire Compatibility,7,0.0052
+Cycle Programs,7,0.0052
+Skin Benefit,7,0.0052
+Seat Capacity,7,0.0052
+Software Included,7,0.0052
+Hat Style,7,0.0052
+Compatible Use,7,0.0052
+Drivetrain Speed Compatibility,7,0.0052
+Add-In Compatibility,7,0.0052
+Stroke Length,7,0.0052
+Drag Weight,7,0.0052
+Pedal Assist Levels,7,0.0052
+Access Duration,7,0.0052
+Core Diameter,7,0.0052
+Staple Type,7,0.0052
+Series,7,0.0052
+Target Room Size,7,0.0052
+Hook Style,7,0.0052
+Spread,7,0.0052
+Tolerance Level,7,0.0052
+Flavor Variant,7,0.0052
+End Cap Design,7,0.0052
+Safety Certifications,7,0.0052
+Training Focus,7,0.0052
+Target Parasite,7,0.0052
+Tool Included,7,0.0052
+Blade Color,7,0.0052
+Kit Includes,7,0.0052
+Service Categories,7,0.0052
+Gender Targeting,6,0.0045
+Camera Type,6,0.0045
+Wireless Standard,6,0.0045
+Housing Shape,6,0.0045
+Inlay,6,0.0045
+Cable Diameter,6,0.0045
+Handle Ergonomics,6,0.0045
+Reflectivity Type,6,0.0045
+Time Of Use,6,0.0045
+Intensity,6,0.0045
+Harness Type,6,0.0045
+Maximum Extended Height,6,0.0045
+Shaft Material,6,0.0045
+Cushion Level,6,0.0045
+Video Resolution Support,6,0.0045
+Resistance Range,6,0.0045
+Power Dissipation,6,0.0045
+Wireless Communication Protocol,6,0.0045
+Objective Lens Diameter,6,0.0045
+Earring Length,6,0.0045
+Fabric Weight,6,0.0045
+Moisturization Level,6,0.0045
+Number Of Chairs,6,0.0045
+Seat Coverage,6,0.0045
+Temperature Requirement,6,0.0045
+Pet Compatibility,6,0.0045
+Cover Color,6,0.0045
+Mirror Type,6,0.0045
+Console Type,6,0.0045
+Wash Effect,6,0.0045
+Seam Type,6,0.0045
+Projectile Type,6,0.0045
+Detection Method,6,0.0045
+Bristle Color,6,0.0045
+Spiciness Level,6,0.0045
+Color Mode,6,0.0045
+Instrument Type,6,0.0045
+String Material,6,0.0045
+Tuning Machine Type,6,0.0045
+Sound Features,6,0.0045
+Control Technology,6,0.0045
+Energy Efficiency Class,6,0.0045
+Drying Technology,6,0.0045
+Inflation Type,6,0.0045
+Sport Type,6,0.0045
+Sensor Types,6,0.0045
+Thread Count,6,0.0045
+Number Of Hooks,6,0.0045
+Bristle Stiffness,6,0.0045
+Noodle Type Compatibility,6,0.0045
+Power Outlet Availability,6,0.0045
+Power Rating (Wattage),6,0.0045
+Roller Diameter,6,0.0045
+Carrier Type,6,0.0045
+Upholstery,6,0.0045
+Refrigerant Type,6,0.0045
+Interior Compartment,6,0.0045
+Puzzle Type,6,0.0045
+Blade Material Coating,6,0.0045
+Panel Width,6,0.0045
+Mounting System,6,0.0045
+Cache Size,6,0.0045
+Edition Type,6,0.0045
+Visual Feature,6,0.0045
+Sealing Type,6,0.0045
+End Type,6,0.0045
+Flywheel Weight,6,0.0045
+Mirror Shape,6,0.0045
+Screw Size,6,0.0045
+Fork Material,6,0.0045
+Layer Construction,6,0.0045
+Cartridge Type,6,0.0045
+Caffeine Level,6,0.0045
+Cultivation Type,6,0.0045
+Fish Type,6,0.0045
+Interior Color,6,0.0045
+Controller Type,6,0.0045
+Deck Material,6,0.0045
+Extension Width,6,0.0045
+Leash Length,6,0.0045
+Cut Style,6,0.0045
+Print Resolution (DPI),6,0.0045
+Tea Form,6,0.0045
+Shader Units,6,0.0045
+Core Clock Speed,6,0.0045
+Electrical Connector Type,6,0.0045
+Cutting Edge Type,6,0.0045
+Treatment,6,0.0045
+Frame Design,6,0.0045
+Midsole Material,6,0.0045
+Armrest Type,6,0.0045
+Integrated Features,6,0.0045
+Added Sugars,6,0.0045
+Amperage Range,6,0.0045
+Setting Function,6,0.0045
+Data Allowance,6,0.0045
+Stitch Speed,6,0.0045
+Exercise Type,6,0.0045
+Rental Location,6,0.0045
+Target Symptom,6,0.0045
+Bar Type,6,0.0045
+Cooking Surface Type,6,0.0045
+Easy Grip Handle,6,0.0045
+Tilt Angle,6,0.0045
+Play Pattern,6,0.0045
+Protocol Support,6,0.0045
+Output Impedance,6,0.0045
+Sharpener Type,6,0.0045
+Ideal For,6,0.0045
+Feedback Mechanism,6,0.0045
+Receiver Type,6,0.0045
+Display Metrics,6,0.0045
+Treatment Purpose,6,0.0045
+Dice Types,6,0.0045
+Joint Type,6,0.0045
+Treat Type,6,0.0045
+Rope Type,6,0.0045
+Search Mode,6,0.0045
+Shelves Material,6,0.0045
+Number Of Tools,6,0.0045
+Leaf Color,6,0.0045
+Base Notes,6,0.0045
+Box Design Theme,6,0.0045
+Loft,6,0.0045
+Membrane Material,6,0.0045
+Maximum Voltage,6,0.0045
+Power Delivery,6,0.0045
+Authentication Protocol,6,0.0045
+Activity Features,6,0.0045
+Sauce Type,6,0.0045
+Religious Tradition,6,0.0045
+Fruit Source,6,0.0045
+Voltage Range (AC),6,0.0045
+Microcontroller,6,0.0045
+Bearing Material,6,0.0045
+Channel Type,6,0.0045
+Audio Language,6,0.0045
+Composition,6,0.0045
+Monitoring Parameters,6,0.0045
+Nut Content,6,0.0045
+Added Nutrients,6,0.0045
+Filling,6,0.0045
+Region Of Origin,6,0.0045
+Coupler Type,6,0.0045
+Alloy Grade,6,0.0045
+Food Compatibility,6,0.0045
+Spray Angle,6,0.0045
+Test Components,6,0.0045
+Strip Length,6,0.0045
+Flesh Color,6,0.0045
+Insert Corner Radius,6,0.0045
+Maximum Resistance Level,6,0.0045
+Oem Number,6,0.0045
+Slice Thickness,6,0.0045
+Paddle Length,6,0.0045
+Intended Material,6,0.0045
+Paint Type Compatibility,6,0.0045
+Number Of Meter Positions,6,0.0045
+Cleaners Included,6,0.0045
+Orientation Support,5,0.0037
+Seat Adjustability,5,0.0037
+Inflatable Type,5,0.0037
+Freezer Type,5,0.0037
+Top Material,5,0.0037
+String Type,5,0.0037
+Fretted Or Fretless,5,0.0037
+Pickups Configuration,5,0.0037
+Interactivity Level,5,0.0037
+Heat Source Compatibility,5,0.0037
+Locking Mechanism Type,5,0.0037
+Expandability,5,0.0037
+Image Sensor Size,5,0.0037
+Wheel Configuration,5,0.0037
+Communication Interface,5,0.0037
+Aspect Ratio,5,0.0037
+Storage Type,5,0.0037
+Playing Technique,5,0.0037
+Measurement Method,5,0.0037
+Seat Cushion Density,5,0.0037
+Support Level,5,0.0037
+Duration Of Adhesion,5,0.0037
+Heel Height,5,0.0037
+Outsole Material,5,0.0037
+Heel Type,5,0.0037
+Card Type,5,0.0037
+Supported Protocols,5,0.0037
+Construction Type,5,0.0037
+Conversion Type,5,0.0037
+Detail Level,5,0.0037
+IR Range,5,0.0037
+Leash Type,5,0.0037
+Exercise Functionality,5,0.0037
+Sound Level,5,0.0037
+Outputs,5,0.0037
+Keyed vs Keyless,5,0.0037
+Carbohydrate Type,5,0.0037
+Padding Material,5,0.0037
+Abrasiveness Level,5,0.0037
+Paper Width,5,0.0037
+Viscosity,5,0.0037
+Media Format,5,0.0037
+Toe Style,5,0.0037
+Topic Focus,5,0.0037
+Transportation Guidance,5,0.0037
+Case Shape,5,0.0037
+Bread Type,5,0.0037
+Grain Size,5,0.0037
+Side Impact Protection,5,0.0037
+Exfoliant Type,5,0.0037
+Adjustable Size,5,0.0037
+Bounce Level,5,0.0037
+Module Size,5,0.0037
+Mask Shape,5,0.0037
+Seed Type,5,0.0037
+Stitching Type,5,0.0037
+Carrying Style,5,0.0037
+Dust Resistance Rating,5,0.0037
+Sensing Technology,5,0.0037
+Scale Units,5,0.0037
+Connection Material,5,0.0037
+Depth Rating,5,0.0037
+Operating Environment,5,0.0037
+Shutter Function,5,0.0037
+Hook Type,5,0.0037
+Circumference,5,0.0037
+Exterior Color,5,0.0037
+Meat Type,5,0.0037
+Traction Pattern,5,0.0037
+Illumination Type,5,0.0037
+Transmitter Type,5,0.0037
+Club Head Material,5,0.0037
+Content Format Support,5,0.0037
+Water Temperature Range,5,0.0037
+Alarm Type,5,0.0037
+Boiling Point,5,0.0037
+Response,5,0.0037
+Image Resolution Quality,5,0.0037
+Plate Type,5,0.0037
+Concentration Type,5,0.0037
+Fan Speed Settings,5,0.0037
+Cymbal Type,5,0.0037
+Hair Color,5,0.0037
+Preparation Style,5,0.0037
+Seat Shape,5,0.0037
+Axle Standard,5,0.0037
+Tare Weight,5,0.0037
+Rice Type,5,0.0037
+Interface Compatibility,5,0.0037
+Bean Form,5,0.0037
+Can Size,5,0.0037
+Airflow Technology,5,0.0037
+Category,5,0.0037
+Lens Shape,5,0.0037
+Non-Stick Feature,5,0.0037
+Base Curve,5,0.0037
+Heat Dissipation Method,5,0.0037
+Billing Cycle,5,0.0037
+Port Speed,5,0.0037
+Drying Method,5,0.0037
+Stripping Strength,5,0.0037
+Sizing,5,0.0037
+Door Material,5,0.0037
+Compatible Battery Type,5,0.0037
+Goggle Size,5,0.0037
+Operation Type,5,0.0037
+Nicotine Strength,5,0.0037
+Page Material,5,0.0037
+Cutting Mechanism,5,0.0037
+Number Of Fingerprint Entries,5,0.0037
+Activation Time,5,0.0037
+Therapeutic Class,5,0.0037
+Tier Count,5,0.0037
+Primary Protein Source,5,0.0037
+Scanning Distance,5,0.0037
+Meal Type,5,0.0037
+Essential Oils,5,0.0037
+Number Of Cards,5,0.0037
+Weight Type,5,0.0037
+E-Liquid Capacity,5,0.0037
+Version,5,0.0037
+Product Category,5,0.0037
+Collagen Amount,5,0.0037
+Electrode Material,5,0.0037
+Termination Method,5,0.0037
+Farm or Estate,5,0.0037
+Edge Profile Type,5,0.0037
+Nozzle Material,5,0.0037
+Cutting Edge Geometry,5,0.0037
+Wind Speed Unit,5,0.0037
+Fuse Type,5,0.0037
+Coil Resistance,5,0.0037
+Freshness Level,5,0.0037
+Privacy Type,5,0.0037
+Oil Base,5,0.0037
+Rotor Type,5,0.0037
+Build Volume,5,0.0037
+Head Style,5,0.0037
+Housing Finish,5,0.0037
+Fraction Types,5,0.0037
+Battery Voltage,5,0.0037
+Cleaning Surface Compatibility,5,0.0037
+Species Name,5,0.0037
+Action Type,5,0.0037
+Target Identification,5,0.0037
+Piston Bore Size,5,0.0037
+Coating,5,0.0037
+Rod Power,5,0.0037
+Ventilation Design,5,0.0037
+Number Of Tests,5,0.0037
+Honey Type,5,0.0037
+Spar Diameter,5,0.0037
+Program Type,5,0.0037
+Lens Color (Activated),5,0.0037
+Racket Weight,5,0.0037
+Compatible Tool Type,5,0.0037
+Pencil Compatibility,5,0.0037
+Finish/Color,5,0.0037
+Maintenance Tasks Included,5,0.0037
+Bloom Color,5,0.0037
+Filtration Media Type,5,0.0037
+Unfolded Dimensions,5,0.0037
+Jaw Type,5,0.0037
+Ignition Method,5,0.0037
+Wear Time,5,0.0037
+Die Set Size,5,0.0037
+Total Carat Weight,5,0.0037
+Feedback Mode,5,0.0037
+Rice Blend Composition,5,0.0037
+RPM (Rotations Per Minute),5,0.0037
+Active Additives,5,0.0037
+Application Compatibility,5,0.0037
+Interior Padding,5,0.0037
+Fabric,5,0.0037
+Sponge Hardness,5,0.0037
+Repair Procedures,5,0.0037
+Instrument Compatibility,5,0.0037
+Media Source,5,0.0037
+Symbolic Meaning,5,0.0037
+Load Voltage,5,0.0037
+Application Stage,5,0.0037
+Micronutrients,5,0.0037
+Panel Size,5,0.0037
+Hand Shaft Length,5,0.0037
+Tape Color,5,0.0037
+Fillers And Binders,5,0.0037
+Blade Style,5,0.0037
+Additives And Fillers,5,0.0037
+Suitability For Hair Type,5,0.0037
+Route Of Administration,5,0.0037
+Adjustment Function,5,0.0037
+Adhesion Surface,5,0.0037
+Therapy Mode,5,0.0037
+UAV Compatibility,5,0.0037
+Weight (Basis Weight),5,0.0037
+Waveform Type,5,0.0037
+Dinosaur Species,5,0.0037
+Add-On Services,5,0.0037
+Multi-Currency Support,5,0.0037
+Payment Gateway Support,5,0.0037
+Form Type,4,0.0030
+Brew Method Compatibility,4,0.0030
+Exercise Type Compatibility,4,0.0030
+Door Configuration,4,0.0030
+Pickup Type,4,0.0030
+Number Of Strings,4,0.0030
+Skin Benefits,4,0.0030
+Solubility,4,0.0030
+Auto Programs,4,0.0030
+Cable Material,4,0.0030
+Issue Frequency,4,0.0030
+Inclusion Type,4,0.0030
+Canopy Type,4,0.0030
+Display,4,0.0030
+Gas Type,4,0.0030
+Cooking Surface Texture,4,0.0030
+Art Medium,4,0.0030
+Instruction Style,4,0.0030
+Tool Requirement,4,0.0030
+Thread Type,4,0.0030
+Optical Drive,4,0.0030
+Line Thickness,4,0.0030
+Card Size,4,0.0030
+Glow Effect Type,4,0.0030
+Dimmable,4,0.0030
+Diagnostic Coverage,4,0.0030
+Sun Visor,4,0.0030
+Movement Type,4,0.0030
+Target Deposit Type,4,0.0030
+Fire Rating Compatibility,4,0.0030
+Load Type,4,0.0030
+Light Features,4,0.0030
+Backlight Color,4,0.0030
+Sound Engine,4,0.0030
+Temperature Measurement Range,4,0.0030
+Media Streaming,4,0.0030
+Video Output Interface,4,0.0030
+Tip Material,4,0.0030
+Signal Range,4,0.0030
+Carbonation Level,4,0.0030
+Airtightness,4,0.0030
+Fuel Tank Capacity,4,0.0030
+Treatment Ratio,4,0.0030
+Primary Goal,4,0.0030
+Palette Size,4,0.0030
+Mounting Pattern,4,0.0030
+Heat Level,4,0.0030
+Input Sources,4,0.0030
+Diaper Type,4,0.0030
+Key,4,0.0030
+Stretch Level,4,0.0030
+Ink Reusability,4,0.0030
+Hemline,4,0.0030
+Expressiveness,4,0.0030
+Coverage,4,0.0030
+Protective Features,4,0.0030
+Swivel Type,4,0.0030
+Water Type Compatibility,4,0.0030
+Test Parameters,4,0.0030
+Noise Cancellation Type,4,0.0030
+Gauge Type,4,0.0030
+Biodegradability,4,0.0030
+Audio Input Types,4,0.0030
+Shaft Flexibility,4,0.0030
+Density,4,0.0030
+Pressure Units,4,0.0030
+Button Shape,4,0.0030
+Magnet Strength,4,0.0030
+Earring Back Type,4,0.0030
+Minimum Height,4,0.0030
+Leg Sections,4,0.0030
+EMI Shielding,4,0.0030
+Contrast Ratio,4,0.0030
+Tubing Length,4,0.0030
+Bearing Precision Rating,4,0.0030
+Boot Material,4,0.0030
+Software Update Support,4,0.0030
+Head Shape,4,0.0030
+Cook Time,4,0.0030
+Skin Tone,4,0.0030
+Lamp Type,4,0.0030
+Contact Configuration,4,0.0030
+Bumper Position,4,0.0030
+Bristle Shape,4,0.0030
+Leather Origin,4,0.0030
+Barrel Material,4,0.0030
+Toasting Settings,4,0.0030
+Vibration Frequency,4,0.0030
+Facial Expression,4,0.0030
+Audio Feedback,4,0.0030
+Prop Type,4,0.0030
+Transmission,4,0.0030
+Corrosion Resistance Rating,4,0.0030
+Onboard Lan,4,0.0030
+Redemption Type,4,0.0030
+Fluid Path Material,4,0.0030
+File Format Export,4,0.0030
+Exercise Compatibility,4,0.0030
+License Type,4,0.0030
+Valve Compatibility,4,0.0030
+Resistance Compatibility,4,0.0030
+Bench Type,4,0.0030
+Medication Type,4,0.0030
+Obstacle Avoidance,4,0.0030
+Navigation Technology,4,0.0030
+Swivel Range,4,0.0030
+Freshness Grade,4,0.0030
+Type Of Milk,4,0.0030
+Handle Grip Type,4,0.0030
+CFM Rating,4,0.0030
+Game Duration,4,0.0030
+Map Region,4,0.0030
+Game Title,4,0.0030
+Mop Material,4,0.0030
+Barbell Length,4,0.0030
+Blade Span,4,0.0030
+Cycle Life,4,0.0030
+Infusion Color,4,0.0030
+Chipset,4,0.0030
+Floor Type,4,0.0030
+Illumination Color,4,0.0030
+Seed Status,4,0.0030
+Bone Presence,4,0.0030
+Microphone Polar Pattern,4,0.0030
+Model Compatibility,4,0.0030
+Tip Design,4,0.0030
+Output Tray Capacity,4,0.0030
+Number Of Light Modes,4,0.0030
+Zoom Range,4,0.0030
+Play Mode,4,0.0030
+Moderation Tools,4,0.0030
+Storage Features,4,0.0030
+Bottle Type,4,0.0030
+Sugar Type,4,0.0030
+Rim Design,4,0.0030
+Exercise Variety,4,0.0030
+Bead Size,4,0.0030
+Cancellation Policy,4,0.0030
+Access Type,4,0.0030
+Needle Type,4,0.0030
+Maximum Continuous Discharge Current,4,0.0030
+Tine Count,4,0.0030
+Accepted Locations,4,0.0030
+Filter Element Compatibility,4,0.0030
+Wall Thickness (Shrunk),4,0.0030
+Head Type,4,0.0030
+Switching Mechanism,4,0.0030
+Strap Configuration,4,0.0030
+Face Technology,4,0.0030
+Network Technology,4,0.0030
+Scan Technology,4,0.0030
+Face Material,4,0.0030
+Pack Type,4,0.0030
+Gas Type Compatibility,4,0.0030
+Backrest Angle Range,4,0.0030
+Mobile Printing,4,0.0030
+Edging,4,0.0030
+Regulator Type,4,0.0030
+Stand Type,4,0.0030
+Mash Bill,4,0.0030
+Dive Mode,4,0.0030
+Performance Rating,4,0.0030
+Release Type,4,0.0030
+Caliber,4,0.0030
+Filter Efficiency (MerV Rating),4,0.0030
+Seasoning Type,4,0.0030
+Cable Management,4,0.0030
+Maturity Stage,4,0.0030
+Contact Material,4,0.0030
+Spray Modes,4,0.0030
+Adjustable Airflow Direction,4,0.0030
+Noodle Width,4,0.0030
+Aroma Intensity,4,0.0030
+Sheet Finish,4,0.0030
+Visual Style,4,0.0030
+Compressor Type,4,0.0030
+Fabric Material,4,0.0030
+Bezel Type,4,0.0030
+Activation Mechanism,4,0.0030
+M.2 Form Factor Support,4,0.0030
+Logo,4,0.0030
+Cup Type,4,0.0030
+Battery Voltage Compatibility,4,0.0030
+Board Size,4,0.0030
+Print Type,4,0.0030
+Lactose Level,4,0.0030
+Training Functions,4,0.0030
+Door Compatibility,4,0.0030
+Window Type,4,0.0030
+Included Pieces,4,0.0030
+Cylinder Length,4,0.0030
+Fastener Type,4,0.0030
+Grating Styles,4,0.0030
+Radar Bands Detected,4,0.0030
+Fruit Color,4,0.0030
+Book Format,4,0.0030
+Handle Style,4,0.0030
+Stamp Design,4,0.0030
+Bean Type,4,0.0030
+Marbling Level,4,0.0030
+Subscription Model,4,0.0030
+Suspension Travel,4,0.0030
+Crankset Length,4,0.0030
+Indoor Unit Dimensions,4,0.0030
+Collar Type,4,0.0030
+Wash Technology,4,0.0030
+Panel Height,4,0.0030
+Arch Support Type,4,0.0030
+Massage Function,4,0.0030
+Bobbin Type,4,0.0030
+Throttle Type,4,0.0030
+Shrink Temperature,4,0.0030
+Repair Functions,4,0.0030
+Spare Parts Included,4,0.0030
+Stock Material,4,0.0030
+Clamp Type,4,0.0030
+Inner Pot Material,4,0.0030
+Franchise,4,0.0030
+Reporting Frequency,4,0.0030
+Sensory Properties,4,0.0030
+Sun Protection Type,4,0.0030
+Swing Motion Type,4,0.0030
+Scent Type Compatibility,4,0.0030
+Number Of Doors,4,0.0030
+Wine Base,4,0.0030
+Play Features,4,0.0030
+Slide Type,4,0.0030
+Focus Area,4,0.0030
+Gemstone Cut,4,0.0030
+Number Of Poles,4,0.0030
+Safety Standard Compliance,4,0.0030
+KV Rating,4,0.0030
+Machine Type,4,0.0030
+Speaker Configuration,4,0.0030
+Curing Method,4,0.0030
+Butter Type,4,0.0030
+Egg Type,4,0.0030
+Current Range,4,0.0030
+Cut Of Meat,4,0.0030
+Cooking Grate Type,4,0.0030
+Breading Type,4,0.0030
+Policy Type,4,0.0030
+Premium Frequency,4,0.0030
+Primary Composition,4,0.0030
+Tabletop Thickness,4,0.0030
+Dental Benefit,4,0.0030
+Active Area Size,4,0.0030
+Verification Method,4,0.0030
+Shaft Height,4,0.0030
+Animation Type,4,0.0030
+Bowl Material,4,0.0030
+Writing Style Emphasis,4,0.0030
+Capacitor Technology,4,0.0030
+Luster,4,0.0030
+Testing Functionality,4,0.0030
+Cacao Content,4,0.0030
+Chemical Properties,4,0.0030
+Nutritional Benefit,4,0.0030
+Translation,4,0.0030
+Pendant Shape,4,0.0030
+Volume Count,4,0.0030
+Chain Length,4,0.0030
+Size Dimensions,4,0.0030
+Number Of Characters,4,0.0030
+Membrane Color,4,0.0030
+Wash Type,4,0.0030
+Scent Name,4,0.0030
+Functionality Type,4,0.0030
+Injector Type,4,0.0030
+Compatible Laser Type,4,0.0030
+Box Style,4,0.0030
+Resistance Value,4,0.0030
+Dipstick Type,4,0.0030
+Nail Compatibility,4,0.0030
+Interface Standard,4,0.0030
+Mouthfeel,4,0.0030
+Fiber Colors,4,0.0030
+Graduation,4,0.0030
+Dish Type Compatibility,4,0.0030
+Data Rate,4,0.0030
+Color Depth Support,4,0.0030
+Cleaning Surface,4,0.0030
+Type Of Repair,4,0.0030
+Gear Pitch,4,0.0030
+Spine Size,4,0.0030
+Board Width,4,0.0030
+Target Bird Species,4,0.0030
+Finger Position,4,0.0030
+Response Format,4,0.0030
+Battery Size,4,0.0030
+HDR Support,4,0.0030
+Usage Purpose,4,0.0030
+Safety Rating,4,0.0030
+Paper Color,4,0.0030
+Gear Material,4,0.0030
+Spray Function Type,4,0.0030
+Nozzle Diameter,4,0.0030
+Bit Type,4,0.0030
+Helmet Compatibility,4,0.0030
+Nozzle Count,4,0.0030
+Armor Placement,4,0.0030
+Work Type,4,0.0030
+Technology Used,4,0.0030
+Safety For Species,4,0.0030
+Result Type,4,0.0030
+Reel Size,4,0.0030
+Hoop Sizes Available,4,0.0030
+Editing Features,4,0.0030
+Thread Type Compatibility,4,0.0030
+Exposure Tools,4,0.0030
+Input Options,4,0.0030
+Additional Pockets,4,0.0030
+Key Active Ingredients,4,0.0030
+Rope Compatibility,4,0.0030
+Internet Speed,4,0.0030
+Sync Mode,4,0.0030
+Add-In Type,4,0.0030
+Knot Style Compatibility,4,0.0030
+Nominal Weight,4,0.0030
+Discount And Coupon Integration,4,0.0030
+Target Infections,4,0.0030
+Wire Size Range,4,0.0030
+Tint Darkness Level,4,0.0030
+Merchandise Included,4,0.0030
+Cart Abandonment Tools,4,0.0030
+Game Types,4,0.0030
+Fit and Sizing,4,0.0030
+Weight Class Color,3,0.0022
+Ball Diameter,3,0.0022
+Finish Effect,3,0.0022
+Assembly Required,3,0.0022
+Material Finish,3,0.0022
+Impact Absorption Rating,3,0.0022
+Stimulant Type,3,0.0022
+Shutter Type,3,0.0022
+Key Size,3,0.0022
+Resolution (Recording),3,0.0022
+Wired Connectivity,3,0.0022
+Intensity Levels,3,0.0022
+Disc Format,3,0.0022
+DHA Source,3,0.0022
+Key System,3,0.0022
+Mouse DPI,3,0.0022
+Optical Design,3,0.0022
+Keyboard Layout,3,0.0022
+HDMI Version,3,0.0022
+Stroller Type,3,0.0022
+Decoding Capability,3,0.0022
+Crust Color Options,3,0.0022
+Programmable Settings,3,0.0022
+Comfort,3,0.0022
+Burner Type,3,0.0022
+Volatility,3,0.0022
+Class Of Amplification,3,0.0022
+Video Speed Class,3,0.0022
+Instructor Credentials,3,0.0022
+Directionality,3,0.0022
+Built-In Storage,3,0.0022
+Photo Mode,3,0.0022
+Processor Brand,3,0.0022
+Printability,3,0.0022
+Automation Level,3,0.0022
+Seat Padding,3,0.0022
+Toe Shape,3,0.0022
+Stem Length,3,0.0022
+Clamp Diameter,3,0.0022
+Probe Type,3,0.0022
+Light Effect Type,3,0.0022
+Pole Type,3,0.0022
+Working Pressure,3,0.0022
+Fitting Shape,3,0.0022
+Wax Coating Type,3,0.0022
+Led Type,3,0.0022
+Pulley Size,3,0.0022
+Rotation Type,3,0.0022
+Elasticity,3,0.0022
+Controller Layout,3,0.0022
+Security Function,3,0.0022
+Print Method,3,0.0022
+Sim Size Compatibility,3,0.0022
+Fermentation Status,3,0.0022
+Pore Size,3,0.0022
+Recipe Count,3,0.0022
+Points Of Interest Coverage,3,0.0022
+Sheerness,3,0.0022
+Strap Length,3,0.0022
+Ring Diameter,3,0.0022
+Color Usage,3,0.0022
+Tissue Count,3,0.0022
+Playing Dimensions,3,0.0022
+ARA Source,3,0.0022
+Number Of Positions,3,0.0022
+Connection Method,3,0.0022
+Input Power Type,3,0.0022
+Shine Level,3,0.0022
+Microphone Input Type,3,0.0022
+Redemption Format,3,0.0022
+Recipient Notification,3,0.0022
+Purity (Fineness),3,0.0022
+Buoyancy,3,0.0022
+Onset Of Action,3,0.0022
+Platform Material,3,0.0022
+Calibration Certifications,3,0.0022
+Reel Type,3,0.0022
+Hand Coverage,3,0.0022
+Fill Compatibility,3,0.0022
+Scent Intensity Settings,3,0.0022
+Liquid Type Compatibility,3,0.0022
+Switching Function,3,0.0022
+Imaging Mode Support,3,0.0022
+Sound Output,3,0.0022
+Radio Band Support,3,0.0022
+Sonar Type,3,0.0022
+Time Setting Resolution,3,0.0022
+Finish Coating,3,0.0022
+Safety Alerts,3,0.0022
+Read Range,3,0.0022
+Damping Technology,3,0.0022
+Frequency,3,0.0022
+Clamp Type Compatibility,3,0.0022
+Controller Support,3,0.0022
+Net Color,3,0.0022
+Temple Style,3,0.0022
+Belt Type,3,0.0022
+Inflation Method,3,0.0022
+Line Material,3,0.0022
+Thread Material,3,0.0022
+Rated Lamp Life,3,0.0022
+3D Support,3,0.0022
+Diaphragm Material,3,0.0022
+Assembly Method,3,0.0022
+Wheel Material,3,0.0022
+Cure Time,3,0.0022
+Damping Mechanism Type,3,0.0022
+Artificial Additives,3,0.0022
+Load Orientation,3,0.0022
+Slat Type,3,0.0022
+Snare Type,3,0.0022
+Hinge Type,3,0.0022
+Wash Method Compatibility,3,0.0022
+Leg Finish,3,0.0022
+Kit Components,3,0.0022
+Humidification Technology,3,0.0022
+Engraving Option,3,0.0022
+Heat Treatment,3,0.0022
+Growth Habit,3,0.0022
+Durometer,3,0.0022
+Deck Length,3,0.0022
+Room Coverage,3,0.0022
+Net Shape,3,0.0022
+Architecture,3,0.0022
+License,3,0.0022
+Focus Mechanism,3,0.0022
+Number Of Chambers,3,0.0022
+Measurement Mode,3,0.0022
+Refresh Rate,3,0.0022
+Action,3,0.0022
+Special Dietary Feature,3,0.0022
+Piston Diameter,3,0.0022
+Stability,3,0.0022
+Board Compatibility,3,0.0022
+Line Weight (Lb Test),3,0.0022
+Tray Type,3,0.0022
+Safety Harness,3,0.0022
+Connectivity Requirement,3,0.0022
+Tool Compatibility,3,0.0022
+Extension Mechanism,3,0.0022
+Thematic Design,3,0.0022
+Basket Material,3,0.0022
+Ingredient Additives,3,0.0022
+Appearance,3,0.0022
+Tine Spacing,3,0.0022
+Head Size,3,0.0022
+Antenna Type,3,0.0022
+Online Service,3,0.0022
+Noise Reduction Rating,3,0.0022
+Pressure Level,3,0.0022
+Number Of Tines,3,0.0022
+String Pattern,3,0.0022
+Blade Design,3,0.0022
+Vibration Isolation,3,0.0022
+Programmable Modes,3,0.0022
+Vacuum Compatibility,3,0.0022
+Cleat Configuration,3,0.0022
+Storage Interface,3,0.0022
+Base Diameter,3,0.0022
+Safety Guard,3,0.0022
+Fader Type,3,0.0022
+Prescription Type,3,0.0022
+Calendar Format,3,0.0022
+Tabletop Shape,3,0.0022
+Inflation Speed,3,0.0022
+Absorbent Material,3,0.0022
+Access Level,3,0.0022
+Subscription Type,3,0.0022
+Number Of Towel Bars,3,0.0022
+Marination Type,3,0.0022
+Art Style,3,0.0022
+Farm Raised Or Wild,3,0.0022
+Jaw Width,3,0.0022
+Generator Type,3,0.0022
+Topup Type,3,0.0022
+Skin Finish,3,0.0022
+Nebulization Rate,3,0.0022
+Seamless Construction,3,0.0022
+Chocolate Type,3,0.0022
+Lens Color (Base),3,0.0022
+Number Of Loads,3,0.0022
+Number Of Bands,3,0.0022
+Mouthpiece Design,3,0.0022
+Sample Type,3,0.0022
+Tine Shape,3,0.0022
+Fan Size,3,0.0022
+Extract Type,3,0.0022
+Fragrance Concentration,3,0.0022
+Karaoke Style,3,0.0022
+Water Filtration,3,0.0022
+Science Discipline,3,0.0022
+Max Memory Capacity,3,0.0022
+Chain Compatibility,3,0.0022
+Lighting System,3,0.0022
+On/Off Mechanism,3,0.0022
+Racket Material,3,0.0022
+Trap Technology,3,0.0022
+Accessory Features,3,0.0022
+Hold Strength,3,0.0022
+Rating,3,0.0022
+Hanging System,3,0.0022
+Vocabulary Focus,3,0.0022
+Cleanliness Target,3,0.0022
+Equalization (EQ),3,0.0022
+Cable Jacket Color,3,0.0022
+Lock Body Material,3,0.0022
+Track Type,3,0.0022
+Exclusions,3,0.0022
+Cuff Size,3,0.0022
+Kill Mechanism,3,0.0022
+Body Location,3,0.0022
+Reading Time,3,0.0022
+Steam Output,3,0.0022
+Residue,3,0.0022
+Application Site,3,0.0022
+Insulation Level,3,0.0022
+Filter Modes,3,0.0022
+Faucet Compatibility,3,0.0022
+Output Shaft Spline Count,3,0.0022
+Graphic Type,3,0.0022
+Pant Length,3,0.0022
+Service Duration,3,0.0022
+Blade Diameter,3,0.0022
+GPU Model,3,0.0022
+Maximum Solar Input Voltage,3,0.0022
+Input Impedance,3,0.0022
+Glove Type,3,0.0022
+Nutrient Density,3,0.0022
+Detection Technology,3,0.0022
+Laser Color,3,0.0022
+Design Technique,3,0.0022
+Thread Diameter,3,0.0022
+Waste Bin Capacity,3,0.0022
+Alcohol Concentration,3,0.0022
+Power Level,3,0.0022
+Measurement Speed,3,0.0022
+Sample Size,3,0.0022
+Pouring Mechanism,3,0.0022
+Number Of Cooking Zones,3,0.0022
+Functional Features,3,0.0022
+Weapon Type,3,0.0022
+Cushion Type,3,0.0022
+Realistic Design,3,0.0022
+Image Sensor Resolution,3,0.0022
+Friction Type,3,0.0022
+Bottle Material,3,0.0022
+Tilter Type,3,0.0022
+Sensitivity Modes,3,0.0022
+Wall Insulation,3,0.0022
+Expansion Slots,3,0.0022
+Camera Features,3,0.0022
+Neck Shape,3,0.0022
+Control Layout,3,0.0022
+Number Of Toothbrush Slots,3,0.0022
+Stylus Type,3,0.0022
+Dropout Spacing,3,0.0022
+Headset Standard,3,0.0022
+Program Name,3,0.0022
+ACEA Rating,3,0.0022
+Seat Material,3,0.0022
+Detection Depth,3,0.0022
+Coil Type,3,0.0022
+Configuration,3,0.0022
+Microphone Type,3,0.0022
+Rod Action,3,0.0022
+Bar Length,3,0.0022
+Broth Type,3,0.0022
+Net Width,3,0.0022
+Origin Of Ingredients,3,0.0022
+Blade Material Compatibility,3,0.0022
+Micron Type,3,0.0022
+Comfort Features,3,0.0022
+Dispensing Type,3,0.0022
+Start Method,3,0.0022
+Overall Height,3,0.0022
+Seat Depth,3,0.0022
+Fold Type,3,0.0022
+Flange Size Compatibility,3,0.0022
+Wood Species,3,0.0022
+Storage Requirements,3,0.0022
+Shell Color,3,0.0022
+Training Method,3,0.0022
+Refill Method,3,0.0022
+Colony Forming Units (CFU),3,0.0022
+Crossbar Shape,3,0.0022
+Max Tire Clearance,3,0.0022
+Material Safety,3,0.0022
+Spoke Count,3,0.0022
+Capacity (Ah),3,0.0022
+Fiber Type,3,0.0022
+Number Of Sections,3,0.0022
+Coverage Type,3,0.0022
+Reading Platform Compatibility,3,0.0022
+Target Parameter,3,0.0022
+Barbell Type,3,0.0022
+Enzyme Type,3,0.0022
+Noodle Texture,3,0.0022
+Jacket Color,3,0.0022
+Gasket Shape,3,0.0022
+Top Tube Length,3,0.0022
+Proof,3,0.0022
+Angle Adjustability,3,0.0022
+Rice Polishing Ratio,3,0.0022
+Chassis Type,3,0.0022
+Adjustable Settings,3,0.0022
+Leg Material,3,0.0022
+Clay Type,3,0.0022
+Leaf Texture,3,0.0022
+Paper Weight,3,0.0022
+Spring Compatibility,3,0.0022
+Flame Type,3,0.0022
+Head Form,3,0.0022
+Character Type,3,0.0022
+Operating System Version Support,3,0.0022
+Refill Type,3,0.0022
+Nominal Diameter,3,0.0022
+Cleanliness Result,3,0.0022
+NIBP Measurement Mode,3,0.0022
+Output Current,3,0.0022
+Illuminated Reticle,3,0.0022
+Character Inclusion,3,0.0022
+Tuning Method,3,0.0022
+Gear Type,3,0.0022
+Bolt Pattern (PCD),3,0.0022
+Shaft Type,3,0.0022
+Bed Type,3,0.0022
+Supported Cable Types,3,0.0022
+Dining Options,3,0.0022
+Industry Application,3,0.0022
+Scent Category,3,0.0022
+Replacement Interval,3,0.0022
+Supported Cryptocurrency,3,0.0022
+Cushioning Technology,3,0.0022
+Chip Type,3,0.0022
+Exfoliation Type,3,0.0022
+Convertibility,3,0.0022
+Design Shape,3,0.0022
+Visual Finish,3,0.0022
+Compatible Printer Type,3,0.0022
+Tool Set Inclusion,3,0.0022
+Load Size Compatibility,3,0.0022
+Number Of Beads,3,0.0022
+Entry Style,3,0.0022
+Usage Application,3,0.0022
+Filling Composition,3,0.0022
+Feeder Type,3,0.0022
+Cosmetic Type,3,0.0022
+Equipment Required,3,0.0022
+Set Included,3,0.0022
+Working Length,3,0.0022
+Volume Number,3,0.0022
+Beam Pattern,3,0.0022
+Launch Mechanism,3,0.0022
+Electrical Compatibility,3,0.0022
+Drainage Features,3,0.0022
+Flashlight Mode,3,0.0022
+Results Visibility,3,0.0022
+Screen Color,3,0.0022
+Product Color,3,0.0022
+Cleaning Modes,3,0.0022
+Flash Memory Capacity,3,0.0022
+Integrated Graphics,3,0.0022
+Stiffness Level,3,0.0022
+Tweeter Type,3,0.0022
+Roller Material,3,0.0022
+Knob Type,3,0.0022
+Visual Texture,3,0.0022
+Headwear Type,3,0.0022
+Moral Or Lesson,3,0.0022
+Case Color,3,0.0022
+Developmental Benefit,3,0.0022
+Fin Configuration,3,0.0022
+Inflated Dimensions,3,0.0022
+Lighting Effect,3,0.0022
+Wire Color,3,0.0022
+Tape Width,3,0.0022
+Data Feedback,3,0.0022
+Feel,3,0.0022
+Included Materials,3,0.0022
+Tool Types Included,3,0.0022
+Paddle Material,3,0.0022
+Ball Color,3,0.0022
+Jaw Capacity,3,0.0022
+End Fittings,3,0.0022
+Shoe Material Compatibility,3,0.0022
+Controls Type,3,0.0022
+Vision Condition Supported,3,0.0022
+Signal Blocking Range,3,0.0022
+Pulse Discharge Current,3,0.0022
+Exterior Dimensions,3,0.0022
+Communication Range,3,0.0022
+Intercom Mode,3,0.0022
+Motorcycle Type,3,0.0022
+Sheave Diameter,3,0.0022
+Deck Width,3,0.0022
+Slider Size,3,0.0022
+Spin,3,0.0022
+Additional Tools,3,0.0022
+Curling Mechanism,3,0.0022
+Valve Stem Diameter Compatibility,3,0.0022
+Suitable For Instrument Type,3,0.0022
+Adjustment Range,3,0.0022
+Rig Color,3,0.0022
+Thread Size Compatibility,3,0.0022
+Camera Input,3,0.0022
+Figurine Type,3,0.0022
+Filament Compatibility,3,0.0022
+Data Transfer Mode,3,0.0022
+Supported SD Card Types,3,0.0022
+Mold Size,3,0.0022
+Fruit Base,3,0.0022
+Nozzle Configuration,3,0.0022
+Sign Type,3,0.0022
+Club Type,3,0.0022
+Charging Level,3,0.0022
+Angle Type,3,0.0022
+Screwdriver Tip Types,3,0.0022
+Animal Age Suitability,3,0.0022
+Illustrator,3,0.0022
+Club Weight,3,0.0022
+Pad Shape,3,0.0022
+Photo Size,3,0.0022
+Molecular Formula,3,0.0022
+Redemption Options,3,0.0022
+Animal Compatibility,3,0.0022
+Compatible Brand,3,0.0022
+Fixture Size,3,0.0022
+Activated Color(s),3,0.0022
+Release Angle,3,0.0022
+Light Wavelength,3,0.0022
+Amplitude Range,3,0.0022
+Fit Diameter,3,0.0022
+Wound Configuration,3,0.0022
+Class Inclusion,3,0.0022
+Diameter Range,3,0.0022
+Menu Format Support,3,0.0022
+Comfort Feature,3,0.0022
+Cap Color,3,0.0022
+Work Time (Pot Life),2,0.0015
+Crimp Terminal Compatibility,2,0.0015
+UHS Rating,2,0.0015
+Energy Level,2,0.0015
+Endurance Support,2,0.0015
+Viewfinder Type,2,0.0015
+Shutter Speed Range,2,0.0015
+Self-Timer,2,0.0015
+Preamp,2,0.0015
+Heat Retention,2,0.0015
+Ink Finish,2,0.0015
+App Platform Compatibility,2,0.0015
+Indicator Type,2,0.0015
+Absorption Rate,2,0.0015
+Burner Count,2,0.0015
+Motion Technology,2,0.0015
+Skin Safety,2,0.0015
+Sex Or Gender,2,0.0015
+Learning Outcomes,2,0.0015
+Pump Mechanism Type,2,0.0015
+Mirror Size,2,0.0015
+Court Performance,2,0.0015
+Mounting Method,2,0.0015
+Fit System,2,0.0015
+Hood Included,2,0.0015
+Output Speed,2,0.0015
+Night Vision Capability,2,0.0015
+Blade Attachment Type,2,0.0015
+Voltage Measurement Type,2,0.0015
+Sound Generation Type,2,0.0015
+Sync Support,2,0.0015
+Attachment System,2,0.0015
+Pad Type,2,0.0015
+Transistor Type,2,0.0015
+Pigment Concentration,2,0.0015
+Cross-Platform Compatibility,2,0.0015
+Recorder Type,2,0.0015
+Jar Capacity,2,0.0015
+Clean Time,2,0.0015
+Filter Configuration,2,0.0015
+Dermatological Safety,2,0.0015
+Natural Content Percentage,2,0.0015
+Flame Output,2,0.0015
+Size Standard,2,0.0015
+Record Size,2,0.0015
+Cover Style,2,0.0015
+Garden Type,2,0.0015
+Planting Method,2,0.0015
+Club Head Size,2,0.0015
+Net Material,2,0.0015
+Source Of Milk,2,0.0015
+Tensile Strength,2,0.0015
+Sensory Feedback,2,0.0015
+Spin Mechanism,2,0.0015
+Application Tool,2,0.0015
+Gel Type,2,0.0015
+Tone Holes,2,0.0015
+Aerodynamic Design,2,0.0015
+Cleaning Performance,2,0.0015
+Phase,2,0.0015
+Interior Coating,2,0.0015
+Heating Element Type,2,0.0015
+Filament Diameter,2,0.0015
+Plate Removability,2,0.0015
+Primary Grain,2,0.0015
+Sensing Distance,2,0.0015
+HDMI Output,2,0.0015
+Digital Audio Inputs,2,0.0015
+Activity Monitoring Features,2,0.0015
+Stylus Support,2,0.0015
+Print Length,2,0.0015
+Back Support Type,2,0.0015
+Control Panel,2,0.0015
+Infrared Type,2,0.0015
+Dispensing Style,2,0.0015
+Projection Type,2,0.0015
+Video Storage,2,0.0015
+Control Range,2,0.0015
+Reading Format,2,0.0015
+Wrench Size,2,0.0015
+Soundhole Design,2,0.0015
+Mounting Surface Compatibility,2,0.0015
+Lightfastness Rating,2,0.0015
+Bottle Type Compatibility,2,0.0015
+Projection Size,2,0.0015
+Input Compatibility,2,0.0015
+Channel,2,0.0015
+Working Mechanism,2,0.0015
+Plating,2,0.0015
+Carry Method,2,0.0015
+Deflation Method,2,0.0015
+Puck Diameter,2,0.0015
+Mallet Diameter,2,0.0015
+Environment Type,2,0.0015
+Engravings,2,0.0015
+Scratch Resistance Level,2,0.0015
+Seam Sealing,2,0.0015
+Battery Cell Configuration,2,0.0015
+Tripod Feet Type,2,0.0015
+Hardware Finish,2,0.0015
+Projector Type,2,0.0015
+Tubing Material,2,0.0015
+Chest Piece Type,2,0.0015
+Coverage Level,2,0.0015
+Skate Type,2,0.0015
+Number Of Nozzles,2,0.0015
+Density Level,2,0.0015
+Number Of Wheels,2,0.0015
+Outlet Connection Type,2,0.0015
+Digital Display,2,0.0015
+Mix Ratio Compatibility,2,0.0015
+Shell Type,2,0.0015
+Setup Type,2,0.0015
+Click Mechanism Type,2,0.0015
+Number Of Voices,2,0.0015
+Vehicle Surface Compatibility,2,0.0015
+Pile Type,2,0.0015
+Hose Material,2,0.0015
+Drive Configuration,2,0.0015
+Shade Material,2,0.0015
+Lamp Base Type,2,0.0015
+Color Payoff,2,0.0015
+Hole Configuration,2,0.0015
+Gender Designation,2,0.0015
+Ear Tip Type,2,0.0015
+Bacteria Type Support,2,0.0015
+Webbing Type,2,0.0015
+Attachment Points,2,0.0015
+Panel Length,2,0.0015
+Position Type,2,0.0015
+Ring Size,2,0.0015
+Bead Material,2,0.0015
+Oven Safe Temperature,2,0.0015
+Threads,2,0.0015
+Eye Color,2,0.0015
+Articulation Points,2,0.0015
+State At Room Temperature,2,0.0015
+Front Pocket,2,0.0015
+Frequency Bands,2,0.0015
+Measurement Technology,2,0.0015
+Sustainability Features,2,0.0015
+Operation Method,2,0.0015
+Voucher Format,2,0.0015
+Intake Type,2,0.0015
+Tread Depth Measurement Range,2,0.0015
+Tread Depth Unit,2,0.0015
+Scope,2,0.0015
+Ply Rating,2,0.0015
+Pressure Gauge,2,0.0015
+Residue Level,2,0.0015
+Support Included,2,0.0015
+Delivery Speed,2,0.0015
+Side,2,0.0015
+Defrost Type,2,0.0015
+Tire Type Compatibility,2,0.0015
+Chuck Type,2,0.0015
+Mirror Finish,2,0.0015
+Stability Technology,2,0.0015
+Grill Type,2,0.0015
+Toner Type,2,0.0015
+Temperature Units,2,0.0015
+Crust Type,2,0.0015
+Filament Configuration,2,0.0015
+Pasteurization Status,2,0.0015
+Ingredient Freshness Form,2,0.0015
+Lockout Capability,2,0.0015
+Star Rating,2,0.0015
+Resonance Chamber Type,2,0.0015
+Racket Length,2,0.0015
+Mobility Features,2,0.0015
+Focuser Type,2,0.0015
+Pcie Version Compatibility,2,0.0015
+Usb Headers,2,0.0015
+Pcie Slots,2,0.0015
+Onboard Audio,2,0.0015
+Kicktail Presence,2,0.0015
+Pad Count,2,0.0015
+Finish Color,2,0.0015
+Laminating Width,2,0.0015
+User Capacity,2,0.0015
+Working Height,2,0.0015
+Origin Region,2,0.0015
+Dynamic Range (Dmax),2,0.0015
+Printer Type,2,0.0015
+Maneuverability Rating,2,0.0015
+Microwave Safety,2,0.0015
+Target Type,2,0.0015
+Notification System,2,0.0015
+Response Type,2,0.0015
+Wrist Closure,2,0.0015
+Number Per Tube,2,0.0015
+Nose Bridge Type,2,0.0015
+Drape Style,2,0.0015
+Pricing Model,2,0.0015
+Boost Clock Speed,2,0.0015
+License And Certification,2,0.0015
+Performance Outcome,2,0.0015
+Impact Zone Design,2,0.0015
+Accommodation Level,2,0.0015
+Reservation Dates,2,0.0015
+Number Of Floors,2,0.0015
+Efficiency Class,2,0.0015
+Chemical Type,2,0.0015
+Compatible Material,2,0.0015
+Focal Ratio,2,0.0015
+Eyepiece Diameter,2,0.0015
+Access Method,2,0.0015
+Entry Type,2,0.0015
+Cooling System Type,2,0.0015
+Interior Lighting,2,0.0015
+Pod Material,2,0.0015
+Fuel Compatibility,2,0.0015
+Ball Material,2,0.0015
+Blender Mechanism,2,0.0015
+Cooking Function,2,0.0015
+Mask Compatibility,2,0.0015
+Panel Design,2,0.0015
+Connector Coating,2,0.0015
+Burner Configuration,2,0.0015
+Surge Power Capacity,2,0.0015
+Mirror Included,2,0.0015
+Building Complexity,2,0.0015
+Interior Storage,2,0.0015
+Reed Type,2,0.0015
+Display Color,2,0.0015
+Compartment Design,2,0.0015
+Frothing Technology,2,0.0015
+Setting Type,2,0.0015
+Bottle Compatibility,2,0.0015
+Edge Guard,2,0.0015
+Rubber Pimple Type,2,0.0015
+Rubber Speed Rating,2,0.0015
+Biometric Authentication,2,0.0015
+Mirror Coating,2,0.0015
+External Storage Support,2,0.0015
+Type Of Roe,2,0.0015
+Handle Configuration,2,0.0015
+Fluoride Concentration,2,0.0015
+Lead Hardness,2,0.0015
+Pop Time,2,0.0015
+First Page Out Time,2,0.0015
+Page Turn Mechanism,2,0.0015
+Alarm Volume,2,0.0015
+Figurine Included,2,0.0015
+Discharge Rate (C Rating),2,0.0015
+Cleaning Tip Shape,2,0.0015
+Effect,2,0.0015
+Sealing Method,2,0.0015
+Impeller Material,2,0.0015
+Writing System,2,0.0015
+Visual Appeal,2,0.0015
+System Requirements,2,0.0015
+Number Of Serving Levels,2,0.0015
+Pressure Type Measured,2,0.0015
+Neck Construction,2,0.0015
+Coverage Duration,2,0.0015
+Locomotive Type,2,0.0015
+Pit Status,2,0.0015
+Rental Duration,2,0.0015
+Propeller Diameter,2,0.0015
+Herbal Blend Type,2,0.0015
+Sound Decibel Level,2,0.0015
+Figure Depicted,2,0.0015
+Vibration Settings,2,0.0015
+Vesa Compatibility,2,0.0015
+Test Voltage Support,2,0.0015
+Player Interaction Level,2,0.0015
+Audio Resolution,2,0.0015
+Supported Audio Protocols,2,0.0015
+Gain Range,2,0.0015
+Rotor Configuration,2,0.0015
+Contact Plating,2,0.0015
+Aging Method,2,0.0015
+Glycemic Index,2,0.0015
+Visibility Enhancement,2,0.0015
+Tire Compound,2,0.0015
+Sharpness Level,2,0.0015
+Acidity (Ph),2,0.0015
+Voice Prompt Feedback,2,0.0015
+Oxygen Permeability (Dk/t),2,0.0015
+Tear Style,2,0.0015
+Color Type,2,0.0015
+Core Count,2,0.0015
+Drum Material,2,0.0015
+Installation Style,2,0.0015
+Bottom Style,2,0.0015
+Beam Width,2,0.0015
+Cutting Capacity,2,0.0015
+USB Version,2,0.0015
+Jurisdiction,2,0.0015
+Instructional Time,2,0.0015
+Capsule Material,2,0.0015
+Blind Type,2,0.0015
+Patch Type,2,0.0015
+Number Of Cubes,2,0.0015
+Flavor Base Type,2,0.0015
+Coat Type Compatibility,2,0.0015
+Shred Size,2,0.0015
+Number Of Friction Surfaces,2,0.0015
+Jacket Material,2,0.0015
+Meter Display Type,2,0.0015
+Glucose Unit Measurement,2,0.0015
+Seasoning Form,2,0.0015
+Sensation,2,0.0015
+Image Inclusion,2,0.0015
+Assembly Time,2,0.0015
+Non Toxic,2,0.0015
+Hanger Compatibility,2,0.0015
+Real-World Application,2,0.0015
+Number Of Dice,2,0.0015
+Number Color,2,0.0015
+Shape Accuracy,2,0.0015
+Size (Metric),2,0.0015
+Exfoliation Level,2,0.0015
+Bowl Shape,2,0.0015
+Handle Grip,2,0.0015
+Page Layout,2,0.0015
+Binding Type,2,0.0015
+Number Of Rooms,2,0.0015
+Seasonality,2,0.0015
+Memory Bandwidth,2,0.0015
+Decoding Speed,2,0.0015
+Pedals,2,0.0015
+Output Waveform,2,0.0015
+Administration Method,2,0.0015
+Presentation Style,2,0.0015
+Audio Interface Quality,2,0.0015
+Flag Color,2,0.0015
+Surface Design,2,0.0015
+Elevation,2,0.0015
+Reporting And Analytics,2,0.0015
+Roller Type,2,0.0015
+Material – Cover Plates,2,0.0015
+Diffuser Type,2,0.0015
+Cable Routing,2,0.0015
+Compatibility Standard,2,0.0015
+Lumbar Support Type,2,0.0015
+Dosage Type,2,0.0015
+Table Type,2,0.0015
+Fitting Type,2,0.0015
+Coil Size,2,0.0015
+Rise,2,0.0015
+Comfort Level,2,0.0015
+Shoe Closure,2,0.0015
+Hook Shape,2,0.0015
+Compatible Device Size,2,0.0015
+Fender Position,2,0.0015
+Flute Design,2,0.0015
+Connector Pin Count,2,0.0015
+Shrink Ratio,2,0.0015
+Freshness State,2,0.0015
+Nutritional Highlights,2,0.0015
+Sink Compatibility,2,0.0015
+Shade Percentage,2,0.0015
+Net Depth,2,0.0015
+Vehicle Position,2,0.0015
+Displacement,2,0.0015
+Bar Weight,2,0.0015
+Seed Type Compatibility,2,0.0015
+Sighting System,2,0.0015
+Bottle Shape,2,0.0015
+Number Style,2,0.0015
+Offset,2,0.0015
+Foam Type,2,0.0015
+Creatine Type,2,0.0015
+Sock Length,2,0.0015
+Brake Compatibility,2,0.0015
+Dehumidification Capacity,2,0.0015
+Night Vision Range,2,0.0015
+Caster Type,2,0.0015
+Base Material,2,0.0015
+Type Of Pastry,2,0.0015
+Pen Type,2,0.0015
+Dissolution Method,2,0.0015
+Performance Metric,2,0.0015
+Core Service,2,0.0015
+Flow Medium,2,0.0015
+Bleached Or Unbleached,2,0.0015
+Property Location Type,2,0.0015
+Egg Size,2,0.0015
+Key Rollover,2,0.0015
+Number Of Air Chambers,2,0.0015
+Stem Condition,2,0.0015
+Recording Type,2,0.0015
+Cultural Origin,2,0.0015
+Cooling Intensity,2,0.0015
+Target Pathogen,2,0.0015
+Hub Type,2,0.0015
+Primary Flavor Source,2,0.0015
+Solar Charging Time,2,0.0015
+Memory Type Supported,2,0.0015
+Cleaning Target,2,0.0015
+Serving Size (Weight),2,0.0015
+Primary Use Location,2,0.0015
+Number Of Relays,2,0.0015
+Fillings Compatibility,2,0.0015
+Grain Compatibility,2,0.0015
+Stem Type,2,0.0015
+Audio Clarity Rating,2,0.0015
+Instrument,2,0.0015
+Security Certification,2,0.0015
+Dress-Up Style,2,0.0015
+Blade Thickness,2,0.0015
+Color Vision Deficiency Type Supported,2,0.0015
+Tour Duration,2,0.0015
+Water Consumption,2,0.0015
+Wash System,2,0.0015
+Filming Location,2,0.0015
+Fry Basket Design,2,0.0015
+Roll Count,2,0.0015
+Hair Length,2,0.0015
+Bubble Type,2,0.0015
+Made In,2,0.0015
+Speaker Size,2,0.0015
+Sake Type,2,0.0015
+Number Of Uses Per Container,2,0.0015
+Trimmer Type,2,0.0015
+Notable Features,2,0.0015
+Cover Stiffness,2,0.0015
+Harvest Season,2,0.0015
+Suction Level,2,0.0015
+Pumping Mode,2,0.0015
+Clip Mechanism Type,2,0.0015
+Top Sheet Texture,2,0.0015
+Built-In Sounds,2,0.0015
+Audio Output Connectors,2,0.0015
+Lever Adjustment,2,0.0015
+Development Environment,2,0.0015
+Active Compounds,2,0.0015
+Bead Type,2,0.0015
+Exit Style,2,0.0015
+Age Eligibility,2,0.0015
+Skin Texture,2,0.0015
+Gin Style,2,0.0015
+Foliage Type,2,0.0015
+Head Material,2,0.0015
+Ring Configuration,2,0.0015
+Physical State,2,0.0015
+GPU Architecture,2,0.0015
+Stapling Modes,2,0.0015
+Loading Mechanism,2,0.0015
+Religious Symbolism,2,0.0015
+Input/Output Pins,2,0.0015
+Gap,2,0.0015
+Playback Speed,2,0.0015
+Turntable Type,2,0.0015
+Weave Compatibility,2,0.0015
+Trigger Mechanism Type,2,0.0015
+Die Type,2,0.0015
+Wheel Side,2,0.0015
+Polishing Level,2,0.0015
+Laxative Type,2,0.0015
+Ear Tube Material,2,0.0015
+Sunlight Requirement,2,0.0015
+Hair Removal Duration,2,0.0015
+Bristle Arrangement,2,0.0015
+Track Length,2,0.0015
+Suction Type,2,0.0015
+Pasta Shape,2,0.0015
+Pot Material,2,0.0015
+Trunk Shape,2,0.0015
+Recreational Facilities,2,0.0015
+Rail Material,2,0.0015
+Pajama Style,2,0.0015
+Infusion Type,2,0.0015
+Texture Features,2,0.0015
+Material Grade,2,0.0015
+Tassel Length,2,0.0015
+Olive Variety,2,0.0015
+Skin Presence,2,0.0015
+Bead Color,2,0.0015
+Test Method,2,0.0015
+Key Count,2,0.0015
+Seasoning Style,2,0.0015
+Mtbf,2,0.0015
+Fixation Type,2,0.0015
+Memory Capacity,2,0.0015
+NFC Standard,2,0.0015
+Clip Style,2,0.0015
+Gender Representation,2,0.0015
+Visibility Condition,2,0.0015
+Special Effects,2,0.0015
+Electrical Insulation Rating,2,0.0015
+Inverter Type,2,0.0015
+Glaze Type,2,0.0015
+Egg Yolk Content,2,0.0015
+Key Features,2,0.0015
+Accent Type,2,0.0015
+Paper Type,2,0.0015
+Spin Capability,2,0.0015
+Cuff Style,2,0.0015
+Ribbon Width,2,0.0015
+Bottle Orientation,2,0.0015
+Cable Management Features,2,0.0015
+Intended Application,2,0.0015
+Bird Safety Feature,2,0.0015
+Material (Body),2,0.0015
+Removal Method,2,0.0015
+Parting Style,2,0.0015
+Surface Color,2,0.0015
+Traction Type,2,0.0015
+Setting,2,0.0015
+Print Technology Compatibility,2,0.0015
+Yolk Color,2,0.0015
+Cooling Modes,2,0.0015
+Automation Support,2,0.0015
+Purity Grade,2,0.0015
+Texture After Cooking,2,0.0015
+Odor Profile,2,0.0015
+Tracking Force,2,0.0015
+Makeup Removal Strength,2,0.0015
+Year Range,2,0.0015
+Dashboard Color,2,0.0015
+Scoop Size,2,0.0015
+Scoop Shape,2,0.0015
+Calcium Type,2,0.0015
+Cast,2,0.0015
+Subtitle Options,2,0.0015
+Cuff Type,2,0.0015
+Output Frequency Range,2,0.0015
+Handle Diameter,2,0.0015
+Ball Size,2,0.0015
+Mount Size,2,0.0015
+Fill Material,2,0.0015
+Frame Length,2,0.0015
+Leg Design,2,0.0015
+Motion Mechanism,2,0.0015
+Reservoir Shape,2,0.0015
+Plant Height,2,0.0015
+Rim Finish,2,0.0015
+Rim Color,2,0.0015
+Test Strip Compatibility,2,0.0015
+Collagen Type,2,0.0015
+Payment Method,2,0.0015
+Supported Wallet Format,2,0.0015
+Leather Type Compatibility,2,0.0015
+Peat Level,2,0.0015
+Year Of Minting,2,0.0015
+Dough Type,2,0.0015
+Add-On Options,2,0.0015
+Number Of Cups,2,0.0015
+Blade Speed Rating,2,0.0015
+Rubber Thickness,2,0.0015
+Edge Condition,2,0.0015
+Cooking Method Suitability,2,0.0015
+Fuel Pump Type,2,0.0015
+Body Width,2,0.0015
+Grip Enhancement,2,0.0015
+Image Type,2,0.0015
+Control Voltage,2,0.0015
+Tube Type,2,0.0015
+Fitting Material,2,0.0015
+Muscle Targeting Zones,2,0.0015
+Primary Thickening Agent,2,0.0015
+Cultural Representation,2,0.0015
+Pole Shape,2,0.0015
+Juice Content,2,0.0015
+Moisturizing Ingredients,2,0.0015
+Pet Entry Side,2,0.0015
+Fin System,2,0.0015
+Fry Cut,2,0.0015
+Spout Design,2,0.0015
+Trim Length,2,0.0015
+Edge Detailing,2,0.0015
+Smart Home Integration,2,0.0015
+Motion Effect,2,0.0015
+Working Principle,2,0.0015
+Tool Weight,2,0.0015
+Spout Shape,2,0.0015
+Number Of Figures,2,0.0015
+Personalization Option,2,0.0015
+Measurement Functions,2,0.0015
+Adhesive Type Removed,2,0.0015
+Cone Material,2,0.0015
+Digital Rights Management,2,0.0015
+Data Connectivity,2,0.0015
+Wand Tip Feature,2,0.0015
+Origin Of Fruits,2,0.0015
+Ramp Type,2,0.0015
+Retainer Type,2,0.0015
+Duplex Type,2,0.0015
+Tube Shape,2,0.0015
+Translation Accuracy,2,0.0015
+Sharpening Type,2,0.0015
+Calculation Functions,2,0.0015
+Tension Range,2,0.0015
+Heat Range,2,0.0015
+Pre-Cut Or Roll,2,0.0015
+Power Over Ethernet (PoE) Support,2,0.0015
+Air Filter Type,2,0.0015
+Fish Species Suitability,2,0.0015
+Valve Stem Length,2,0.0015
+Brine Type,2,0.0015
+Resonance Duration,2,0.0015
+Jet Type,2,0.0015
+Carburetor Model Compatibility,2,0.0015
+Cat Size Compatibility,2,0.0015
+Spring Load,2,0.0015
+Cube Type,2,0.0015
+Leavening Agent,2,0.0015
+Fish Source,2,0.0015
+Omega-3 Concentration,2,0.0015
+EPA Amount,2,0.0015
+Sound,2,0.0015
+Thong Style,2,0.0015
+Paper Type Support,2,0.0015
+System Type,2,0.0015
+Pest Target,2,0.0015
+Acoustic Performance (NRC),2,0.0015
+Shaft Configuration,2,0.0015
+Eye Type,2,0.0015
+Shackle Diameter,2,0.0015
+Operation Direction,2,0.0015
+Restorative Function,2,0.0015
+Part Type,2,0.0015
+Bloom Size,2,0.0015
+Foil Material Compatibility,2,0.0015
+Bolt Length,2,0.0015
+Outer Shell Material,2,0.0015
+Paddle Shape,2,0.0015
+Airflow Optimization,2,0.0015
+Film Speed (Iso),2,0.0015
+Baseplate Material,2,0.0015
+Developer Type,2,0.0015
+Solution Format,2,0.0015
+Skin Soothing Properties,2,0.0015
+Needle Diameter,2,0.0015
+Vegetable Mix,2,0.0015
+Skin Color,2,0.0015
+Simulation And Analysis,2,0.0015
+Fit For Wearers,2,0.0015
+Flash Pattern,2,0.0015
+Visual Aids Included,2,0.0015
+Liquid Type,2,0.0015
+Thread Size (Lug Hole Size),2,0.0015
+Temperature Modes,2,0.0015
+Hearing Protection Standard,2,0.0015
+Number Of Props,2,0.0015
+Mop Head Attachment Type,2,0.0015
+Automatic Features,2,0.0015
+Base Thickness,2,0.0015
+Uv Protection Type,2,0.0015
+Button Size Compatibility,2,0.0015
+Vacuum Type,2,0.0015
+Shirt Style,2,0.0015
+Ball Construction,2,0.0015
+Mounting Surface,2,0.0015
+Turbocharger Type,2,0.0015
+Spin Level,2,0.0015
+Lane Support,2,0.0015
+Insertion Loss,2,0.0015
+Split Ratio,2,0.0015
+Detergent Type,2,0.0015
+Throwing Mechanism,2,0.0015
+Compatible Fruits,2,0.0015
+Roller Cover Material,2,0.0015
+Crown Height,2,0.0015
+Thermal Interface Material,2,0.0015
+Movement Capability,2,0.0015
+Measurement Parameters,2,0.0015
+Contract Type,2,0.0015
+Activation Type,2,0.0015
+Safety Locks,2,0.0015
+Board Type,2,0.0015
+Magnet Type,2,0.0015
+Shoe Style,2,0.0015
+Specimen Shape Compatibility,2,0.0015
+Magic Type,2,0.0015
+Backset,2,0.0015
+Embroidery Technique,2,0.0015
+Target Applications,2,0.0015
+Vehicle System Coverage,2,0.0015
+Band Type,2,0.0015
+Welding Method Compatibility,2,0.0015
+Shielding Gas Requirement,2,0.0015
+Bed Temperature,2,0.0015
+Heating Coverage Area,2,0.0015
+MIDI Support,2,0.0015
+Feature,2,0.0015
+Suturing Techniques Supported,2,0.0015
+Included Suture Types,2,0.0015
+Applicator Material,2,0.0015
+Safety Factor,2,0.0015
+Wipe Count,2,0.0015
+Room Compatibility,2,0.0015
+Mesh Sides,2,0.0015
+Anamorphic De-Squeeze,2,0.0015
+Bubble Mechanism Type,2,0.0015
+Tone Family,2,0.0015
+Fiber Type Compatibility,2,0.0015
+Herbal Ingredients,2,0.0015
+Roof Material Compatibility,2,0.0015
+Weight Per Square Meter,2,0.0015
+Care Requirement,2,0.0015
+Bird Type,2,0.0015
+Appliance Category,2,0.0015
+Head Circumference Range,2,0.0015
+Climbing Elements,2,0.0015
+Aromatherapy Benefit,2,0.0015
+Administration Mode,2,0.0015
+Property Type,2,0.0015
+MAC Address Table Size,2,0.0015
+Recommended Use Timing,2,0.0015
+Quick Release System,1,0.0007
+Pan Range,1,0.0007
+Damping System,1,0.0007
+Grind Compatibility,1,0.0007
+Alcohol-Free,1,0.0007
+All Natural,1,0.0007
+Ingredient Purity,1,0.0007
+Moisturizing Properties,1,0.0007
+Cutting Function,1,0.0007
+Film Format,1,0.0007
+Single-Use Only,1,0.0007
+Production Style,1,0.0007
+Focus Enhancement,1,0.0007
+Metering Mode,1,0.0007
+Exposure Mode,1,0.0007
+Flash Sync Type,1,0.0007
+Thermostat,1,0.0007
+Nut Width,1,0.0007
+Number Of Frets,1,0.0007
+Amplifier Included,1,0.0007
+Wind Rating,1,0.0007
+Number Of Books,1,0.0007
+Iron Amount,1,0.0007
+Hydration Speed,1,0.0007
+Number Of Keys,1,0.0007
+Control Mapping,1,0.0007
+Backlight Compatibility,1,0.0007
+Keyboard Switch Type,1,0.0007
+Moisture-Wicking,1,0.0007
+Sweat Enhancement Level,1,0.0007
+Structural Rating,1,0.0007
+Silent Operation,1,0.0007
+Scroll Wheel Type,1,0.0007
+Output Format,1,0.0007
+Input Format,1,0.0007
+Absorption Speed,1,0.0007
+Notification Support,1,0.0007
+Microphone,1,0.0007
+Base Grip,1,0.0007
+Reading Method,1,0.0007
+Delay Timer,1,0.0007
+Inner Pan Coating,1,0.0007
+Button Count,1,0.0007
+Song Capacity,1,0.0007
+Dampening Features,1,0.0007
+Leakproof,1,0.0007
+Course Duration,1,0.0007
+Vegan Compatibility,1,0.0007
+Ready To Cook,1,0.0007
+Safety For Burrowing,1,0.0007
+Humidity Retention,1,0.0007
+Arm Compatibility,1,0.0007
+Carving,1,0.0007
+Eye Comfort Rating,1,0.0007
+Eyepiece Adjustment,1,0.0007
+Mounting Compatibility,1,0.0007
+Contact Type,1,0.0007
+Cold Cranking Amps (CCA),1,0.0007
+Indicator Display,1,0.0007
+Pre-Set Or Adjustable,1,0.0007
+Childproof Design,1,0.0007
+Platter Size,1,0.0007
+Number Of Records,1,0.0007
+Sheet Format,1,0.0007
+Subject Count Per Sheet,1,0.0007
+Linework Type,1,0.0007
+Growth Time,1,0.0007
+Compatible Plants,1,0.0007
+Growth Technology,1,0.0007
+Watering System,1,0.0007
+Grow Space Capacity,1,0.0007
+Harness System,1,0.0007
+Signature Edition,1,0.0007
+Update Capability,1,0.0007
+Programming Functionality,1,0.0007
+Number Of Jars,1,0.0007
+Closed Length,1,0.0007
+Twist Angle,1,0.0007
+Light Blocking Level,1,0.0007
+Code Reading Capability,1,0.0007
+Pin Configuration,1,0.0007
+Height Adjustment,1,0.0007
+Shell Material,1,0.0007
+Number Of Rods,1,0.0007
+Tare Function,1,0.0007
+Expiry Period,1,0.0007
+Needle Length,1,0.0007
+Design Symmetry,1,0.0007
+Steerer Tube Diameter,1,0.0007
+Number Of Shoes,1,0.0007
+Reflector Type,1,0.0007
+Focus Compatibility,1,0.0007
+Dual-Sided Use,1,0.0007
+Calibration Compatibility,1,0.0007
+Hdcp Compliance,1,0.0007
+Signal Amplification,1,0.0007
+Reversible Design,1,0.0007
+Fade Protection,1,0.0007
+Pull Force Capacity,1,0.0007
+Max Incline,1,0.0007
+Image Sensor Type,1,0.0007
+Ear Clip Mechanism,1,0.0007
+Phone Orientation Support,1,0.0007
+Adhesion Level,1,0.0007
+Luminosity Level,1,0.0007
+Lever Height,1,0.0007
+Absorption Capacity,1,0.0007
+Test Lead Included,1,0.0007
+Selectivity,1,0.0007
+Two-Way Audio,1,0.0007
+Velocity Sensitive,1,0.0007
+Real-Time Recording,1,0.0007
+Knob And Control Type,1,0.0007
+User Patterns,1,0.0007
+Drop Protection Level,1,0.0007
+Measurement Accuracy,1,0.0007
+Operating Humidity,1,0.0007
+Wind Speed Measurement,1,0.0007
+Environmental Sealing,1,0.0007
+Pad Sensitivity,1,0.0007
+Polarity,1,0.0007
+Reset Function,1,0.0007
+Friction Rating,1,0.0007
+Focusing Type,1,0.0007
+Surface Grip Type,1,0.0007
+Scratch Depth Compatibility,1,0.0007
+Visibility During Application,1,0.0007
+Display Compatibility,1,0.0007
+Analog Stick Configuration,1,0.0007
+Real-Time Protection,1,0.0007
+Aftertouch Capability,1,0.0007
+LED Lighting,1,0.0007
+Dashboard Display,1,0.0007
+Cider Type,1,0.0007
+Auto Cutter,1,0.0007
+Natural Appearance,1,0.0007
+Left-Handed Availability,1,0.0007
+Insertion Mechanism,1,0.0007
+Recording Duration,1,0.0007
+Churning Mechanism,1,0.0007
+Freezing Time,1,0.0007
+Touch Sensitivity,1,0.0007
+Glass Thickness,1,0.0007
+Screen Coverage,1,0.0007
+Cell Configuration,1,0.0007
+Disinfecting Power,1,0.0007
+Lens Protection,1,0.0007
+Airflow,1,0.0007
+Chemical Compatibility,1,0.0007
+Sterilization Resistance,1,0.0007
+Water Repellent Property,1,0.0007
+Bubble Point,1,0.0007
+Membrane Thickness,1,0.0007
+Image Orientation,1,0.0007
+Device Capacity,1,0.0007
+Cable Included,1,0.0007
+Ground Clearance,1,0.0007
+Rocking Mechanism Type,1,0.0007
+Lock Type Supported,1,0.0007
+Blade Cooling Technology,1,0.0007
+Assessment Included,1,0.0007
+Cover Art Type,1,0.0007
+Gatefold,1,0.0007
+Targeted Ulcer Type,1,0.0007
+Itinerary Suggestions,1,0.0007
+Ease Of Use,1,0.0007
+Pattern Support,1,0.0007
+Exam Type,1,0.0007
+Answer Key Included,1,0.0007
+Clinical Use,1,0.0007
+Grip Diameter,1,0.0007
+Problem Sets,1,0.0007
+Face Width,1,0.0007
+Signal Direction,1,0.0007
+Arm Configuration,1,0.0007
+Load Stability,1,0.0007
+Tissue Size,1,0.0007
+Access Mode,1,0.0007
+Gluten Level,1,0.0007
+Cover Removability,1,0.0007
+Built-In Speakers,1,0.0007
+File System,1,0.0007
+Tuner Type,1,0.0007
+Stackability,1,0.0007
+Ear Cup Size,1,0.0007
+Ear Seal Type,1,0.0007
+Objective Type,1,0.0007
+Recording Media,1,0.0007
+Wear Resistance,1,0.0007
+Soak-Off Compatibility,1,0.0007
+Adhesion Base,1,0.0007
+Spin Duration,1,0.0007
+Chamber Size,1,0.0007
+Nourishment Level,1,0.0007
+Center Of Gravity,1,0.0007
+Results Delivery Method,1,0.0007
+Base Oil Type,1,0.0007
+Animation Support,1,0.0007
+Foot Type,1,0.0007
+Reflective Type,1,0.0007
+Flammability Rating,1,0.0007
+Exterior Coating,1,0.0007
+Smoothness Level,1,0.0007
+Raw,1,0.0007
+Serving Form,1,0.0007
+OEM/Compatible Type,1,0.0007
+Mouthpiece Material,1,0.0007
+Non Comedogenic,1,0.0007
+Sunscreen Formula Type,1,0.0007
+Animal Testing Status,1,0.0007
+Compression,1,0.0007
+Write Surface Compatibility,1,0.0007
+Surface Detail,1,0.0007
+Burn Time,1,0.0007
+Flight Height,1,0.0007
+Activity Modes,1,0.0007
+Mouth Movement,1,0.0007
+Audio Capability,1,0.0007
+HDMI Input,1,0.0007
+Panel Configuration,1,0.0007
+Closure Compatibility,1,0.0007
+Mildew Resistance,1,0.0007
+Volatile Organic Compounds (VOC) Level,1,0.0007
+Touchscreen Compatibility,1,0.0007
+Handle Included,1,0.0007
+Barrel Length,1,0.0007
+Erase Performance,1,0.0007
+Hijab Attachment,1,0.0007
+Strap Adjustability,1,0.0007
+Sterility,1,0.0007
+Label Type,1,0.0007
+SpO₂ Range,1,0.0007
+Electrical Insulation,1,0.0007
+Port Type,1,0.0007
+Precision Rating,1,0.0007
+Bristle Density,1,0.0007
+Rotation Feature,1,0.0007
+Barrel Size,1,0.0007
+Number Of Injector Ports,1,0.0007
+Return Style,1,0.0007
+Write-Over Compatibility,1,0.0007
+Number Of Effects,1,0.0007
+Chlorine-Free,1,0.0007
+Liquid Form,1,0.0007
+Sound Reduction,1,0.0007
+Auto Station Search,1,0.0007
+Audio Channel Support,1,0.0007
+Audio Signal Type,1,0.0007
+Prism Type,1,0.0007
+Rangefinder,1,0.0007
+Hanging Mechanism,1,0.0007
+Sound Alert,1,0.0007
+Anti-Fog Technology,1,0.0007
+Breathing System,1,0.0007
+Sonar Frequency,1,0.0007
+Transducer Type,1,0.0007
+Mapping Capability,1,0.0007
+Number Of Massage Nodes,1,0.0007
+Switching Method,1,0.0007
+Rail Type,1,0.0007
+Playing Surface (Tap Plate) Material,1,0.0007
+Thickness Of Playing Surface,1,0.0007
+Voice Communication Capability,1,0.0007
+Compound Type,1,0.0007
+Scoring Mechanism,1,0.0007
+Gps Accuracy,1,0.0007
+Feather Type,1,0.0007
+Set Components,1,0.0007
+Ball Weight,1,0.0007
+Timer Mode,1,0.0007
+Timer Accuracy,1,0.0007
+Lap Memory Capacity,1,0.0007
+Low Perfusion Mode,1,0.0007
+Color Support,1,0.0007
+Holding Force,1,0.0007
+Fail Safe/Fail Secure,1,0.0007
+Armature Plate Type,1,0.0007
+GPS Integration,1,0.0007
+Input Methods,1,0.0007
+Grip Mechanism,1,0.0007
+Synchronization Method,1,0.0007
+Disposability,1,0.0007
+Dual-Stage Use,1,0.0007
+Breathable Mesh Sides,1,0.0007
+Pet Entry Direction,1,0.0007
+Vibration Reduction,1,0.0007
+Tension System,1,0.0007
+Reservoir Style,1,0.0007
+Axle Position,1,0.0007
+Adjustment Features,1,0.0007
+Hose Configuration,1,0.0007
+Key Mechanism,1,0.0007
+Reflective Material Type,1,0.0007
+Detection Indicator,1,0.0007
+Seam Height,1,0.0007
+Number Of USB Ports,1,0.0007
+Power Type,1,0.0007
+Kit Size,1,0.0007
+Imprint Method,1,0.0007
+Hood Compatibility,1,0.0007
+Ink Transparency,1,0.0007
+Indoor/Outdoor,1,0.0007
+ECC Support,1,0.0007
+Audio Integration,1,0.0007
+Controller Included,1,0.0007
+Director,1,0.0007
+Studio,1,0.0007
+Heart Rate Integration,1,0.0007
+GNSS Support,1,0.0007
+Center Column Type,1,0.0007
+Machine Washable,1,0.0007
+Left/Right Specificity,1,0.0007
+Stethoscope Included,1,0.0007
+Deflation Control,1,0.0007
+Color Variety,1,0.0007
+Opening Size,1,0.0007
+Data Storage,1,0.0007
+Dial Size,1,0.0007
+Accessories Compatibility,1,0.0007
+Backing Material,1,0.0007
+Wipeable Interior,1,0.0007
+Touch Technology,1,0.0007
+Output Count,1,0.0007
+Tape Length,1,0.0007
+Sound Format,1,0.0007
+Recording Speed,1,0.0007
+Keystone Correction,1,0.0007
+Non-Slip Technology,1,0.0007
+Lint-Free,1,0.0007
+Individually Wrapped,1,0.0007
+Crush Resistance,1,0.0007
+Tone,1,0.0007
+Zipper Type,1,0.0007
+Compression Sack Included,1,0.0007
+Rinse Performance,1,0.0007
+Model Type,1,0.0007
+Route Planning,1,0.0007
+Preloaded Maps,1,0.0007
+Boning,1,0.0007
+Cup Style,1,0.0007
+Corner Cutting,1,0.0007
+Anti-Pop Design,1,0.0007
+Rattle Mechanism,1,0.0007
+Reconstitution Time,1,0.0007
+Pulse Rate,1,0.0007
+Water Pressure Settings,1,0.0007
+Voice Output Type,1,0.0007
+Voice Prompt Customization,1,0.0007
+Inflation Time,1,0.0007
+Firmness Adjustment,1,0.0007
+Mattress Thickness,1,0.0007
+Top Surface Type,1,0.0007
+Latex Content,1,0.0007
+Elasticity Direction,1,0.0007
+Rotation Capability,1,0.0007
+Polarization Type,1,0.0007
+Wrap Style,1,0.0007
+LED Location,1,0.0007
+Overcurrent Protection,1,0.0007
+Emission Standard,1,0.0007
+Application Finish,1,0.0007
+Grain-Free,1,0.0007
+Deck Size,1,0.0007
+Speed Adjustment Method,1,0.0007
+Smoke Output,1,0.0007
+Barbell Diameter,1,0.0007
+Color Capability,1,0.0007
+Boiling Point Wet,1,0.0007
+Dual-Function,1,0.0007
+Cooking Time Control,1,0.0007
+Window Access,1,0.0007
+Frame Height,1,0.0007
+Headboard Included,1,0.0007
+Trigger Speed,1,0.0007
+Audio Recording,1,0.0007
+Video Length,1,0.0007
+Flash Range,1,0.0007
+Burst Mode,1,0.0007
+Night Vision Type,1,0.0007
+Time Stamp,1,0.0007
+Solar Cell Type,1,0.0007
+Learning Focus,1,0.0007
+Inflation System,1,0.0007
+D-Rings,1,0.0007
+Integrated Weight System,1,0.0007
+Bladder Type,1,0.0007
+Eraser Included,1,0.0007
+Front Carry Positions,1,0.0007
+Head Support,1,0.0007
+Envelope Generators,1,0.0007
+Keyboard Type,1,0.0007
+Keyboard Action,1,0.0007
+Lfo Count,1,0.0007
+Oscillator Type,1,0.0007
+Stick Length,1,0.0007
+Stick Weight,1,0.0007
+Bow Height,1,0.0007
+Armrest Included,1,0.0007
+Hair Concern,1,0.0007
+Mat Size,1,0.0007
+Pressure Range (High Side),1,0.0007
+Chain Cleaning Type,1,0.0007
+Bed Attachment Type,1,0.0007
+Smoothness,1,0.0007
+Blade Stiffness,1,0.0007
+Compression Recovery,1,0.0007
+Control Frequency,1,0.0007
+Smudge-Free,1,0.0007
+Ink Longevity,1,0.0007
+Base Shape,1,0.0007
+Sand Texture,1,0.0007
+Sulfate Free,1,0.0007
+Responsiveness,1,0.0007
+Punch Size,1,0.0007
+Scoring Configuration,1,0.0007
+Target Face Type,1,0.0007
+Gasket Included,1,0.0007
+Core Construction,1,0.0007
+Lift Mechanism,1,0.0007
+Container Suitable,1,0.0007
+Weight (Fabric),1,0.0007
+Marking Resistance,1,0.0007
+Starting Voltage,1,0.0007
+Fall Protection Rating,1,0.0007
+Key Material,1,0.0007
+Leg Loop Style,1,0.0007
+Tool Attachment Options,1,0.0007
+Worktable Style,1,0.0007
+Playability,1,0.0007
+Number Of Notes,1,0.0007
+Hoop Type,1,0.0007
+Axis Of Control,1,0.0007
+Break-In Level,1,0.0007
+Safety For Pets And Children,1,0.0007
+Hole Diameter,1,0.0007
+Punch Type,1,0.0007
+Gate Opening,1,0.0007
+Item Size,1,0.0007
+Indices,1,0.0007
+Humidity Control,1,0.0007
+Temperature Control Type,1,0.0007
+Aeration Support,1,0.0007
+Alarm System,1,0.0007
+Monitoring Display,1,0.0007
+Calibration Method,1,0.0007
+Telescope Type,1,0.0007
+Religious Use,1,0.0007
+LED Features,1,0.0007
+Visual Effect,1,0.0007
+Dust Boot Inclusion,1,0.0007
+Operating Angle,1,0.0007
+Shape Type,1,0.0007
+Immersion Medium,1,0.0007
+Vibration Resistance,1,0.0007
+Line Type,1,0.0007
+Expiration Date Format,1,0.0007
+Boot Type,1,0.0007
+Subscription Required,1,0.0007
+Geofencing,1,0.0007
+Disposable Type,1,0.0007
+Tire Size Compatibility,1,0.0007
+Venting Design,1,0.0007
+Cleaning Pad Material,1,0.0007
+Food Category,1,0.0007
+Striker Type,1,0.0007
+Ball Size Compatibility,1,0.0007
+Content Management System Compatibility,1,0.0007
+Etched Design,1,0.0007
+Blade Mounting Type,1,0.0007
+Heat Shield Included,1,0.0007
+Filtration Included,1,0.0007
+Reflective Coating,1,0.0007
+Flange Type,1,0.0007
+Shaft Compatibility,1,0.0007
+Magnetic Core Location,1,0.0007
+Resistance Mechanism,1,0.0007
+Usage Rights,1,0.0007
+Redistribution Rights,1,0.0007
+Spool Size Support,1,0.0007
+Wet Or Dry Cutting,1,0.0007
+Adjustable Straps,1,0.0007
+Harness Style,1,0.0007
+Drive Type Support,1,0.0007
+Whitening Mechanism,1,0.0007
+Prescriber Required,1,0.0007
+Availability,1,0.0007
+Seat Position,1,0.0007
+Cooling Effect,1,0.0007
+Padding Thickness,1,0.0007
+Base Stability,1,0.0007
+Programmability Interface,1,0.0007
+Number Of Speakers,1,0.0007
+Dab+,1,0.0007
+Number Of Dvd/Blu-Ray Drives,1,0.0007
+Scent Longevity,1,0.0007
+Shelving Configuration,1,0.0007
+Resistance Levels,1,0.0007
+Stride Length,1,0.0007
+Harness Adjustment,1,0.0007
+Seat Belt Guide,1,0.0007
+Weight Increment,1,0.0007
+Stand Functionality,1,0.0007
+Vibration Level,1,0.0007
+Direction Of Rotation,1,0.0007
+Bit Compatibility,1,0.0007
+FDA Approval,1,0.0007
+Rung Shape,1,0.0007
+Alarm Output,1,0.0007
+Hopper Design,1,0.0007
+Fill Opening Size,1,0.0007
+Shape Compatibility,1,0.0007
+Whole Grain Certification,1,0.0007
+Leavening Type,1,0.0007
+Alloy Composition,1,0.0007
+Wire Form,1,0.0007
+Odor-Free,1,0.0007
+Maximum Lifting Capacity,1,0.0007
+Height Adjustment Mechanism,1,0.0007
+Drum Included,1,0.0007
+Raised Edges,1,0.0007
+Light Reflection Type,1,0.0007
+Needle Compatibility,1,0.0007
+Heat & Serve Option,1,0.0007
+Vegetarian/Vegan,1,0.0007
+Net Attachment Type,1,0.0007
+Dairy Status,1,0.0007
+Add-Ins,1,0.0007
+Stamp Type,1,0.0007
+Cleaning Tool Included,1,0.0007
+Bone-In or Boneless,1,0.0007
+Work Surface Type,1,0.0007
+Component Quality,1,0.0007
+Game Format,1,0.0007
+Question Count,1,0.0007
+Light Indicator,1,0.0007
+Lens Diameter Support,1,0.0007
+Oil Requirement,1,0.0007
+Body Length,1,0.0007
+Wood Type Compatibility,1,0.0007
+MIMO Support,1,0.0007
+Language Dependency,1,0.0007
+Console Compatibility,1,0.0007
+Chamber Material,1,0.0007
+End Cap Type,1,0.0007
+Max Depth,1,0.0007
+Bottle Holder,1,0.0007
+Pressure Distribution,1,0.0007
+Barbell Material,1,0.0007
+Wheel Surface Texture,1,0.0007
+Oil Specificity,1,0.0007
+Roundness,1,0.0007
+Bounce Consistency,1,0.0007
+Camera Privacy Feature,1,0.0007
+Hearing Safety,1,0.0007
+Comfort Fit,1,0.0007
+Built-In Microphone,1,0.0007
+Audio Controls,1,0.0007
+Tine Configuration,1,0.0007
+Balance Point,1,0.0007
+Aerodynamic Frame,1,0.0007
+Sweet Spot Size,1,0.0007
+Auto-Resume,1,0.0007
+Box Type,1,0.0007
+Replaceable,1,0.0007
+Retractable Design,1,0.0007
+Seat Recline,1,0.0007
+Number Of Layers,1,0.0007
+Chain Or Rope Type,1,0.0007
+Pan Tilt Zoom (Ptz) Control,1,0.0007
+Egg Source,1,0.0007
+Finderscope Type,1,0.0007
+Memory Slots,1,0.0007
+M.2 Slots,1,0.0007
+BIOS/UEFI Type,1,0.0007
+Vrm Configuration,1,0.0007
+Backward Compatibility,1,0.0007
+Virtual Reality Support,1,0.0007
+Touch Response,1,0.0007
+Wearing Schedule,1,0.0007
+Setup Time,1,0.0007
+Pickguard Presence,1,0.0007
+Number Of Lenses,1,0.0007
+Scalability Level,1,0.0007
+Deployment Mode,1,0.0007
+Ice Maker,1,0.0007
+Jam Protection,1,0.0007
+Fencing Type,1,0.0007
+Collar Width,1,0.0007
+Microphone Quality,1,0.0007
+Platform Type,1,0.0007
+Natural Sweetness Level,1,0.0007
+Freshness Duration,1,0.0007
+Number Of Entries,1,0.0007
+Silicone Free,1,0.0007
+Tear Resistant,1,0.0007
+Holder Size,1,0.0007
+Color Printing,1,0.0007
+Flesh Yield,1,0.0007
+Fiber Content,1,0.0007
+Layer Type,1,0.0007
+Removable Parts,1,0.0007
+Max Pressure (PSI),1,0.0007
+Cup Holder,1,0.0007
+Heat Required,1,0.0007
+Rotational Smoothness,1,0.0007
+Included Lenses,1,0.0007
+Total Number Of Rings,1,0.0007
+Game Objective,1,0.0007
+Heat Conductivity,1,0.0007
+Credit Amount,1,0.0007
+Rebuildability,1,0.0007
+API Integration,1,0.0007
+Reply Functionality,1,0.0007
+Comment Visibility Options,1,0.0007
+Spam Protection,1,0.0007
+Emoji And Rich Text Support,1,0.0007
+Glide Or Stationary,1,0.0007
+Animal Suitability,1,0.0007
+Batch Processing,1,0.0007
+Output Background Type,1,0.0007
+AI Detection Capability,1,0.0007
+Boneless,1,0.0007
+Glass Shape,1,0.0007
+Stem Style,1,0.0007
+Number Of Wires,1,0.0007
+Particle Size (MMAD),1,0.0007
+Pressure Output,1,0.0007
+Sanitization Level,1,0.0007
+Second Hand Type,1,0.0007
+Software Features,1,0.0007
+Nursing Access,1,0.0007
+Flight Stability,1,0.0007
+Side Rail Design,1,0.0007
+Automation Type,1,0.0007
+Layering,1,0.0007
+Compatible Belt Width,1,0.0007
+Volume Control,1,0.0007
+Visual Pulse,1,0.0007
+Tempo,1,0.0007
+Light Source Compatibility,1,0.0007
+Table Edge Type,1,0.0007
+Machine Compatibility,1,0.0007
+Service Coverage,1,0.0007
+Visual Inspection,1,0.0007
+Simultaneous Streams,1,0.0007
+Section Type,1,0.0007
+Diameter Taper,1,0.0007
+Leg Cuffs,1,0.0007
+Waterproof Outer Layer,1,0.0007
+Aftertaste,1,0.0007
+Net Carbohydrates,1,0.0007
+Guest Capacity,1,0.0007
+Type Of Scratching Surface,1,0.0007
+First Aid Inclusion,1,0.0007
+Slip Resistance Standard,1,0.0007
+Color Safe,1,0.0007
+Water Soluble,1,0.0007
+Ballast Type,1,0.0007
+BPA-Free,1,0.0007
+VG/PG Ratio,1,0.0007
+Nicotine Type,1,0.0007
+Grind Consistency,1,0.0007
+Adjustable Tone,1,0.0007
+User Interface Quality,1,0.0007
+Transferability,1,0.0007
+Refund Policy,1,0.0007
+Usage Status,1,0.0007
+Number Of Cylinders,1,0.0007
+Included Adapters,1,0.0007
+Omega-3 Enriched,1,0.0007
+Point Type,1,0.0007
+Point Sharpness,1,0.0007
+Conductor Material,1,0.0007
+Airflow Control,1,0.0007
+Strip Compatibility,1,0.0007
+Mouth Type,1,0.0007
+Duvet Insert Included,1,0.0007
+Modular Type,1,0.0007
+Rack Configuration,1,0.0007
+Compatible Grill Type,1,0.0007
+Heat Control,1,0.0007
+Visibility Mode,1,0.0007
+Probiotic Content,1,0.0007
+5G Support,1,0.0007
+Flight Type,1,0.0007
+Wind Range Compatibility,1,0.0007
+Cooking Capacity,1,0.0007
+Cooking Plate Design,1,0.0007
+Warranty On Installation,1,0.0007
+Unit Compatibility,1,0.0007
+Pacifier Shape,1,0.0007
+Bow Compatibility,1,0.0007
+Camera Sensor Type,1,0.0007
+Hip Support Level,1,0.0007
+Back Carry Positions,1,0.0007
+Flow Type,1,0.0007
+Adjustable Tension,1,0.0007
+Flame Control,1,0.0007
+Button And Switch Count,1,0.0007
+Maximum Input Current,1,0.0007
+Receipt Printer Type,1,0.0007
+Keypad Type,1,0.0007
+Cash Drawer Support,1,0.0007
+Polish Effectiveness,1,0.0007
+Offline Data Capture,1,0.0007
+Practice Duration,1,0.0007
+Storage Medium,1,0.0007
+Filling Mechanism,1,0.0007
+Trim Color,1,0.0007
+Ink Delivery System,1,0.0007
+Nib Material,1,0.0007
+Radiator Size,1,0.0007
+Immersion Type,1,0.0007
+Ion Release Type,1,0.0007
+Blendability,1,0.0007
+Number Of Shades,1,0.0007
+Stylus Included,1,0.0007
+Protein Source Type,1,0.0007
+Seasoning Level,1,0.0007
+Spice Purity,1,0.0007
+Base Width,1,0.0007
+Pain Level,1,0.0007
+Intonation,1,0.0007
+Clock Functionality,1,0.0007
+Charge Temperature Range,1,0.0007
+Elastic Type,1,0.0007
+Experiment Count,1,0.0007
+Club Material,1,0.0007
+Arm Coverage,1,0.0007
+App Integration,1,0.0007
+Data Speed,1,0.0007
+Accessibility,1,0.0007
+Bridge Material,1,0.0007
+Body Shape,1,0.0007
+Portafilter Size,1,0.0007
+Mold And Mildew Protection,1,0.0007
+Hanging Rod Configuration,1,0.0007
+Weight (Kg),1,0.0007
+Throat Depth,1,0.0007
+Eye Relief,1,0.0007
+Auto-Detection,1,0.0007
+Spectrum Type,1,0.0007
+Diaphragm Blades,1,0.0007
+Warm Cycle Time,1,0.0007
+Hard Drive Included,1,0.0007
+Product Composition,1,0.0007
+Battery Included,1,0.0007
+Leg Adjustability,1,0.0007
+Tip Clearance Design,1,0.0007
+Keyboard Support,1,0.0007
+Thermal Insulation Rating,1,0.0007
+Inclusion Of Mask,1,0.0007
+Background Type,1,0.0007
+Subject Type,1,0.0007
+Anchor Type,1,0.0007
+Number Of Tubes,1,0.0007
+Weight Resistance Range,1,0.0007
+Programmable Keys,1,0.0007
+Dryer Safe,1,0.0007
+Handle Finish,1,0.0007
+Plant Species,1,0.0007
+Rooting Status,1,0.0007
+Propagation Difficulty,1,0.0007
+Cutting Type,1,0.0007
+Interchangeability,1,0.0007
+Dual Lens Construction,1,0.0007
+Portion Control,1,0.0007
+Brake Rotor Size,1,0.0007
+Corrosion Protection Duration,1,0.0007
+Penetration Capability,1,0.0007
+M.2 Key Type,1,0.0007
+Roast Profile Control,1,0.0007
+Chaff Collection,1,0.0007
+Sifted Status,1,0.0007
+Nozzle Storage,1,0.0007
+Self Priming,1,0.0007
+Feeding Frequency,1,0.0007
+Sinking or Floating,1,0.0007
+Chain Material,1,0.0007
+Flash Mount Type,1,0.0007
+Triggering Method,1,0.0007
+Sync Speed,1,0.0007
+Number Of Components,1,0.0007
+Footrest Presence,1,0.0007
+Water Connection Type,1,0.0007
+Handle Operation,1,0.0007
+Natural Content Level,1,0.0007
+Break Resistance,1,0.0007
+Page Coverage,1,0.0007
+Hopper Capacity,1,0.0007
+Grounds Container Capacity,1,0.0007
+Output Signal Type,1,0.0007
+Free From Parabens,1,0.0007
+Device Approval,1,0.0007
+Plate Width,1,0.0007
+Anti-Static Properties,1,0.0007
+Expansion Availability,1,0.0007
+Number Of Tips,1,0.0007
+Segment Count,1,0.0007
+Bullseye Design,1,0.0007
+Music Tune,1,0.0007
+Lifespan (Keystrokes),1,0.0007
+Sound System,1,0.0007
+Cabinet Material,1,0.0007
+Arcade Type,1,0.0007
+Game Genre,1,0.0007
+Non-GMO Verified,1,0.0007
+Third-Party Testing,1,0.0007
+Cell Count,1,0.0007
+Primary Spice Blend,1,0.0007
+Cask Type,1,0.0007
+Visibility Impact,1,0.0007
+Fork Compatibility,1,0.0007
+Keyboard Power Source,1,0.0007
+Typing Experience,1,0.0007
+Shine Finish,1,0.0007
+True Bypass,1,0.0007
+Analog/Digital,1,0.0007
+Input/Output Configuration,1,0.0007
+Sensor Integration,1,0.0007
+Float Type,1,0.0007
+Sealing Length,1,0.0007
+Blower Type,1,0.0007
+Caliper Type,1,0.0007
+Cavity Material,1,0.0007
+Grammar Coverage,1,0.0007
+Pronunciation Guide,1,0.0007
+Compatible Cord Diameter,1,0.0007
+Badge Type,1,0.0007
+Compliance Certifications,1,0.0007
+Sensing Range,1,0.0007
+License Model,1,0.0007
+Architecture Support,1,0.0007
+Sensor Quantity,1,0.0007
+Drying Orientation,1,0.0007
+Drainage System,1,0.0007
+Polish Type,1,0.0007
+Activation Requirement,1,0.0007
+Mattress Included,1,0.0007
+Cooking Surface,1,0.0007
+Food Contact Safe,1,0.0007
+Dual-Sided Cooking,1,0.0007
+Drum Module Type,1,0.0007
+Recording Function,1,0.0007
+Mouthpiece Included,1,0.0007
+Dosage Form Features,1,0.0007
+Sword Compatibility,1,0.0007
+Recipient Payout Currency,1,0.0007
+Minimum Transfer Amount,1,0.0007
+Tension Wrench Style,1,0.0007
+Air Permeability,1,0.0007
+Light Transmission,1,0.0007
+Color Of Solution,1,0.0007
+Flow Direction,1,0.0007
+Reinforced Areas,1,0.0007
+Tool Storage Features,1,0.0007
+Frame Compatibility,1,0.0007
+Vibration Intensity,1,0.0007
+Leaf Form,1,0.0007
+Image Compatibility,1,0.0007
+Number Of Programs,1,0.0007
+Sound Activation,1,0.0007
+Shelled Or Unshelled,1,0.0007
+Salted Or Unsalted,1,0.0007
+Blade Replacement,1,0.0007
+Cultural Context,1,0.0007
+Ventilation Support,1,0.0007
+Control Channels,1,0.0007
+Palm Coating Coverage,1,0.0007
+Dispenser Compatibility,1,0.0007
+Scar Type,1,0.0007
+Real-Time Monitoring,1,0.0007
+Number Of Basins,1,0.0007
+Halal Compliance,1,0.0007
+Kosher Status,1,0.0007
+Validation Support,1,0.0007
+Tube Diameter,1,0.0007
+Boot Included,1,0.0007
+Analog To Digital Conversion Type,1,0.0007
+Wi-Fi Capability,1,0.0007
+Encryption Standard,1,0.0007
+Auto-Pairing,1,0.0007
+Exhaust Fan Type,1,0.0007
+LED Lights,1,0.0007
+Flight Modes,1,0.0007
+Sound Isolation,1,0.0007
+Set Inclusion,1,0.0007
+Distillation Count,1,0.0007
+App Installation Capability,1,0.0007
+Storage Temperature,1,0.0007
+Powder Type Compatibility,1,0.0007
+Basin Depth,1,0.0007
+Drain Outlet Position,1,0.0007
+Travel Style,1,0.0007
+Compact Design,1,0.0007
+Number Of Legs,1,0.0007
+Deployment Mechanism,1,0.0007
+Lash Count,1,0.0007
+Streak-Free Performance,1,0.0007
+Bend Configuration,1,0.0007
+Duration Of Use,1,0.0007
+Playing Surface Type,1,0.0007
+Kick Pad Included,1,0.0007
+Trigger Technology,1,0.0007
+Digital To Analog Resolution,1,0.0007
+Dac Chipset,1,0.0007
+Input Sample Rate Support,1,0.0007
+Garlic Intensity,1,0.0007
+Onion Type,1,0.0007
+Media Rack,1,0.0007
+Branching Structure,1,0.0007
+Node Type,1,0.0007
+Height (Extended),1,0.0007
+Height (Compressed),1,0.0007
+Air Fitting Type,1,0.0007
+Installation Location,1,0.0007
+Lather Level,1,0.0007
+Toe Protection,1,0.0007
+Pinion Gear Teeth Count,1,0.0007
+Number Of Mounting Holes,1,0.0007
+Dosage Rate,1,0.0007
+Smoke Point,1,0.0007
+Visibility Effect,1,0.0007
+Fastening Strength,1,0.0007
+Thermocouple Type,1,0.0007
+Time Format,1,0.0007
+Puff Count,1,0.0007
+Draw Style,1,0.0007
+Solenoid Type,1,0.0007
+Index Type,1,0.0007
+Residual Heat Indicator,1,0.0007
+Compatibility Requirement,1,0.0007
+Ozone Output,1,0.0007
+Built-In Flash,1,0.0007
+Top Style,1,0.0007
+Temperature Compensation,1,0.0007
+Activity Level,1,0.0007
+Shell Condition,1,0.0007
+Footswitch Type,1,0.0007
+Ionic Technology,1,0.0007
+Heart Rate Measurement Method,1,0.0007
+Idle Control,1,0.0007
+Drawer Handle Style,1,0.0007
+Document Type,1,0.0007
+Legal Validity,1,0.0007
+Load Adjustment,1,0.0007
+Mobility Aid Style,1,0.0007
+Cleaning Solution Type,1,0.0007
+Drain Mechanism Type,1,0.0007
+Grain Source,1,0.0007
+Breath Sample Method,1,0.0007
+Target Use Case,1,0.0007
+Arrow Stop Capability,1,0.0007
+Replacement Core Available,1,0.0007
+Draw Weight Compatibility,1,0.0007
+Target Face Design,1,0.0007
+Backstop Requirement,1,0.0007
+Light Control,1,0.0007
+Soap Free,1,0.0007
+Steam Direction,1,0.0007
+Eye Coverage,1,0.0007
+Universal Compatibility,1,0.0007
+Fire Extinguisher Type Compatibility,1,0.0007
+Chill Filtered,1,0.0007
+Border Design,1,0.0007
+Size And Dimensions,1,0.0007
+Guest Network,1,0.0007
+Quantity Included,1,0.0007
+Topping Type,1,0.0007
+Audio System,1,0.0007
+Training Programs,1,0.0007
+White Balance,1,0.0007
+Low Light Performance,1,0.0007
+Zoom Capability,1,0.0007
+Wdr,1,0.0007
+Ir Illumination,1,0.0007
+Day Night Function,1,0.0007
+Backlight Compensation,1,0.0007
+Wet Strength,1,0.0007
+Shredder Type,1,0.0007
+Strip Format,1,0.0007
+Measurement Time,1,0.0007
+Hemoglobin Type Detected,1,0.0007
+Anti-Rotation Feature,1,0.0007
+Extendable,1,0.0007
+Layered Design,1,0.0007
+Age Of Compost,1,0.0007
+Weight Stack Size,1,0.0007
+Number Of Stations,1,0.0007
+Duplex Printing,1,0.0007
+Oil Clarity,1,0.0007
+Lancing Device Included,1,0.0007
+Stationary Or Portable,1,0.0007
+Canopy,1,0.0007
+Center Of Gravity Design,1,0.0007
+Mattress Firmness,1,0.0007
+Ground Surface Compatibility,1,0.0007
+Bus Width,1,0.0007
+Whitening Level,1,0.0007
+Seat Height Adjustment,1,0.0007
+Adjustable Handlebars,1,0.0007
+Fader Count,1,0.0007
+Control Surface Type,1,0.0007
+Skin Sensitivity Level,1,0.0007
+Device Holder,1,0.0007
+Handlebars,1,0.0007
+Waist Rise,1,0.0007
+Carseat Type,1,0.0007
+Nose Cone Type,1,0.0007
+Altitude Ceiling,1,0.0007
+Recovery System,1,0.0007
+Measurement Principle,1,0.0007
+Themed Series,1,0.0007
+Transforming Mechanism,1,0.0007
+Print Process,1,0.0007
+Talc-Free,1,0.0007
+Storage,1,0.0007
+Allergen Protection,1,0.0007
+Design Complexity,1,0.0007
+Replayability,1,0.0007
+Fill Included,1,0.0007
+Slide Length,1,0.0007
+Water Connection,1,0.0007
+Splash Zone Size,1,0.0007
+Instruction Clarity,1,0.0007
+Model Theme,1,0.0007
+Skin Protection Technology,1,0.0007
+Shaver Type,1,0.0007
+Cavity Back Design,1,0.0007
+Fin Type,1,0.0007
+Moving Parts,1,0.0007
+Labeling Method,1,0.0007
+Ip Rating,1,0.0007
+Tip Style,1,0.0007
+Size (US),1,0.0007
+Ribbon Type,1,0.0007
+Cooking Surface Diameter,1,0.0007
+Heat Distribution Technology,1,0.0007
+Frame Depth,1,0.0007
+Usage Stage,1,0.0007
+Cable Entry Direction,1,0.0007
+Face Type,1,0.0007
+Manual Controls,1,0.0007
+Dried Color,1,0.0007
+Prize Type,1,0.0007
+Number Of Plays,1,0.0007
+Lighting Included,1,0.0007
+Ray Tracing Cores,1,0.0007
+Hanger Feature,1,0.0007
+Transparency Of Interior,1,0.0007
+Number Of Dies,1,0.0007
+Light Protection,1,0.0007
+Quinine Source,1,0.0007
+Inlet/Outlet Connection Type,1,0.0007
+Adapter Included,1,0.0007
+Pre-Bled Feature,1,0.0007
+Head Finish,1,0.0007
+Tension Control,1,0.0007
+Built-In Light,1,0.0007
+Load Securing Features,1,0.0007
+Crossbar Configuration,1,0.0007
+Keyboard Features,1,0.0007
+Sharpness,1,0.0007
+Support And Maintenance,1,0.0007
+Number Of Output Outlets,1,0.0007
+Tab Style,1,0.0007
+False Alert Filtering,1,0.0007
+Directional Arrows,1,0.0007
+Contrast Level,1,0.0007
+Thickness Designation,1,0.0007
+Ventilated Base,1,0.0007
+Entry Height,1,0.0007
+Camera Head Design,1,0.0007
+Labeling,1,0.0007
+Pole Height,1,0.0007
+Rope Material,1,0.0007
+Pole Material,1,0.0007
+Progress Tracking,1,0.0007
+Load Distribution,1,0.0007
+Spreader Bar,1,0.0007
+Flexibility Rating,1,0.0007
+Throw Configuration,1,0.0007
+Braid Type,1,0.0007
+Breaking Strength,1,0.0007
+Actuator Material,1,0.0007
+Whistle Included,1,0.0007
+Flag Type,1,0.0007
+Flag Quantity,1,0.0007
+Racket Storage Capacity,1,0.0007
+Forgiveness Level,1,0.0007
+Filtration Stages,1,0.0007
+Cooking Zone Type,1,0.0007
+Hi-Hat Controller,1,0.0007
+Weight (Indoor Unit),1,0.0007
+Wrist Support Level,1,0.0007
+Deployment Type,1,0.0007
+Integration Capability,1,0.0007
+Customer Management,1,0.0007
+Inventory Management,1,0.0007
+Offline Mode,1,0.0007
+Embroidery Detail,1,0.0007
+Fender Included,1,0.0007
+Audit Trail,1,0.0007
+Laminating Speed,1,0.0007
+Cool Laminating,1,0.0007
+Pouch Thickness Support,1,0.0007
+Palatability,1,0.0007
+Digestibility,1,0.0007
+Feeding Method Compatibility,1,0.0007
+Stock Type,1,0.0007
+Optics Compatibility,1,0.0007
+Effective Range,1,0.0007
+Ice Pack Included,1,0.0007
+Headstock Style,1,0.0007
+Spool Capacity,1,0.0007
+Pedal Type,1,0.0007
+Desiccant Type,1,0.0007
+Iodine Content,1,0.0007
+Seaweed Type,1,0.0007
+Pen Pressure Sensitivity,1,0.0007
+Button Configuration,1,0.0007
+Shrimp Origin,1,0.0007
+Shrimp Size,1,0.0007
+Material – Comb,1,0.0007
+Valve Presence,1,0.0007
+Night Light Mode,1,0.0007
+Medium,1,0.0007
+Adapter Function,1,0.0007
+Frame Straps,1,0.0007
+Sleeve Diameter,1,0.0007
+Footwell Design,1,0.0007
+Refill System,1,0.0007
+Slicing Thickness,1,0.0007
+Optical Class,1,0.0007
+Scales Quantity,1,0.0007
+Cable Pass-Through Size,1,0.0007
+Derailleur Type,1,0.0007
+Chainring Configuration,1,0.0007
+Cassette Range,1,0.0007
+Game Count,1,0.0007
+Multiplayer Support,1,0.0007
+Handle Texture,1,0.0007
+Sensitivity Adjustment,1,0.0007
+Ground Balance,1,0.0007
+Discrimination Capability,1,0.0007
+Audio Signal,1,0.0007
+Adjustable Shaft,1,0.0007
+Heat Therapy,1,0.0007
+Airbag Coverage,1,0.0007
+Chipset Model,1,0.0007
+Number Of Drums,1,0.0007
+Training Features,1,0.0007
+Navigation Features,1,0.0007
+Barbell Sleeve Length,1,0.0007
+Humidity-Controlled Crispers,1,0.0007
+Neck Joint,1,0.0007
+Body Finish,1,0.0007
+Floss Length Per Use,1,0.0007
+Floss Type Compatibility,1,0.0007
+Temperature Zones,1,0.0007
+Rotation Mechanism,1,0.0007
+Frame Thickness,1,0.0007
+Brightness (Nits),1,0.0007
+Wind Speed Requirement,1,0.0007
+Lifting Mechanism,1,0.0007
+Remover Strength,1,0.0007
+Axle Count,1,0.0007
+Multiple Exposure,1,0.0007
+Audio Interface Type,1,0.0007
+Number Of Microphones,1,0.0007
+Headphone Type,1,0.0007
+Number Of Kettlebell Slots,1,0.0007
+Starter Motor Type,1,0.0007
+Gear Tooth Count,1,0.0007
+Start Mechanism,1,0.0007
+Oil System,1,0.0007
+Chain Tensioning System,1,0.0007
+Buoyancy Type,1,0.0007
+Top Length,1,0.0007
+Back Design,1,0.0007
+Built-In Bra,1,0.0007
+Corner Style,1,0.0007
+Wire Feed Speed Control,1,0.0007
+Turn Signal Type,1,0.0007
+Seafood Type,1,0.0007
+UV Reflective Coating,1,0.0007
+Edge Support,1,0.0007
+Lowering Range,1,0.0007
+Lowering Method,1,0.0007
+Tower Height,1,0.0007
+Dropper Post Compatibility,1,0.0007
+Net Height,1,0.0007
+Reversible Door,1,0.0007
+Octave Mechanism,1,0.0007
+Ligature Type,1,0.0007
+Neck Receiver,1,0.0007
+Nut/Seed Base,1,0.0007
+Water Requirement,1,0.0007
+Power Measurement Type,1,0.0007
+Number Of Chainrings,1,0.0007
+Torque Measurement,1,0.0007
+Q-Factor,1,0.0007
+Texture Profile,1,0.0007
+Handlebar Height,1,0.0007
+Velocity,1,0.0007
+Flour Type,1,0.0007
+Freezer Compatibility,1,0.0007
+No Load Speed,1,0.0007
+Refrigeration Required,1,0.0007
+Applicator Included,1,0.0007
+Housing Length,1,0.0007
+Brake Cable Count,1,0.0007
+Shift Cable Count,1,0.0007
+Light Reflecting Particles,1,0.0007
+Back Style,1,0.0007
+Web Type,1,0.0007
+Pocket Depth,1,0.0007
+Middle Notes,1,0.0007
+Bottle Color,1,0.0007
+Flicker-Free Performance,1,0.0007
+Band Width,1,0.0007
+Color Range,1,0.0007
+Gift Suitability,1,0.0007
+Special Functions,1,0.0007
+Noise Type,1,0.0007
+Output Level,1,0.0007
+Mixability,1,0.0007
+Accuracy Rate,1,0.0007
+Limb Flexibility,1,0.0007
+Fabric Technology,1,0.0007
+Removable Pan,1,0.0007
+Voltage Regulation,1,0.0007
+Number Of Pulleys,1,0.0007
+Story Paths,1,0.0007
+Choice Points,1,0.0007
+Keep Warm Function,1,0.0007
+Reset Protection,1,0.0007
+Frame Construction,1,0.0007
+Amino Acid Profile,1,0.0007
+Pet Safety,1,0.0007
+Number Of Card Slots,1,0.0007
+Comb Teeth Type,1,0.0007
+Inflation Gas Type,1,0.0007
+Movement,1,0.0007
+Plate Size,1,0.0007
+Compaction Force,1,0.0007
+Signal Quality,1,0.0007
+Pass-Through Charging,1,0.0007
+Eye Comfort Features,1,0.0007
+Rohs Compliance,1,0.0007
+Flash Point,1,0.0007
+Free From Phthalates,1,0.0007
+Polarity Detection,1,0.0007
+Roll Or Sheet Format,1,0.0007
+Wrapper Type,1,0.0007
+Antioxidant Level,1,0.0007
+Herbal Type,1,0.0007
+Video Output Support,1,0.0007
+Monitoring Capability,1,0.0007
+Light Output Type,1,0.0007
+Leaf Size,1,0.0007
+Leaf Aroma,1,0.0007
+Embroidery Compatibility,1,0.0007
+Number Of Pins,1,0.0007
+Adjustable Shelves,1,0.0007
+Plier Type,1,0.0007
+Knife Included,1,0.0007
+Antibiotic Status,1,0.0007
+Performance Environment,1,0.0007
+Beam Modes,1,0.0007
+Number Of Coats Required,1,0.0007
+Wood Compatibility,1,0.0007
+Felt Color,1,0.0007
+Contact Lens Safe,1,0.0007
+Adjustable Zones,1,0.0007
+Multi-Device Pairing,1,0.0007
+Ph Level,1,0.0007
+Expiration Date Required,1,0.0007
+Irritant Removal Capability,1,0.0007
+Oil Content,1,0.0007
+Berry Color,1,0.0007
+Uniformity,1,0.0007
+Berry Firmness,1,0.0007
+Water Flow Mode,1,0.0007
+Mechanism Durability,1,0.0007
+Intention,1,0.0007
+Tannin Level,1,0.0007
+Specificity,1,0.0007
+Battery Required,1,0.0007
+Noise Isolation,1,0.0007
+Placement,1,0.0007
+Cash Drawer Capacity,1,0.0007
+Wear Life,1,0.0007
+Playing Surface,1,0.0007
+Rod Type,1,0.0007
+Sound Projection Direction,1,0.0007
+Industry Expertise,1,0.0007
+Consultation Format,1,0.0007
+Engagement Duration,1,0.0007
+Consultant Experience,1,0.0007
+Technology Specialization,1,0.0007
+Seat Position Adjustability,1,0.0007
+Disinfection Time,1,0.0007
+Visual Stimulation Features,1,0.0007
+Candy Shape,1,0.0007
+Toothbrush Type,1,0.0007
+Block Type,1,0.0007
+Water Pressure Compatibility,1,0.0007
+Powder Texture,1,0.0007
+Anti-Clog System,1,0.0007
+Frame Included,1,0.0007
+Acoustic Performance,1,0.0007
+Headset Tension,1,0.0007
+Overclocking Support,1,0.0007
+Reinforcement Type,1,0.0007
+Bake Time Indicator,1,0.0007
+Sardine Species,1,0.0007
+Stiffness (RA),1,0.0007
+Swing Weight,1,0.0007
+Spark Color,1,0.0007
+Skinless,1,0.0007
+Thermal Protection,1,0.0007
+Fire Starting Tool,1,0.0007
+Signaling Capability,1,0.0007
+Type Of Protein,1,0.0007
+Lure Weight Rating,1,0.0007
+Guide Material,1,0.0007
+Impact Energy,1,0.0007
+Mode Settings,1,0.0007
+Teeth Size,1,0.0007
+Safety Edge,1,0.0007
+Multi-Functionality,1,0.0007
+Fitness Level,1,0.0007
+Re-seal Characteristic,1,0.0007
+Mobile Optimization,1,0.0007
+Visibility Angle,1,0.0007
+Layout,1,0.0007
+Sticker Theme,1,0.0007
+Sticker Type,1,0.0007
+Class Format,1,0.0007
+Acceleration (0-60 Mph),1,0.0007
+Notation Type,1,0.0007
+Includes Audio,1,0.0007
+Issue Type,1,0.0007
+Bow Draw Weight,1,0.0007
+Power Stroke,1,0.0007
+Multimedia Support,1,0.0007
+Bacterial Strain,1,0.0007
+Tank Compatibility,1,0.0007
+Taste Intensity,1,0.0007
+Ginger Source,1,0.0007
+Head Width,1,0.0007
+Auto Threader,1,0.0007
+Doll Included,1,0.0007
+Garnish Type,1,0.0007
+Rim Depth,1,0.0007
+Announcement Language Support,1,0.0007
+Wear Indicator,1,0.0007
+Bike Type,1,0.0007
+Fit Range,1,0.0007
+Viewing Mode,1,0.0007
+Mix Type,1,0.0007
+Herb Origin,1,0.0007
+Sandable,1,0.0007
+Rust Inhibition,1,0.0007
+Adhesion Properties,1,0.0007
+Whole Or Ground,1,0.0007
+Spin Type,1,0.0007
+Oscillation,1,0.0007
+Delay Start,1,0.0007
+Dwell Time,1,0.0007
+Flexibility Level,1,0.0007
+Turnaround Time,1,0.0007
+Revisions Included,1,0.0007
+Editing Style,1,0.0007
+Animation Usage,1,0.0007
+Voiceover Language,1,0.0007
+Music Licensing,1,0.0007
+Skin Thickness,1,0.0007
+Cluster Type,1,0.0007
+D-Ring Quantity,1,0.0007
+Collagen Content,1,0.0007
+Stamp Capacity,1,0.0007
+Joint Support,1,0.0007
+Backing Texture,1,0.0007
+Microbial Load,1,0.0007
+Spoke Material,1,0.0007
+Styling Technique,1,0.0007
+Heat Styling,1,0.0007
+Media Type,1,0.0007
+Bubble Solution Included,1,0.0007
+Heat Retention Technology,1,0.0007
+Juiciness,1,0.0007
+Storage Options,1,0.0007
+Claw Type,1,0.0007
+Cable Entry Type,1,0.0007
+Bedding Area,1,0.0007
+Presser Foot Type,1,0.0007
+Material Thickness Capacity,1,0.0007
+Edible Portion,1,0.0007
+Pin Type,1,0.0007
+Shackle Type,1,0.0007
+Proof Load Tested,1,0.0007
+Number Of Pacifiers Included,1,0.0007
+Dropouts Type,1,0.0007
+Odor Barrier,1,0.0007
+Batch Type,1,0.0007
+Port Passthrough,1,0.0007
+Number Of Fan Channels,1,0.0007
+Algae Species,1,0.0007
+Wash Resistance,1,0.0007
+Table Material,1,0.0007
+Seat Tube Diameter,1,0.0007
+Stain Resistance,1,0.0007
+Edge Reinforcement,1,0.0007
+Hygiene Feature,1,0.0007
+Speed Measurement,1,0.0007
+Altitude Measurement,1,0.0007
+Water Delivery,1,0.0007
+Number Of Drive Bays,1,0.0007
+Hard Water Performance,1,0.0007
+Power Factor,1,0.0007
+Firing Required,1,0.0007
+Panel Location,1,0.0007
+Soundproofing,1,0.0007
+Maintenance,1,0.0007
+SIM Card Type,1,0.0007
+Leaf Condition,1,0.0007
+Stem Color,1,0.0007
+Bunch Weight,1,0.0007
+Sour Intensity,1,0.0007
+Residue Free,1,0.0007
+Level Indicator Type,1,0.0007
+Cap Type,1,0.0007
+Rate Plan,1,0.0007
+Chicken Type,1,0.0007
+Headband Style,1,0.0007
+Number Of Panels,1,0.0007
+Color Sensor Integration,1,0.0007
+Radiation Type,1,0.0007
+Functional Design,1,0.0007
+Compartment Style,1,0.0007
+Diffusion Method,1,0.0007
+Phosphor Coating Type,1,0.0007
+Depth Of Field,1,0.0007
+Primary Metal,1,0.0007
+Adhesion Type,1,0.0007
+Console Model,1,0.0007
+Number Of Controllers,1,0.0007
+Aerodynamic Function,1,0.0007
+Wrinkle Resistant,1,0.0007
+Central Axle Type,1,0.0007
+Pedal Inputs,1,0.0007
+Mood,1,0.0007
+File Size,1,0.0007
+Number Of Samples,1,0.0007
+Target Life Stage,1,0.0007
+Environmental Safety,1,0.0007
+Refill Bag Type,1,0.0007
+Design Support,1,0.0007
+Blade Sharpness,1,0.0007
+Added DHA And ARA,1,0.0007
+Ammunition Capacity,1,0.0007
+Integration Level,1,0.0007
+Starch Type,1,0.0007
+Creativity Level,1,0.0007
+Adjustable Height Mattress,1,0.0007
+Slats,1,0.0007
+Illuminance (Lux),1,0.0007
+Storage And Retrieval,1,0.0007
+Digital Access,1,0.0007
+Executor Appointment,1,0.0007
+Float Size,1,0.0007
+Beneficiary Designation,1,0.0007
+Light Sensitivity,1,0.0007
+Light Spectrum,1,0.0007
+Coverage Amount,1,0.0007
+Term Length,1,0.0007
+Natural Flavors,1,0.0007
+Fruit Juice Content,1,0.0007
+Punch Mechanism Compatibility,1,0.0007
+Pre-Printed Layout,1,0.0007
+Ignition System Type,1,0.0007
+Service Outcome Reporting,1,0.0007
+Under-Bed Clearance,1,0.0007
+Healing Support,1,0.0007
+Root Form,1,0.0007
+Print Color Type,1,0.0007
+Pot Life,1,0.0007
+Diaphragm Type,1,0.0007
+Repair Components Included,1,0.0007
+Enzyme Based,1,0.0007
+Ergonomic Features,1,0.0007
+Tinted,1,0.0007
+ADA Approval,1,0.0007
+Fold Mechanism,1,0.0007
+Step Count,1,0.0007
+Type Of Noodle,1,0.0007
+Shape And Cut,1,0.0007
+Surface Safety,1,0.0007
+Coverage Rate,1,0.0007
+Drive Mechanism,1,0.0007
+Piston Type,1,0.0007
+Oil Base Type,1,0.0007
+Upscaling Capability,1,0.0007
+Direction Control,1,0.0007
+Error Correction,1,0.0007
+Video Standard,1,0.0007
+Precision Pour,1,0.0007
+Number Of Spouts,1,0.0007
+Number Of Bottles,1,0.0007
+Spirit Type,1,0.0007
+Waterless Capability,1,0.0007
+Heating Feature,1,0.0007
+Soluble In,1,0.0007
+Macronutrient Composition,1,0.0007
+Cam Profile,1,0.0007
+Lobe Separation Angle,1,0.0007
+Track Title,1,0.0007
+Envelope Color,1,0.0007
+Gold Color,1,0.0007
+Story Length,1,0.0007
+Heat Compatibility,1,0.0007
+Corrosiveness Level,1,0.0007
+Plate Float,1,0.0007
+Live Active Cultures,1,0.0007
+Carburetor Type,1,0.0007
+Choke Type,1,0.0007
+Maturity Group,1,0.0007
+Bitterness (Ibu),1,0.0007
+Water Replenishment,1,0.0007
+Thread Standard,1,0.0007
+Screen Compatibility,1,0.0007
+Brim Type,1,0.0007
+Crown Style,1,0.0007
+Potato Type,1,0.0007
+Electrolyte Composition,1,0.0007
+Firebox Material,1,0.0007
+Teat Type,1,0.0007
+Grounding Provision,1,0.0007
+Weatherproof Cover Type,1,0.0007
+Hormone Status,1,0.0007
+Event Type,1,0.0007
+Time,1,0.0007
+Inseam Length,1,0.0007
+Drive Compatibility,1,0.0007
+Filtration System,1,0.0007
+Interior Markings,1,0.0007
+Memory Presets,1,0.0007
+Expression Input,1,0.0007
+Battery Compartment,1,0.0007
+Shuttlecock Speed,1,0.0007
+Shuttlecock Type,1,0.0007
+Net Included,1,0.0007
+Table Surface Material,1,0.0007
+Tubeless Compatibility,1,0.0007
+Clumping Ability,1,0.0007
+Flushability,1,0.0007
+Number Of Electrodes,1,0.0007
+Reticle Type,1,0.0007
+Basket Included,1,0.0007
+Excipient Type,1,0.0007
+Ease Of Release,1,0.0007
+Safety Enclosure Included,1,0.0007
+Chainstay Length,1,0.0007
+Key Ring Included,1,0.0007
+Rooting Effect,1,0.0007
+Tooth Profile,1,0.0007
+Class Size,1,0.0007
+Physical Fitness Level,1,0.0007
+Tour Type,1,0.0007
+Weather Dependency,1,0.0007
+Safety Equipment Included,1,0.0007
+Launch Location,1,0.0007
+Instructor Presence,1,0.0007
+Energy Consumption,1,0.0007
+Server Location,1,0.0007
+Humidity Range,1,0.0007
+Self-Test Function,1,0.0007
+Color Accuracy (Delta E),1,0.0007
+Reach,1,0.0007
+Tonearm Type,1,0.0007
+Number Of Filters Included,1,0.0007
+Cover Fabric,1,0.0007
+Roll Length,1,0.0007
+Kick Response,1,0.0007
+Fat Source,1,0.0007
+Safety For Frequent Use,1,0.0007
+Logging Policy,1,0.0007
+Mobile Accessibility,1,0.0007
+Cloud-Based Access,1,0.0007
+Maintenance Access,1,0.0007
+Tray Shape,1,0.0007
+Nostril Coverage,1,0.0007
+Electrical Resistance,1,0.0007
+Archival Grade,1,0.0007
+Whipping Capability,1,0.0007
+Water Play Compatibility,1,0.0007
+Expansion Mechanism,1,0.0007
+Test Current,1,0.0007
+Tea Category Eligibility,1,0.0007
+Voucher Type,1,0.0007
+Cap Size,1,0.0007
+Polarization,1,0.0007
+Matrix Presence,1,0.0007
+Riding Style,1,0.0007
+Lead Spacing,1,0.0007
+Smoking Process,1,0.0007
+Curing Type,1,0.0007
+Head And Foot Section Adjustment,1,0.0007
+Detection Type,1,0.0007
+Visibility Window,1,0.0007
+Washer Type,1,0.0007
+Access Control Interface,1,0.0007
+Salt Type Compatibility,1,0.0007
+Gloss Enhancement,1,0.0007
+Leaf Thickness,1,0.0007
+Plant Source,1,0.0007
+Soil Type Compatibility,1,0.0007
+Sowing Depth,1,0.0007
+Mixing Type,1,0.0007
+Color Enhancement,1,0.0007
+Color Display,1,0.0007
+Wrist Length,1,0.0007
+Grip Pattern,1,0.0007
+Syringe Capacity,1,0.0007
+Peg Surface Type,1,0.0007
+Base Flour Type,1,0.0007
+Tuning Range,1,0.0007
+Structural Type,1,0.0007
+Load Type Compatibility,1,0.0007
+Removal Type,1,0.0007
+Number Of Units,1,0.0007
+Skin Integrity,1,0.0007
+Freezing Method,1,0.0007
+Residual Moisture,1,0.0007
+Speed Range,1,0.0007
+Vibration Type,1,0.0007
+Extension Type,1,0.0007
+Slide Mechanism,1,0.0007
+Basin Shape,1,0.0007
+Pre-Filter Included,1,0.0007
+Water Filtration Technology,1,0.0007
+ORP Range,1,0.0007
+Drain System,1,0.0007
+Hosting Type,1,0.0007
+Number Of Gongs,1,0.0007
+Spoke Shape,1,0.0007
+Age Representation,1,0.0007
+View Type,1,0.0007
+Rotation Speed Rating,1,0.0007
+Lead-Free,1,0.0007
+Toy Size,1,0.0007
+Live Status,1,0.0007
+Processing Time,1,0.0007
+Shade Level,1,0.0007
+Toy Bar,1,0.0007
+Bounce Mechanism Type,1,0.0007
+Temperature Suitability,1,0.0007
+Heat Insulation,1,0.0007
+Holding Torque,1,0.0007
+Current Per Phase,1,0.0007
+Temper,1,0.0007
+Minimum Retracted Length,1,0.0007
+Ladder Weight,1,0.0007
+Rung Finish,1,0.0007
+Rebound Speed,1,0.0007
+Table Size,1,0.0007
+Net Height Adjustment,1,0.0007
+Net System,1,0.0007
+Plank Length,1,0.0007
+Plank Width,1,0.0007
+Connectivity Protocol,1,0.0007
+RGB Capability,1,0.0007
+Nutritional Certification,1,0.0007
+Dust Extraction,1,0.0007
+Shape Consistency,1,0.0007
+Rider Position,1,0.0007
+Sensory Function Type,1,0.0007
+Cutting Precision,1,0.0007
+Layer Compatibility,1,0.0007
+Buckwheat Content Percentage,1,0.0007
+Aftercare Included,1,0.0007
+Pole Diameter,1,0.0007
+Translucency,1,0.0007
+Post-Curing Requirement,1,0.0007
+Print Speed Rating,1,0.0007
+Aging System,1,0.0007
+Arm Extension Length,1,0.0007
+Measurement Markings,1,0.0007
+Lid Inclusion,1,0.0007
+Stuffing Type,1,0.0007
+Status,1,0.0007
+Operating Force,1,0.0007
+Jam Resistance,1,0.0007
+Heating Temperature,1,0.0007
+Back Panel Type,1,0.0007
+Intensity Level,1,0.0007
+Private Key Backup Method,1,0.0007
+Shaving System,1,0.0007
+Head Flexibility,1,0.0007
+Fruit Purity,1,0.0007
+Toe Reinforcement,1,0.0007
+Cuff Height,1,0.0007
+Size Of Pieces,1,0.0007
+Fruit Variety Count,1,0.0007
+Joint Position,1,0.0007
+Boot Style,1,0.0007
+Sweat Resistance,1,0.0007
+Moisture Control,1,0.0007
+Architectural Style,1,0.0007
+Footbed Type,1,0.0007
+Knock Resistance,1,0.0007
+Special Formula,1,0.0007
+Audio Latency,1,0.0007
+Audio Bit Depth,1,0.0007
+Blowing Mechanism Type,1,0.0007
+Locking Feature,1,0.0007
+Visor Length,1,0.0007
+Concentration Strength,1,0.0007
+Compatibility Type,1,0.0007
+Gas Compatibility,1,0.0007
+Tint Type,1,0.0007
+Goalie Mechanism,1,0.0007
+Coin Compatibility,1,0.0007
+Gap Width,1,0.0007
+Sink Type,1,0.0007
+Drain Configuration,1,0.0007
+Agave Content,1,0.0007
+Color Temperature Compatibility,1,0.0007
+CADR (Clean Air Delivery Rate),1,0.0007
+Back Padding,1,0.0007
+Character Theme,1,0.0007
+Symbol Standard,1,0.0007
+Inner Pot Removability,1,0.0007
+Bubble Duration,1,0.0007
+Eligibility Criteria,1,0.0007
+Text Speed Control,1,0.0007
+Payment Compatibility,1,0.0007
+Vitamin D Type,1,0.0007
+Wheel Compatibility,1,0.0007
+Fluorescence,1,0.0007
+Lace Type,1,0.0007
+Rack Material,1,0.0007
+Vehicle Class,1,0.0007
+Flavor Duration,1,0.0007
+Adjustable Pressure,1,0.0007
+Shoulder Strap,1,0.0007
+Pouch Design,1,0.0007
+Cone Type,1,0.0007
+Ice Cream Type,1,0.0007
+Fairing Style,1,0.0007
+Protection Class,1,0.0007
+Trip Current,1,0.0007
+Arrangement Type,1,0.0007
+Vase Or Container Included,1,0.0007
+Bloom Stage,1,0.0007
+Envelope Type,1,0.0007
+Flashable/Programmable,1,0.0007
+Bubble Size,1,0.0007
+Adjustable Head,1,0.0007
+Team,1,0.0007
+Ribbon Length,1,0.0007
+Paint Consistency,1,0.0007
+Chart Compatibility,1,0.0007
+Pet Hair Type Compatibility,1,0.0007
+Mesh Density,1,0.0007
+Motion Sensing,1,0.0007
+Order Management,1,0.0007
+Tine Sharpness,1,0.0007
+Tine Length,1,0.0007
+Color Family,1,0.0007
+Crunchiness Level,1,0.0007
+Corner Shape Compatibility,1,0.0007
+Converter Type,1,0.0007
+Sunlight Readability,1,0.0007
+Surface Treatment,1,0.0007
+Working Time,1,0.0007
+Flap Type,1,0.0007
+Diffusion Layer,1,0.0007
+Jewelry Type,1,0.0007
+Night Vision Compatibility,1,0.0007
+Cord Style,1,0.0007
+Focus Aid Feature,1,0.0007
+Litter Guard,1,0.0007
+Graphic Placement,1,0.0007
+Mist Output,1,0.0007
+User Interface Complexity,1,0.0007
+Intonation Adjustment,1,0.0007
+Seat Cushion Fill,1,0.0007
+Visibility Type,1,0.0007
+Number Of Latches Per Pack,1,0.0007
+Pencil Shape,1,0.0007
+Core Support Type,1,0.0007
+Whole Or Split,1,0.0007
+Accompaniments,1,0.0007
+Water Retention Capacity,1,0.0007
+Drainage Rate,1,0.0007
+Aeration Capacity,1,0.0007
+Particle Type Filtered,1,0.0007
+Compatible Respirator Type,1,0.0007
+Weight (Gsm),1,0.0007
+Aging Level,1,0.0007
+Denomination Support,1,0.0007
+Tool Shape,1,0.0007
+Door Handle Design,1,0.0007
+Lead Configuration,1,0.0007
+Guidance System,1,0.0007
+Number Of Sockets,1,0.0007
+Multi-Location Support,1,0.0007
+Feed Type,1,0.0007
+Lean Content,1,0.0007
+Mirror Mounting Style,1,0.0007
+Structural Reinforcement,1,0.0007
+Mushroom Species,1,0.0007
+Digital To Analog Converter Quality,1,0.0007
+Paper Finish,1,0.0007
+Color Reproduction Accuracy,1,0.0007
+Traction Rating,1,0.0007
+Service Area,1,0.0007
+Score Capacity,1,0.0007
+Team Support,1,0.0007
+Control Signal,1,0.0007
+Origin Of Cocoa,1,0.0007
+Workability,1,0.0007
+Trim Level,1,0.0007
+Comfort Rating,1,0.0007
+Glucosamine Type,1,0.0007
+Fill Level,1,0.0007
+Harvest Date,1,0.0007
+Content Access,1,0.0007
+Discount Eligibility,1,0.0007
+Mesh Count,1,0.0007
+Data Logging,1,0.0007
+Auto Recognition,1,0.0007
+Optical Coating,1,0.0007
+Instructional Content,1,0.0007
+Temperature Display,1,0.0007
+Border Material,1,0.0007
+Foot Pedal Adjustment,1,0.0007
+Dosage Per Day,1,0.0007
+Conductive Type,1,0.0007
+Release Ease,1,0.0007
+Mold Shape,1,0.0007
+Auto Mode,1,0.0007
+Audio Input,1,0.0007
+Effervescence,1,0.0007
+Insect Protection,1,0.0007
+Jaw Shape,1,0.0007
+Lubrication Duration,1,0.0007
+Screen Protection,1,0.0007
+Handlebar Diameter Compatibility,1,0.0007
+Recoil System,1,0.0007
+Active Component,1,0.0007
+Wheel Size Compatibility,1,0.0007
+Hub Diameter,1,0.0007
+Launch Height,1,0.0007
+Rectifier Type,1,0.0007
+Blade Finish,1,0.0007
+Tooth Design,1,0.0007
+Sold As,1,0.0007
+Control Location,1,0.0007
+Additives Or Treatments,1,0.0007
+Hood Style,1,0.0007
+Auto Shut-Off,1,0.0007
+Force Rating,1,0.0007
+Elongation At Break,1,0.0007
+Coffee Intensity,1,0.0007
+Rod Capacity,1,0.0007
+Camshaft Type,1,0.0007
+Processing Type,1,0.0007
+Grain Purity,1,0.0007
+Grain Color,1,0.0007
+Starch Content,1,0.0007
+Origin Of Components,1,0.0007
+Visual Feedback,1,0.0007
+Stem Presence,1,0.0007
+Size (Length x Width),1,0.0007
+Data Export Options,1,0.0007
+Logging Capacity,1,0.0007
+Delivery Fee,1,0.0007
+Inclusions,1,0.0007
+Gender Specificity,1,0.0007
+Scales Removed,1,0.0007
+Gutted Or Ungutted,1,0.0007
+Internal Component Access,1,0.0007
+Glow Plug Type,1,0.0007
+Insertion Length,1,0.0007
+Coil Material,1,0.0007
+Channel Separation,1,0.0007
+Maximum Book Size,1,0.0007
+Page Turning Aid,1,0.0007
+Strip Width,1,0.0007
+Gasket Style,1,0.0007
+Guide Type,1,0.0007
+Spool Material,1,0.0007
+Line Weight Compatibility,1,0.0007
+Weight (Total),1,0.0007
+Size Compatibility,1,0.0007
+Radio Cutout Size,1,0.0007
+Drawer Glide Type,1,0.0007
+Number Of Ovens,1,0.0007
+Champagne Type,1,0.0007
+Number Of Swing Hooks,1,0.0007
+Vent Compatibility,1,0.0007
+Episode Count,1,0.0007
+Response Mode,1,0.0007
+Swivel Joint,1,0.0007
+Motor Compatibility,1,0.0007
+Insertable Length,1,0.0007
+Anal Safety Feature,1,0.0007
+Weight Plate Compatibility,1,0.0007
+Weight Increment System,1,0.0007
+Ball Finish,1,0.0007
+Weight (Per Knife),1,0.0007
+Video Recording Capability,1,0.0007
+Belt Length,1,0.0007
+Flame Effect Type,1,0.0007
+Pole Diameter Range,1,0.0007
+Speaker Quality,1,0.0007
+Microphone Sensitivity,1,0.0007
+Natural Language Understanding,1,0.0007
+Interaction Mode,1,0.0007
+Sound Generation Method,1,0.0007
+Programmability,1,0.0007
+Seed Characteristic,1,0.0007
+Mirror Thickness,1,0.0007
+Freshwater/Saltwater Use,1,0.0007
+Fair Trade Certified,1,0.0007
+Grain Form,1,0.0007
+Level Of Play,1,0.0007
+Backhand Material,1,0.0007
+Palm Material,1,0.0007
+Salmon Species,1,0.0007
+Gas Inlet Connection,1,0.0007
+Pressure Gauge Type,1,0.0007
+Outlet Pressure Range,1,0.0007
+Session Type,1,0.0007
+Access Port,1,0.0007
+Dupatta Included,1,0.0007
+Peak Current (Amps),1,0.0007
+Spermicide,1,0.0007
+Media Compatibility,1,0.0007
+Manual Type,1,0.0007
+Silhouette,1,0.0007
+Microphone Element Type,1,0.0007
+Movie Format,1,0.0007
+Number Of Movies,1,0.0007
+Playback Compatibility,1,0.0007
+Bow Tie Style,1,0.0007
+Cross Section,1,0.0007
+Active Duration,1,0.0007
+Cord Storage,1,0.0007
+Water Reservoir Type,1,0.0007
+Egg Rack Included,1,0.0007
+Airflow Efficiency,1,0.0007
+Part Used,1,0.0007
+Cube Weight,1,0.0007
+Audio Input Jack,1,0.0007
+Retractable Handle Height,1,0.0007
+Transfer Method,1,0.0007
+Rinse-Out Time,1,0.0007
+Visible Light Transmittance,1,0.0007
+Laptop Sleeve,1,0.0007
+Opening Hours,1,0.0007
+Rim Material,1,0.0007
+Burger Type,1,0.0007
+Center Cap Type,1,0.0007
+Axle Compatibility,1,0.0007
+Number Of Leaves,1,0.0007
+Transaction Speed,1,0.0007
+Freshness Period,1,0.0007
+Rinse Aid Included,1,0.0007
+Noise Dampening Level,1,0.0007
+Fiber Per Serving,1,0.0007
+Roaming Support,1,0.0007
+Sing-Along Feature,1,0.0007
+Freezer Bowl Required,1,0.0007
+Duration Of Effectiveness,1,0.0007
+Sound Attenuation Rating,1,0.0007
+Release Mechanism,1,0.0007
+Insert Included,1,0.0007
+Mane Style,1,0.0007
+Eye Design,1,0.0007
+Head Mechanism,1,0.0007
+Faucet Type,1,0.0007
+Base,1,0.0007
+Safety For Pregnant Or Nursing,1,0.0007
+Topic,1,0.0007
+Instructor,1,0.0007
+Edge Cleaning,1,0.0007
+Moisture Absorption,1,0.0007
+Safety Seal,1,0.0007
+Base Spirit,1,0.0007
+Video Transmission,1,0.0007
+Valve Included,1,0.0007
+Hold Shape,1,0.0007
+Edge Depth,1,0.0007
+Finger Configuration,1,0.0007
+Motion Isolation,1,0.0007
+Analog To Digital Resolution,1,0.0007
+Gesture Recognition,1,0.0007
+Tilt Recognition,1,0.0007
+Fan Control Capacity,1,0.0007
+Page Style,1,0.0007
+Sway Bar Diameter,1,0.0007
+Mattress Type,1,0.0007
+Wax Compatibility,1,0.0007
+Pencil Length,1,0.0007
+Sharpening Compatibility,1,0.0007
+Fit Depth,1,0.0007
+Doll Height,1,0.0007
+Hob Surface Material,1,0.0007
+Air Extraction Rate,1,0.0007
+Puck Type,1,0.0007
+Fan Compatibility,1,0.0007
+Shine Intensity,1,0.0007
+Humectant Level,1,0.0007
+Dual SIM Support,1,0.0007
+Layering Capability,1,0.0007
+Application Ease,1,0.0007
+Finish Match Accuracy,1,0.0007
+Project Type,1,0.0007
+Number Of Patterns,1,0.0007
+Suction Mechanism,1,0.0007
+Adjustable Footbar,1,0.0007
+Rolling Carriage Smoothness,1,0.0007
+Number Of Springs,1,0.0007
+Shoulder Rests Design,1,0.0007
+Cloth Type,1,0.0007
+Leak-Proof Seal Type,1,0.0007
+Port Configuration,1,0.0007
+Ventilation Clearance,1,0.0007
+Control,1,0.0007
+Cup Capacity,1,0.0007
+Game Style,1,0.0007
+Wave Pattern,1,0.0007
+Target Material,1,0.0007
+Cut Resistance,1,0.0007
+Compatible Diaper Type,1,0.0007
+Sun Protection Features,1,0.0007
+Background Color,1,0.0007
+Lighting Condition,1,0.0007
+Ratchet Type,1,0.0007
+Directional Switch,1,0.0007
+Filter Included,1,0.0007
+Durability Of Repair,1,0.0007
+Precision Tools Included,1,0.0007
+Optical Clarity After Repair,1,0.0007
+Pan/Tilt Range,1,0.0007
+Finish Quality,1,0.0007
+Number Of Stickers,1,0.0007
+Control Function,1,0.0007
+Interior Compartment Layout,1,0.0007
+Holder Orientation,1,0.0007
+Ash Content,1,0.0007
+Scuff Resistance,1,0.0007
+Toe Box,1,0.0007
+Bait Type,1,0.0007
+Oak Influence,1,0.0007
+Steering,1,0.0007
+Reservoir Cap Type,1,0.0007
+Cat Capacity,1,0.0007
+Flush Mechanism,1,0.0007
+Color Profile,1,0.0007
+Balance Difficulty Level,1,0.0007
+Skill Type,1,0.0007
+Text Type,1,0.0007
+Paper Quality,1,0.0007
+Tube Weight,1,0.0007
+Number Of Extension Rods,1,0.0007
+Core,1,0.0007
+Ventilation Zones,1,0.0007
+Interrupting Capacity,1,0.0007
+Included Recipes,1,0.0007
+Yoga Style,1,0.0007
+Practice Frequency,1,0.0007
+Moisture Barrier Level,1,0.0007
+Setup Mechanism,1,0.0007
+Club Flex,1,0.0007
+Region Specific,1,0.0007
+Message Pre-Printed,1,0.0007
+Cleaning Access,1,0.0007
+Quantity Of Needles,1,0.0007
+Tool Quality,1,0.0007
+Bonding Material,1,0.0007
+Button Response,1,0.0007
+Ventilation Level,1,0.0007
+Odor Release Mechanism,1,0.0007
+Target Zone Markings,1,0.0007
+Adjustable Fit,1,0.0007
+Vibration Alert,1,0.0007
+Slope Function,1,0.0007
+Auto Course Recognition,1,0.0007
+Shot Tracking,1,0.0007
+Cable Compatibility,1,0.0007
+Number Of Fingers Supported,1,0.0007
+Storage Case Included,1,0.0007
+Mould Type,1,0.0007
+Cavity Count,1,0.0007
+Cavity Dimensions,1,0.0007
+Mirror Count,1,0.0007
+Freshness Guarantee,1,0.0007
+Additive Content,1,0.0007
+String Adjustment Type,1,0.0007
+Tailgut Compatibility,1,0.0007
+Chart Type,1,0.0007
+End Finish,1,0.0007
+Noise Suppression Type,1,0.0007
+Chakra Association,1,0.0007
+Treatment Speed,1,0.0007
+Projection,1,0.0007
+Interaction Mechanism,1,0.0007
+Card Capacity,1,0.0007
+Relay Type,1,0.0007
+Waste Tank Type,1,0.0007
+Valve Operation,1,0.0007
+RGB Type,1,0.0007
+Volume Level,1,0.0007
+Vial Format,1,0.0007
+Adhesion Method,1,0.0007
+Filling Texture,1,0.0007
+Grip Surface,1,0.0007
+UV Protection Type,1,0.0007
+Ventilation Pattern,1,0.0007
+Size (Dimensions),1,0.0007
+Call Quality Features,1,0.0007
+Audio Driver Type,1,0.0007
+Security Lock,1,0.0007
+Hydraulic Fluid Type,1,0.0007
+Shift Pattern,1,0.0007
+Adhesion,1,0.0007
+Color Availability,1,0.0007
+Paint Required,1,0.0007
+Interior Detail,1,0.0007
+Legal Purpose,1,0.0007
+Active Length,1,0.0007
+Target Dog Size,1,0.0007
+Deterrent Type,1,0.0007
+Jingle Type,1,0.0007
+Drum Head Material,1,0.0007
+Drumhead Presence,1,0.0007
+Toe Configuration,1,0.0007
+Sugar Content (Brix),1,0.0007
+Closure Integrity,1,0.0007
+Footprint Size,1,0.0007
+Rust Removal Mechanism,1,0.0007
+Hidden Compartment,1,0.0007
+Solution Included,1,0.0007
+Fineness,1,0.0007
+Heat Emission,1,0.0007
+Diffuser Included,1,0.0007
+Aromatherapy Method,1,0.0007
+Chamber Type,1,0.0007
+Dosage Accuracy,1,0.0007
+Sensory Type,1,0.0007
+Taper Design,1,0.0007
+Panel Type,1,0.0007
+Color Gamut,1,0.0007
+Flex,1,0.0007
+Fin Material,1,0.0007
+UVC Wavelength,1,0.0007
+Luminescence,1,0.0007
+Declination Adjustment,1,0.0007
+Retractable Feature,1,0.0007
+Flute Count,1,0.0007
+Propulsion Type,1,0.0007
+Direction Of Thrust,1,0.0007
+Puncture-Resistant,1,0.0007
+Antifungal Spectrum,1,0.0007
+Patch Size,1,0.0007
+Phantom Power Requirement,1,0.0007
+Digital To Analog Conversion Type,1,0.0007
+Heat Reflectivity,1,0.0007
+Interactive Function,1,0.0007
+Entrance Hole Diameter,1,0.0007
+Belt Width,1,0.0007
+Bottle Capacity,1,0.0007
+Chemical Form,1,0.0007
+Light Distribution,1,0.0007
+Size Type,1,0.0007
+Motor Size,1,0.0007
+Tilt Function,1,0.0007
+Ball Capacity,1,0.0007
+Disinfection Type,1,0.0007
+Case Included,1,0.0007
+Top Layer Fabric,1,0.0007
+Weather Suitability,1,0.0007
+Active Drawing Area,1,0.0007
+Nozzle Length,1,0.0007
+Photo Loading Type,1,0.0007
+Scoop Included,1,0.0007
+Tangle Resistance,1,0.0007
+Net Mesh Density,1,0.0007
+Paintable,1,0.0007
+Shrinkage Level,1,0.0007
+Water Clarity Impact,1,0.0007
+Mounting Orientation,1,0.0007
+Serving Style,1,0.0007
+Prawn Size,1,0.0007
+Playing Style,1,0.0007
+Payload Capacity,1,0.0007
+Control Precision,1,0.0007
+Bow Type Compatibility,1,0.0007
+Floor Material,1,0.0007
+Interior Wall Finish,1,0.0007
+Primary Material,1,0.0007
+Reeds Quantity,1,0.0007
+Head Profile,1,0.0007
+Spindle Size,1,0.0007
+Maximum Air Pressure,1,0.0007
+Air Consumption,1,0.0007
+Hairline Type,1,0.0007
+Finger Compatibility,1,0.0007
+Gasket Material,1,0.0007
+Rebounder Mat Material,1,0.0007
+Leg Attachment Type,1,0.0007
+Number Of Balls Supported,1,0.0007
+Yarn Weight,1,0.0007
+Connector Type Input,1,0.0007
+Connector Type Output,1,0.0007
+Shaft Diameter (Output),1,0.0007
+Refill Size,1,0.0007
+Core Inclusion,1,0.0007
+Keyed Or Combination,1,0.0007
+Bolt Type,1,0.0007
+Sillage,1,0.0007
+Lid Style,1,0.0007
+Cutlery Basket Included,1,0.0007
+Number Of Paddles Included,1,0.0007
+Paddle Weight,1,0.0007
+Scratch Severity Level,1,0.0007
+Dye-Free,1,0.0007
+Yardage Required,1,0.0007
+Diffusion Layer Count,1,0.0007
+Number Of Vials,1,0.0007
+Magnetic Attachment,1,0.0007
+Vial Orientation,1,0.0007
+Emulation Type,1,0.0007
+Clamp Opening Mechanism,1,0.0007
+Marking Type,1,0.0007
+Emotion Recognition,1,0.0007
+Facial Display Capability,1,0.0007
+Cone Size,1,0.0007
+Signal Frequency,1,0.0007
+Gain Control,1,0.0007
+Operating Range,1,0.0007
+Measurement Scale Type,1,0.0007
+Audio Type,1,0.0007
+Seed Form,1,0.0007
+Exercise Mode,1,0.0007
+Water Level Indicator,1,0.0007
+Heat Time,1,0.0007
+Ingredients Type,1,0.0007
+Board Weight,1,0.0007
+Board Length,1,0.0007
+Board Material,1,0.0007
+Paddle Adjustability,1,0.0007
+Board Rigidity,1,0.0007
+Leash Attachment,1,0.0007
+Targeting Mode,1,0.0007
+Meat Quality Grade,1,0.0007
+Aesthetic Finish,1,0.0007
+Moxa Type Compatibility,1,0.0007
+Oil-Free,1,0.0007
+Playback Format,1,0.0007
+Extinguishing Agent,1,0.0007
+Fire Class Compatibility,1,0.0007
+Visibility Color,1,0.0007
+Component Coverage,1,0.0007
+Retract Mechanism,1,0.0007
+Alarm And Reminder Features,1,0.0007
+Auto-On And Test Detection,1,0.0007
+Mobility Drive Type,1,0.0007
+Fairy Figure Included,1,0.0007
+Filtration Direction,1,0.0007
+Software Integration,1,0.0007
+Spice Infusion,1,0.0007
+Mouthpiece Shape,1,0.0007
+Retention Mechanism,1,0.0007
+Bilateral Support,1,0.0007
+Immobilization Level,1,0.0007
+Color Changing Capability,1,0.0007
+Core Charge Included,1,0.0007
+Milk Type Compatibility,1,0.0007
+Noise Figure,1,0.0007
+Trimmable,1,0.0007
+Groove Pattern,1,0.0007
+Optical Fiber Mode,1,0.0007
+Handmade,1,0.0007
+Temperature Capability,1,0.0007
+Malt Content,1,0.0007
+Vinegar Content,1,0.0007
+Surface Preparation Required,1,0.0007
+Buildability,1,0.0007
+Ceramic Content Type,1,0.0007
+Trans Fat Free,1,0.0007
+Floating Mechanism,1,0.0007
+Air-Fuel Ratio Control,1,0.0007
+Hygiene Protection,1,0.0007
+Transport Mode,1,0.0007
+Powdered Or Powder-Free,1,0.0007
+Color Restored To,1,0.0007
+Drain Compatibility,1,0.0007
+Garment Type,1,0.0007
+Video Input Types,1,0.0007
+Maximum Video Resolution,1,0.0007
+Beeswax Content,1,0.0007
+Raw Status,1,0.0007
+Clapper Type,1,0.0007
+Juice Clarity,1,0.0007
+Skill Assessed,1,0.0007
+Backrest Pad Included,1,0.0007
+Specialization,1,0.0007
+Scanning Speed,1,0.0007
+Reading Accuracy,1,0.0007
+Auto-Page Detection,1,0.0007
+Hormone-Free,1,0.0007
+Compactness,1,0.0007
+Electrical Life,1,0.0007
+Floatability,1,0.0007
+Tuning,1,0.0007
+Resonance Quality,1,0.0007
+Guide System,1,0.0007
+Camera Interface,1,0.0007
+Liner Coverage,1,0.0007
+Bed Size Compatibility,1,0.0007
+Varietal Type,1,0.0007
+Softness Level,1,0.0007
+Energy Absorption Rating (Joule Rating),1,0.0007
+Barrier Properties,1,0.0007
+Seal Integrity,1,0.0007
+Sleep Benefit Type,1,0.0007
+Actuator Style,1,0.0007
+Pixel Pitch,1,0.0007
+Treat Capacity,1,0.0007
+Treat Dispensing Mechanism,1,0.0007
+Treat Size Compatibility,1,0.0007
+Device Coverage Limit,1,0.0007
+Brow Effect,1,0.0007
+Water-Based vs Oil-Based,1,0.0007
+Real-Time Sync,1,0.0007
+Lever Length,1,0.0007
+Load Adjustment Mechanism,1,0.0007
+Blouse Included,1,0.0007
+Hoop Material,1,0.0007
+Sweatband Width,1,0.0007
+Card Finish,1,0.0007
+Data Type,1,0.0007
+Coverage Period,1,0.0007
+Infusion Method,1,0.0007
+Edibility,1,0.0007
+Text Size,1,0.0007
+Red Letter,1,0.0007
+Rod Diameter,1,0.0007
+Ice Texture Output,1,0.0007
+Temperature Control Precision,1,0.0007
+Truck Width,1,0.0007
+User Experience Level,1,0.0007
+Resistance Mechanism Material,1,0.0007
+Lamination Type,1,0.0007
+Pouch Type,1,0.0007
+Seal Edge,1,0.0007
+Anti-Static Coating,1,0.0007
+Filtration Area,1,0.0007
+Hood Height,1,0.0007
+Usage Location,1,0.0007
+Calibration Required,1,0.0007
+Heel Drop,1,0.0007
+Plate Design,1,0.0007
+Tension Type,1,0.0007
+Layer Adhesion,1,0.0007
+Width Range,1,0.0007
+Lever Tip Design,1,0.0007
+Thermal Regulation,1,0.0007
+Weeding Effectiveness,1,0.0007
+Tuning Accuracy,1,0.0007
+Curl Type,1,0.0007
+Balance Method,1,0.0007
+Overcharge Protection,1,0.0007
+Inlet Filter Presence,1,0.0007
+Prime Type,1,0.0007
+Maximum Water Temperature,1,0.0007
+Viscosity Compatibility,1,0.0007
+Run-Dry Capability,1,0.0007
+Lens Category,1,0.0007
+Filter Shape,1,0.0007
+Filter Reusability,1,0.0007
+Throttle Body Compatibility,1,0.0007
+Reflective Pattern,1,0.0007
+Usage Time,1,0.0007
+Target Shape,1,0.0007
+Target Size,1,0.0007
+Cartridge Included,1,0.0007
+Speed Unit,1,0.0007
+Corrosion Removal Strength,1,0.0007
+Natural vs Artificial Flavor,1,0.0007
+Fruit Content,1,0.0007
+Bake Time,1,0.0007
+Fat Type,1,0.0007
+Control Lever Style,1,0.0007
+Radius Range,1,0.0007
+Number Of Templates,1,0.0007
+Extension Technology,1,0.0007
+Safety Classification,1,0.0007
+Neck Support Design,1,0.0007
+Muesli Composition,1,0.0007
+Lens Material Support,1,0.0007
+Lid Color,1,0.0007
+Interior Dimensions,1,0.0007
+Startup Time,1,0.0007
+Driver Type,1,0.0007
+Wing Profile,1,0.0007
+Application Feel,1,0.0007
+Rack Height (U),1,0.0007
+Real-Time Capabilities,1,0.0007
+Release Era,1,0.0007
+Region Code Support,1,0.0007
+Probe Connection Type,1,0.0007
+Airflow Type,1,0.0007
+Temperature Uniformity,1,0.0007
+Sound Clarity,1,0.0007
+Number Of Tuning Forks,1,0.0007
+Probe Length,1,0.0007
+Size And Form Factor,1,0.0007
+Coconut Age,1,0.0007
+Dimensions (Depth),1,0.0007
+Sensor Placement,1,0.0007
+Access Port Coverage,1,0.0007
+Slider Style,1,0.0007
+Connector Type B,1,0.0007
+Sealant Included,1,0.0007
+Audio Processing Features,1,0.0007
+Radio Type,1,0.0007
+Grommet Material,1,0.0007
+Cabinet Style,1,0.0007
+Claw Strength Setting,1,0.0007
+Prize Release Mechanism,1,0.0007
+Nock Type,1,0.0007
+Text,1,0.0007
+Smoothness Of Inner Surface,1,0.0007
+Jingle Count,1,0.0007
+Water Permeability,1,0.0007
+Duty Cycle Range,1,0.0007
+Connector Seal,1,0.0007
+Static Resistance,1,0.0007
+Arbor Size,1,0.0007
+Print Style,1,0.0007
+Load Direction,1,0.0007
+Conforming Ability,1,0.0007
+Stem Flexibility,1,0.0007
+Interior Lining Material,1,0.0007
+Paper Weight Support,1,0.0007
+Foil Width Capacity,1,0.0007
+Foiling Method,1,0.0007
+Foil Type Compatibility,1,0.0007
+Steam Settings,1,0.0007
+Accessibility Feature,1,0.0007
+Isolation Technology,1,0.0007
+Horn Type,1,0.0007
+Anvil Stand Included,1,0.0007
+Mesh Or Grate Style,1,0.0007
+Time Labeling,1,0.0007
+Straps,1,0.0007
+Sterilization Status,1,0.0007
+Locking Point Type,1,0.0007
+Flash Modes,1,0.0007
+Filter Customization,1,0.0007
+Folder Management,1,0.0007
+Color Chart Type,1,0.0007
+Disc Thickness,1,0.0007
+Knob Size,1,0.0007
+Print Color,1,0.0007
+Light Response,1,0.0007
+Insert Type,1,0.0007
+Frame Capacity,1,0.0007
+Film Format Support,1,0.0007
+Set Point,1,0.0007
+Perch Availability,1,0.0007
+Electrical Contact,1,0.0007
+Memory Card Slot,1,0.0007
+Navigation Support,1,0.0007
+Current Measurement,1,0.0007
+Supported Standards,1,0.0007
+Drip Type,1,0.0007
+Taper Type,1,0.0007
+Detent Type,1,0.0007
+Rotary Or Linear,1,0.0007
+Number Of Turns,1,0.0007
+Stackability Type,1,0.0007
+Zero Setting,1,0.0007
+Door Window,1,0.0007
+Disc Type,1,0.0007
+Mantra Type,1,0.0007
+Hearing Protection Type,1,0.0007
+Communication Type,1,0.0007
+Harness Clip,1,0.0007
+Testing Method,1,0.0007
+Fill Capacity,1,0.0007
+Well Shape,1,0.0007
+Number Of Bells,1,0.0007
+Warmth Level,1,0.0007
+Number Of Segments,1,0.0007
+Spin Indicator Design,1,0.0007
+Spin Smoothness,1,0.0007
+Melting Point,1,0.0007
+Number Of Controls,1,0.0007
+Thickness Capacity,1,0.0007
+Dose Divider,1,0.0007
+Stability Level,1,0.0007
+Write Method,1,0.0007
+Front Design,1,0.0007
+Text Orientation,1,0.0007
+Taper Angle,1,0.0007
+Compatibility With Air Suspension System,1,0.0007
+Surface Type Suitability,1,0.0007
+Transmission Technology,1,0.0007
+Signal Compression,1,0.0007
+Cap Diameter,1,0.0007
+Motion Features,1,0.0007
+Snow Effect,1,0.0007
+App Control,1,0.0007
+Charging Case Battery,1,0.0007
+Offline Translation,1,0.0007
+Dual Earbud Sync,1,0.0007
+Vent Type,1,0.0007
+Speaker Material,1,0.0007
+Moist/Dry Heat Option,1,0.0007
+Dispensing Method,1,0.0007
+Applicable Product Shape,1,0.0007
+Tension Rating,1,0.0007
+Signal Strength Indicator,1,0.0007
+Multifunctional,1,0.0007
+Number Of Launchers,1,0.0007
+Maximum Power Voltage (Vmp),1,0.0007
+Maximum Power Current (Imp),1,0.0007
+Junction Box Rating,1,0.0007
+Charm Type,1,0.0007
+Flash Type,1,0.0007
+Film Type,1,0.0007
+Camera Format,1,0.0007
+Bracket Shape,1,0.0007
+Tanning Effect,1,0.0007
+Electrode Type,1,0.0007
+Cleaning Requirement,1,0.0007
+Layer Capacity,1,0.0007
+Working End Design,1,0.0007
+Cap Type Compatibility,1,0.0007
+Pour Control Type,1,0.0007
+Frequency Support,1,0.0007
+Odour Elimination Mechanism,1,0.0007
+Ergonomic Shape,1,0.0007
+Hinge Design,1,0.0007
+Page Format,1,0.0007
+Soaking Requirement,1,0.0007
+Active Ingredients Concentration,1,0.0007
+Number Of Jaws,1,0.0007
+Development Time,1,0.0007
+Film Compatibility,1,0.0007
+Number Of Sheets Or Rolls Processed,1,0.0007
+Darkroom Requirements,1,0.0007
+Reusability Of Chemicals,1,0.0007
+Anti-Microbial,1,0.0007
+Blower System Power,1,0.0007
+Paten Diameter,1,0.0007
+Corner Angle,1,0.0007
+Rotating Direction,1,0.0007
+Spring Mechanism,1,0.0007
+Cutting Action,1,0.0007
+Purity Certification,1,0.0007
+Taste Quality,1,0.0007
+Navigation Type,1,0.0007
+Heated Air,1,0.0007
+Polarization Level,1,0.0007
+Scan Speed,1,0.0007
+Supported Document Sizes,1,0.0007
+Releasability,1,0.0007
+Resort Type,1,0.0007
+Bore Type,1,0.0007
+Humidification Support,1,0.0007
+Artistic Features,1,0.0007
+Cloud Integration,1,0.0007
+3D Modeling Support,1,0.0007
+Real-Time Collaboration,1,0.0007
+Learning Curve,1,0.0007
+Customization And Automation,1,0.0007
+2D Drafting Tools,1,0.0007
+Rendering Quality,1,0.0007
+Pre-Printed Format,1,0.0007
+Line Style,1,0.0007
+Compatibility With Cleaning Solutions,1,0.0007
+Crust Texture,1,0.0007
+Skin Contact Surface,1,0.0007
+Shoulder Girth,1,0.0007
+Foot Box Size,1,0.0007
+Cluster Size,1,0.0007
+Number Of Sessions,1,0.0007
+Dust Level,1,0.0007
+Centration,1,0.0007
+Steering Wheel Interface Type,1,0.0007
+Surprise Factor,1,0.0007
+Quantitative/Qualitative,1,0.0007
+Aircraft Models Included,1,0.0007
+Weather System,1,0.0007
+Cockpit Detail Level,1,0.0007
+Visual Fidelity,1,0.0007
+World Environment Scale,1,0.0007
+Navigation Aids,1,0.0007
+Sound Design Quality,1,0.0007
+Character Count,1,0.0007
+Fighting Style,1,0.0007
+Special Moves,1,0.0007
+Online Play,1,0.0007
+Logo Customization,1,0.0007
+Cooking System,1,0.0007
+Waterproofing Effect,1,0.0007
+CO Measurement Range,1,0.0007
+Structural Function,1,0.0007
+Integration Type,1,0.0007
+Sparking Tendency,1,0.0007
+Wheeled,1,0.0007
+Moisture Retention,1,0.0007
+Camouflage Pattern,1,0.0007
+Drum Type,1,0.0007
+Volume Per Dose,1,0.0007
+Preservation Temperature,1,0.0007
+Compatible Bulb Type,1,0.0007
+Backup Frequency,1,0.0007
+Cake Type,1,0.0007
+Fan Blade Size,1,0.0007
+Footprint,1,0.0007
+Spike Type,1,0.0007
+Keycap Compatibility,1,0.0007
+Division Ratio,1,0.0007
+Readability Distance,1,0.0007
+Crystal Clarity,1,0.0007
+Sidewall Style,1,0.0007
+Number Of Spikes,1,0.0007
+Mature Size,1,0.0007
+Root System,1,0.0007
+Odor Control Technology,1,0.0007
+Spill-Resistant Design,1,0.0007
+Accessibility Features,1,0.0007
+Barrel Color,1,0.0007
+Grommet Type,1,0.0007
+Blend Type,1,0.0007
+Slide Navigation,1,0.0007
+Laser Pointer,1,0.0007
+Swivel Cord,1,0.0007
+Mobility Type,1,0.0007
+Funnel Size,1,0.0007
+Spout Reach,1,0.0007
+Spout Diameter,1,0.0007
+Data Accuracy,1,0.0007
+Results Visible In,1,0.0007
+Target Wart Type,1,0.0007
+Diffuser Function,1,0.0007
+Food Pusher,1,0.0007
+Dress Style,1,0.0007
+Mounting Interface,1,0.0007
+Songbook Features,1,0.0007
+Energy Density,1,0.0007
+Bearing Count,1,0.0007
+Needle Count,1,0.0007
+Built-In Design Library,1,0.0007
+Embroidery Area,1,0.0007
+Frame Or Arm Style,1,0.0007
+Germination Time,1,0.0007
+Adhesion Quality,1,0.0007
+Cube Size,1,0.0007
+Toxicity Class,1,0.0007
+Mounting Height,1,0.0007
+Heat Pipe Count,1,0.0007
+Shoe Width Type,1,0.0007
+Concentration Range,1,0.0007
+Photostability,1,0.0007
+Center Hub Size,1,0.0007
+Contact Finish Thickness,1,0.0007
+Berry Type,1,0.0007
+Rough-In Size,1,0.0007
+Scissor Type,1,0.0007
+Sheer To Opaque,1,0.0007
+Sparkle Effect,1,0.0007
+Play Style,1,0.0007
+Snap Type,1,0.0007
+Collar Height,1,0.0007
+Cleaning Surface Width,1,0.0007
+Coverage Intensity,1,0.0007
+Kneading Paddle Design,1,0.0007
+Supported Device Count,1,0.0007
+Pan Type,1,0.0007
+Reclaimable,1,0.0007
+Adjustable Feature,1,0.0007
+Cup Warmer,1,0.0007
+Priming Type,1,0.0007
+Canvas Count,1,0.0007
+Canvas Size Compatibility,1,0.0007
+Easel Adjustability,1,0.0007
+Response Input Type,1,0.0007
+Ink Flow Control,1,0.0007
+Pant Style,1,0.0007
+Aroma Type,1,0.0007
+Shell Thickness,1,0.0007
+Seed Size,1,0.0007
+Coral Safety,1,0.0007
+Base Size,1,0.0007
+Log Capacity,1,0.0007
+Umami Level,1,0.0007
+Number Of Molds,1,0.0007
+Slot Width,1,0.0007
+Panning Control,1,0.0007
+Pre-Infusion,1,0.0007
+Root Condition,1,0.0007
+Leaf Presence,1,0.0007
+Fins,1,0.0007
+Moisture Indicator,1,0.0007
+Focus Assist,1,0.0007
+Safety,1,0.0007
+Wafer Texture,1,0.0007
+Core Filling,1,0.0007
+Radiolucent,1,0.0007
+Bonding Type,1,0.0007
+Layering Technique,1,0.0007
+Reload Mechanism,1,0.0007
+Anti-Drip Spout,1,0.0007
+Button Controls,1,0.0007
+Muffler Design,1,0.0007
+Performance Gain,1,0.0007
+Visibility Under UV Light,1,0.0007
+Closing Force,1,0.0007
+Deck Surface,1,0.0007
+Sink Configuration,1,0.0007
+Sink Shape,1,0.0007
+Gynecologist Tested,1,0.0007
+Hood Insulation,1,0.0007
+Waterproof Depth Rating,1,0.0007
+Rope Length,1,0.0007
+Rope Diameter Compatibility,1,0.0007
+Holographic Finish,1,0.0007
+Menthol Level,1,0.0007
+Eye Safety,1,0.0007
+Algorithm,1,0.0007
+Altitude Compensation,1,0.0007
+Resealable,1,0.0007
+Organization Method,1,0.0007
+Sajadah Integration Type,1,0.0007
+Slide Material,1,0.0007
+Rewritability,1,0.0007
+Oven Type,1,0.0007
+Back Panel,1,0.0007
+Meat Color,1,0.0007
+Programming Protocol,1,0.0007
+Feeding Mechanism,1,0.0007
+Windshield Included,1,0.0007
+Firing Temperature Range,1,0.0007
+Application Technique,1,0.0007
+Damping Properties,1,0.0007
+Lid Compatibility,1,0.0007
+Life Expectancy,1,0.0007
+Hologram Size,1,0.0007
+Inscription Language,1,0.0007
+NVMe Support,1,0.0007
+Drive Installation Type,1,0.0007
+External Power Requirement,1,0.0007
+Thermal Shock Resistance,1,0.0007
+Goal Depth,1,0.0007
+Mask Type,1,0.0007
+Chamber Volume,1,0.0007
+Jaw Adjustment,1,0.0007
+Rebound Intensity,1,0.0007
+Phase Compatibility,1,0.0007
+Audio Output Quality,1,0.0007
+Accent Adaptability,1,0.0007
+Growth Rate,1,0.0007
+Plant Age,1,0.0007
+Harvest Time,1,0.0007
+Grinding Mechanism,1,0.0007
+Number Of Drive Links,1,0.0007
+Gauge (Drive Link Thickness),1,0.0007
+Chain Pitch,1,0.0007
+Stool Type,1,0.0007
+Kick Point,1,0.0007
+Focal Length Multiplier,1,0.0007
+Filter Thread,1,0.0007
+Strap Width,1,0.0007
+Underwire,1,0.0007
+Delivery Method,1,0.0007
+Spray Distance,1,0.0007
+Switching Speed,1,0.0007
+Expiry Policy,1,0.0007
+Wash-Off vs. Leave-On,1,0.0007
+Surface Porosity,1,0.0007
+Beam Splitting Method,1,0.0007
+Graphics Card Type,1,0.0007
+Graphics Memory,1,0.0007
+Line Width Capability,1,0.0007
+Shut-Off Type,1,0.0007
+Heat Source Type,1,0.0007
+Stick Type,1,0.0007
+Base Contour,1,0.0007
+Acid-Free,1,0.0007
+Traction Technology,1,0.0007
+Sharpener Capacity,1,0.0007
+Glove Style,1,0.0007
+Waist Support,1,0.0007
+Size (French Gauge),1,0.0007
+Lumen Count,1,0.0007
+Dexterity,1,0.0007
+Sling Size,1,0.0007
+Catching Aid,1,0.0007
+Passive Vs Active,1,0.0007
+Bendable,1,0.0007
+Lifting Height,1,0.0007
+Platform Size,1,0.0007
+End Configuration,1,0.0007
+Speech Recognition Quality,1,0.0007
+Brush Compatibility,1,0.0007
+Visual Format,1,0.0007
+Face Mask Style,1,0.0007
+Jaw Protection,1,0.0007
+Frame Coating,1,0.0007
+Lens Mount Type,1,0.0007
+Removable Insole,1,0.0007
+Input Signal Type,1,0.0007
+Accessory Storage,1,0.0007
+Scent Customization,1,0.0007
+Heel Height Compatibility,1,0.0007
+Pet Weight Capacity,1,0.0007
+Brim Width,1,0.0007
+Programming Interface,1,0.0007
+Marker Compatibility,1,0.0007
+Slot Configuration,1,0.0007
+Buffer Size,1,0.0007
+Tip Configuration,1,0.0007
+Insertion Force,1,0.0007
+Insert Compatibility,1,0.0007
+Artistic Technique Shown,1,0.0007
+Ready Indicator,1,0.0007
+Attachment Style,1,0.0007
+Scratch Tool Included,1,0.0007
+Oil Type Compatibility,1,0.0007
+Input Method,1,0.0007
+Motion Feedback,1,0.0007
+Color Changing Mechanism,1,0.0007
+Base Color,1,0.0007
+Bounce Angle,1,0.0007
+Sole Grind,1,0.0007
+Setting Mechanism,1,0.0007
+Gauge Size Compatibility,1,0.0007
+Base Reinforcement,1,0.0007
+Flesh Texture,1,0.0007
+Astringency Level,1,0.0007
+Strength Grade,1,0.0007
+Magnetic Tip,1,0.0007
+Deck Pad,1,0.0007
+Anti-Slip Coating,1,0.0007
+Target ID Range,1,0.0007
+Residual Effectiveness,1,0.0007
+Fastening System,1,0.0007
+Applicator Tip Type,1,0.0007
+Shape Retention,1,0.0007
+Door Thickness,1,0.0007
+Pot Included,1,0.0007
+Cleat Type,1,0.0007
+Shape Variant,1,0.0007
+Paint Application,1,0.0007
+Number Of Charging Slots,1,0.0007
+Output Current Range,1,0.0007
+Texture (Dry),1,0.0007
+Removal Mechanism,1,0.0007
+TSA Approved,1,0.0007
+Combination Type,1,0.0007
+Pick Mechanism Type,1,0.0007
+Textured Or Smooth,1,0.0007
+Traction Improvement Level,1,0.0007
+Visibility After Application,1,0.0007
+Slip Surface Effectiveness,1,0.0007
+Knee Support Type,1,0.0007
+Fill Port Size,1,0.0007
+Number Of Reels,1,0.0007
+Light Tightness,1,0.0007
+Agitation Method,1,0.0007
+Abrasive Type,1,0.0007
+Connection Diameter,1,0.0007
+Numbering System,1,0.0007
+Tablet Color,1,0.0007
+Box Material,1,0.0007
+Box Dimensions,1,0.0007
+Origin Of Grains,1,0.0007
+Mount Compatibility,1,0.0007
+Natural Origin,1,0.0007
+Construction,1,0.0007
+Energy Level Settings,1,0.0007
+Cutting Width,1,0.0007
+Compatible Mower Type,1,0.0007
+Feed Method Compatibility,1,0.0007
+Bitrate,1,0.0007
+Oil Gallery Type,1,0.0007
+Core Plug Type,1,0.0007
+Crankshaft Bore Size,1,0.0007
+Bore Finish,1,0.0007
+Main Cap Material,1,0.0007
+Data Output,1,0.0007
+Reload Type,1,0.0007
+Location Coverage,1,0.0007
+Build Type,1,0.0007
+Compatibility Mount Type,1,0.0007
+Symbol Engraving,1,0.0007
+Guru Bead Included,1,0.0007
+Antenna Connector Type,1,0.0007
+Voice Coil Diameter,1,0.0007
+Region Lock,1,0.0007
+Cooking Uniformity,1,0.0007
+Stylet Compatibility,1,0.0007
+Cage Material,1,0.0007
+Center Bore (Hub Bore),1,0.0007
+Breathing Resistance,1,0.0007
+Flash Duration,1,0.0007
+Group Support,1,0.0007
+Bow Hair Material,1,0.0007
+Meeting Point,1,0.0007
+Representative Attire,1,0.0007
+Luggage Assistance,1,0.0007
+Glare Reduction,1,0.0007
+UV Protection Level,1,0.0007
+Helmet Fit,1,0.0007
+Lean-To-Fat Ratio,1,0.0007
+Fire Safe Certified,1,0.0007
+Toe Box Shape,1,0.0007
+Heel Cup Design,1,0.0007
+Chainring Type,1,0.0007
+Data Storage Capacity,1,0.0007
+Surround Material,1,0.0007
+Flow Characteristics,1,0.0007
+Drawer Suspension Type,1,0.0007
+Lens Compatibility,1,0.0007
+Power Output Per Channel,1,0.0007
+Sole Thickness,1,0.0007
+Flow Coefficient (Cv),1,0.0007
+Riser Angle,1,0.0007
+Preset Memory,1,0.0007
+Protection Circuit,1,0.0007
+Cooling Mechanism,1,0.0007
+Modularity,1,0.0007
+Evaporation Rate,1,0.0007
+Lubrication Property,1,0.0007
+Cooling Time,1,0.0007
+Repair Kit Included,1,0.0007
+Height Settings,1,0.0007
+Submersible,1,0.0007
+Color Changing,1,0.0007
+Operation Smoothness,1,0.0007
+Safety Category,1,0.0007
+Wing Shape,1,0.0007
+Return Accuracy,1,0.0007
+Ground Barrier,1,0.0007
+Pod Capacity,1,0.0007
+Number Of Exposures,1,0.0007
+Development Process,1,0.0007
+Emulsion Type,1,0.0007
+Contrast,1,0.0007
+Saturation Level,1,0.0007
+Camera Cutout Design,1,0.0007
+Supplement Form,1,0.0007
+Amino Acid Type,1,0.0007
+Printing Technology,1,0.0007
+Number Of Brushes,1,0.0007
+Application Specialty,1,0.0007
+Basket Type,1,0.0007
+Ink Volume,1,0.0007
+Film Adhesion,1,0.0007
+Engraving Area,1,0.0007
+Read/Write Functionality,1,0.0007
+Sensor Type Compatibility,1,0.0007
+Engagement Type,1,0.0007
+Camber Profile,1,0.0007
+Positioning Accuracy,1,0.0007
+Ear Coverage,1,0.0007
+Resolution Per Eye,1,0.0007
+Knurling Type,1,0.0007
+Track System,1,0.0007
+Water Temperature Compatibility,1,0.0007
+Tap Tempo,1,0.0007
+Weight Support Level,1,0.0007
+Concave Level,1,0.0007
+Calibration Range,1,0.0007
+Seat Design,1,0.0007
+Device Weight,1,0.0007
+Wire Type,1,0.0007
+Ribbon Material Type,1,0.0007
+Ribbon Color,1,0.0007
+Print Side,1,0.0007
+Ink Transfer Technology,1,0.0007
+Print Durability,1,0.0007
+Device Interface,1,0.0007
+ReSealing Capability,1,0.0007
+Touch Capability,1,0.0007
+Sediment Type Compatibility,1,0.0007
+Badge Included,1,0.0007
+Top Saddle,1,0.0007
+Lens Tint,1,0.0007
+Booklet Type,1,0.0007
+Illumination Area,1,0.0007
+Interactive Functionality,1,0.0007
+Fabric Feature,1,0.0007
+Glue Stick Compatibility,1,0.0007
+Included Outfits,1,0.0007
+Ink Compatibility,1,0.0007
+Narrative Perspective,1,0.0007
+Bearing Inclusion,1,0.0007
+Wear Layer,1,0.0007
+Chain Width Compatibility,1,0.0007
+Rung Material,1,0.0007
+Fitting Size,1,0.0007
+Lens Shade,1,0.0007
+Artificial/Natural,1,0.0007
+Port Access,1,0.0007
+Tip Hardness,1,0.0007
+Blade Count,1,0.0007
+Rated Wind Speed,1,0.0007
+Survival Wind Speed,1,0.0007
+Cut-In Wind Speed,1,0.0007
+Compatible Equipment,1,0.0007
+Ferrule Material,1,0.0007
+Wrap Material,1,0.0007
+Cable Configuration,1,0.0007
+Grain Direction,1,0.0007
+Die Type Compatibility,1,0.0007
+Mounting Thread Size,1,0.0007
+Realistic Simulation,1,0.0007
+Flight Skill Level,1,0.0007
+Mesh Type,1,0.0007
+Open/Close Mechanism,1,0.0007
+Stalk Inclusion,1,0.0007
+Envelope Count,1,0.0007
+Exhaust Diameter,1,0.0007
+Glow Color,1,0.0007
+Maze Type,1,0.0007
+Manufacturing Standard,1,0.0007
+Impression Type,1,0.0007
+Stamp Shape,1,0.0007
+Included Patterns,1,0.0007
+Cure Wavelength,1,0.0007
+Application Precision,1,0.0007
+Natural Finish,1,0.0007
+Openings,1,0.0007
+Backing System,1,0.0007
+PA Rating,1,0.0007
+First Stage Type,1,0.0007
+Leak Guards,1,0.0007
+Number Of Reeds,1,0.0007
+Lift Height,1,0.0007
+Stability System,1,0.0007
+Cutting Performance,1,0.0007
+Curing Time,1,0.0007
+Noise Reduction Technology,1,0.0007
+Detector Type,1,0.0007
+Door Mechanism,1,0.0007
+Pour Accuracy,1,0.0007
+Credit Value,1,0.0007
+User Eligibility,1,0.0007
+Deployment Speed,1,0.0007
+Bulb Finish,1,0.0007
+Burst Shooting Speed,1,0.0007
+Decorative Elements,1,0.0007
+Glide Level,1,0.0007
+Power Supply Compatibility,1,0.0007
+Cultural Style,1,0.0007
+Graphic Design,1,0.0007
+Bin Material,1,0.0007
+Dimension (Height),1,0.0007
+Switching Action,1,0.0007
+Glow Type,1,0.0007
+Hub Material,1,0.0007
+Hand Position Support,1,0.0007
+Chalk Type,1,0.0007
+Insulin Type,1,0.0007
+Inhalation Technique Required,1,0.0007
+Durability (Mohs Hardness),1,0.0007
+Jaw Design,1,0.0007
+Press Mechanism Type,1,0.0007
+Superfruit Blend Composition,1,0.0007
+Orbital Action,1,0.0007
+Ladder Included,1,0.0007
+Fin Size,1,0.0007
+Base Length,1,0.0007
+Anti-Drop Feature,1,0.0007
+Lighting Duration,1,0.0007
+Suction Mechanism Type,1,0.0007
+Chin Strap,1,0.0007
+Rust Conversion Result,1,0.0007
+Finish Appearance,1,0.0007
+Facepiece Material,1,0.0007
+Air Cylinder Material,1,0.0007
+Pouch Size,1,0.0007
+Railing Type,1,0.0007
+Seal Technology,1,0.0007
+Surface Preparation,1,0.0007
+Opacity Level,1,0.0007
+Binder Type,1,0.0007
+Reinforced Zones,1,0.0007
+Test Strip Material,1,0.0007
+Game Type Compatibility,1,0.0007
+Concealment Type,1,0.0007
+Uniform Style,1,0.0007
+Checkout Process Type,1,0.0007
+Tax Calculation Capability,1,0.0007
+Rung Spacing,1,0.0007
+Holder Type,1,0.0007
+Water Absorption Rate,1,0.0007
+Static Dissipative,1,0.0007
+Tray Capacity,1,0.0007
+Slot Pitch,1,0.0007
+Seed Hardness,1,0.0007
+Clamping Method,1,0.0007
+Make,1,0.0007
+Switching Type,1,0.0007
+Page Capacity,1,0.0007
+Scanning Resolution,1,0.0007
+Data Output Format,1,0.0007
+Cord Type,1,0.0007
+Badge Holder Type,1,0.0007
+Mixing Tool Configuration,1,0.0007
+Hook Material,1,0.0007
+Peelability,1,0.0007
+Insurance Coverage,1,0.0007
+Fuel Policy,1,0.0007
+Grass-Fed,1,0.0007
+Wear Layer Thickness,1,0.0007
+Performance Category,1,0.0007
+Floor Included,1,0.0007
+Blade Flexibility,1,0.0007
+Blade Thickness Range,1,0.0007
+Lens Finish,1,0.0007
+Recipe Difficulty Level,1,0.0007
+Operating Principle,1,0.0007
+RSVP Capability,1,0.0007
+Rarity Tiers,1,0.0007
+Account Level,1,0.0007
+Multiplayer Access,1,0.0007
+In-Game Currency Amount,1,0.0007
+Wiring Type,1,0.0007
+Material Quality,1,0.0007
+Pickups Supported,1,0.0007
+Potentiometer Value,1,0.0007
+Sound Effects,1,0.0007
+Ball Joint Type,1,0.0007
+Immune Support Type,1,0.0007
+Channel Selection,1,0.0007
+Key Organization,1,0.0007
+Load Sensor,1,0.0007
+Ventless,1,0.0007
+Layered,1,0.0007
+Packed Size,1,0.0007
+Edge Binding,1,0.0007
+Sesame Type,1,0.0007
+Built-In Shorts,1,0.0007
+Output Shaft Configuration,1,0.0007
+Reverse Gear Type,1,0.0007
+Input Shaft Type,1,0.0007
+Cooling Requirement,1,0.0007
+Motor Type Compatibility,1,0.0007
+Power Connectors,1,0.0007
+Hoe Type,1,0.0007
+Communication Technology,1,0.0007
+Alkalinity Support,1,0.0007
+Calibration Requirement,1,0.0007
+Inlet Type,1,0.0007
+Palm Reinforcement,1,0.0007
+Ingredient Safety,1,0.0007
+Sanitizer Form,1,0.0007
+Label Size Compatibility,1,0.0007
+Punch Capacity,1,0.0007
+Module,1,0.0007
+Tilt Mechanism,1,0.0007
+Location,1,0.0007
+Adjustable Sensitivity,1,0.0007
+Setup Process,1,0.0007
+Breathing Technique Supported,1,0.0007
+Applicable Surface,1,0.0007
+Message Type,1,0.0007
+Hole Presence,1,0.0007
+Hole Position,1,0.0007
+Non-Spill Edge,1,0.0007
+Test Format,1,0.0007
+Build Plate Size,1,0.0007
+Food Type Compatibility,1,0.0007
+Structural Design,1,0.0007
+Directivity,1,0.0007
+POE Standard,1,0.0007
+Erasable,1,0.0007
+Writable With,1,0.0007
+Access Points,1,0.0007
+Basking Area Included,1,0.0007
+UVB Lighting Compatibility,1,0.0007
+Habitat Type,1,0.0007
+Humidity Level Range,1,0.0007
+Abacus Type,1,0.0007
+Seat Compatibility,1,0.0007
+Search Functionality,1,0.0007
+Source Customization,1,0.0007
+Equipment Access,1,0.0007
+Trial Duration,1,0.0007
+Digital Integration,1,0.0007
+Readability,1,0.0007
+Material Housing,1,0.0007
+Body Diameter,1,0.0007
+Core Cell Density,1,0.0007
+Skirt Style,1,0.0007
+Scale Markings,1,0.0007
+Cap Trim Type,1,0.0007
+X-Ray Detectable,1,0.0007
+Case Size,1,0.0007
+Added Vitamins,1,0.0007
+Grip Span,1,0.0007
+Ethernet Port Count,1,0.0007
+Vehicle Part Compatibility,1,0.0007
+Layered File,1,0.0007
+Image Integration,1,0.0007
+Climate Control,1,0.0007
+Number Of Doses,1,0.0007
+Number Of Inputs,1,0.0007
+Spiciness Level Compatibility,1,0.0007
+Bond Type,1,0.0007
+Layerable,1,0.0007
+Number Of Swatches,1,0.0007
+Break Mechanism,1,0.0007
+Pen Holder Design,1,0.0007
+Number Of Screens,1,0.0007
+Profile Support,1,0.0007
+Offline Viewing,1,0.0007
+Scent Release Mechanism,1,0.0007
+Counting Mechanism,1,0.0007
+Cutting Angle Adjustment,1,0.0007
+Fiber Diameter Range,1,0.0007
+Blade Life,1,0.0007
+Cleaning Tip Type,1,0.0007
+Clock Display Type,1,0.0007
+Item Type,1,0.0007
+Surface Roughness,1,0.0007
+Cue Ball Type,1,0.0007
+Ball Set Composition,1,0.0007
+Mechanism Of Action,1,0.0007
+pH Impact,1,0.0007
+Safety Profile,1,0.0007
+Hand Compatibility,1,0.0007
+Reset Mechanism,1,0.0007
+Course Title,1,0.0007
+Poster Type,1,0.0007
+Album Format,1,0.0007
+Adhesive Material,1,0.0007
+Chain Type,1,0.0007
+Scene Motion,1,0.0007
+Pane Thickness,1,0.0007
+Seafood Species,1,0.0007
+AHA/BHA Content,1,0.0007
+Oxygen Delivery Method,1,0.0007
+Absorbency Capacity,1,0.0007
+Seat Cushion Color,1,0.0007
+Freshness Date,1,0.0007
+Dispense Type,1,0.0007
+Weed Spectrum,1,0.0007
+Reward System,1,0.0007
+Grommet Spacing,1,0.0007
+Avian Safety,1,0.0007
+Editor Expertise Level,1,0.0007
+Lock Cylinder Type,1,0.0007
+Cushioning Type,1,0.0007
+Position Sensing,1,0.0007
+Rod Thread Size,1,0.0007
+Hardness (Shore Scale),1,0.0007
+Oil Volume,1,0.0007
+Third-Order Intercept (Oip3),1,0.0007
+Dashboard Interface,1,0.0007
+Fake Follower Detection,1,0.0007
+Print Coverage,1,0.0007
+Stick Form Factor,1,0.0007
+Follower Segmentation,1,0.0007
+Seat Width,1,0.0007
+Gas Lift Class,1,0.0007
+Game Switching Mechanism,1,0.0007
+Audio Playback Control,1,0.0007
+Internet Requirement,1,0.0007
+Font Style Support,1,0.0007
+Barrier Height,1,0.0007
+Bone Type,1,0.0007
+Installation Size,1,0.0007
+Switch Integration,1,0.0007
+Custom Branding,1,0.0007
+Stick Material,1,0.0007
+Number Of Pistons,1,0.0007
+Crop Safety,1,0.0007
+Asset Backing,1,0.0007
+Heat Stability,1,0.0007
+Inscription Type,1,0.0007
+Symbol Options,1,0.0007
+Kit Lens,1,0.0007
+Size Configuration,1,0.0007
+Oil Blend Type,1,0.0007
+Osmolality,1,0.0007
+Pulse Dose vs Continuous Flow,1,0.0007
+Color Intensity,1,0.0007
+Adjustable Stand,1,0.0007
+Waste Type Compatibility,1,0.0007
+Maturity Time,1,0.0007
+Spacing,1,0.0007
+Rotational Speed (RPM),1,0.0007
+Trap Mechanism,1,0.0007
+Door Design,1,0.0007
+Physical Form,1,0.0007
+Enzyme Activity Level,1,0.0007
+Flowering Habit,1,0.0007
+Filter Media,1,0.0007
+Kickstand,1,0.0007
+Wear Schedule,1,0.0007
+Rainfastness,1,0.0007
+Tread Width,1,0.0007
+Playing Speed,1,0.0007
+Adjustable Compression Damping,1,0.0007
+Number Of Adjustments,1,0.0007
+Ingredient Source,1,0.0007
+Talkbox Output Method,1,0.0007
+Jacket Style,1,0.0007
+Ability Type,1,0.0007
+Handle Heat Resistance,1,0.0007
+Printing Method,1,0.0007
+Refill Count,1,0.0007
+Oil Compatibility,1,0.0007
+Leaf Length,1,0.0007
+Leaf Width,1,0.0007
+Color Model,1,0.0007
+Weight (Product),1,0.0007
+Head Capacity,1,0.0007
+Flow Rate Range,1,0.0007
+Real-Time Effects,1,0.0007
+Dirt Resistance,1,0.0007
+Beam Visibility,1,0.0007
+Oil-Free Operation,1,0.0007
+Needle Material,1,0.0007
+Clip Type Compatibility,1,0.0007
+Primary Insect Source,1,0.0007
+Norms Available,1,0.0007
+Assessment Type,1,0.0007
+Cooking Facilities,1,0.0007
+Furnishing Level,1,0.0007
+Number Of Bedrooms,1,0.0007
+Bathroom Count,1,0.0007
+Room View,1,0.0007
+Flooring Type,1,0.0007
+Swimming Pool,1,0.0007
+Outdoor Living Area,1,0.0007
+Kitchen Features,1,0.0007
+Parking Capacity,1,0.0007
+Label Finish,1,0.0007
+Ruling Style,1,0.0007
+Stanchion Diameter,1,0.0007
+Biocompatibility Rating,1,0.0007
+Treat Form,1,0.0007
+Number Of Tones,1,0.0007
+Nutritional Information,1,0.0007
+Valve Size Compatibility,1,0.0007
+Flow Rate (GPM),1,0.0007
+Signal Processing Capabilities,1,0.0007
+Approved For Competition,1,0.0007
+Rebound Elasticity,1,0.0007
+Eye Configuration,1,0.0007
+Magnification Type,1,0.0007
+Jack Handle Length,1,0.0007
+Spray Coverage,1,0.0007
+Number Of Slides,1,0.0007
+Engagement Insights,1,0.0007
+Conductor Size,1,0.0007
+Edible Part,1,0.0007
+Directional Capability,1,0.0007
+Primary Pepper Type,1,0.0007
+Dripper Type,1,0.0007
+Sides Type,1,0.0007
+Remote Control Range,1,0.0007
+Certification Availability,1,0.0007
+Play Function,1,0.0007
+Bit Size,1,0.0007
+Watering Needs,1,0.0007
+Pot Color,1,0.0007
+Care Level,1,0.0007
+Seal Diameter Range,1,0.0007
+Compatible Card Materials,1,0.0007
+Candy Type,1,0.0007
+Smoking Type,1,0.0007
+Jumbo Frame Support,1,0.0007
+Liquid Base,1,0.0007
+Video Transmission System,1,0.0007
+Activation Mode,1,0.0007
+Scissors Type,1,0.0007
+Nightlight,1,0.0007
+Reptile Type,1,0.0007
+Nutrient Base,1,0.0007
+Feed Material Compatibility,1,0.0007
+Depth Range,1,0.0007
+Stereo Pairing,1,0.0007
+Rate Range,1,0.0007
+Input Jack Type,1,0.0007
+Output Jack Type,1,0.0007
+Surface Area,1,0.0007
+Oxidation Resistance,1,0.0007

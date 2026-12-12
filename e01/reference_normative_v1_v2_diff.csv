@@ -1,0 +1,43 @@
+attribute_id,change_type,changed_fields,v1_definition,v2_definition
+food.brand,MODIFIED,definition,品牌方或商标持有人,商品对外使用的品牌名称
+food.manufacturer,MODIFIED,definition,生产商或制造商名称,生产商或制造商名称（与品牌、经销商、进口商及贸易商区分）
+food.net_mass,MODIFIED,definition;requirement_level,净含量（重量）,以重量标示的净含量
+food.volume,MODIFIED,canonical_name;definition;applicable_product_types,净含量（体积）,以体积标示的净含量
+food.serving_size,MODIFIED,definition;applicable_product_types,每份食用量,每份食用量（支持数值、单位及原始份量描述）
+food.ingredients,MODIFIED,definition,配料表原文,商品配料表原文（不接受制作食谱所需材料）
+food.energy,MODIFIED,definition;measurement_basis;applicable_product_types,能量,能量（支持 kJ/kcal 及不同计量基准）
+food.protein,MODIFIED,definition;measurement_basis;applicable_product_types,蛋白质含量,蛋白质含量（支持原文每份及每包装口径）
+food.total_fat,MODIFIED,definition;measurement_basis;applicable_product_types,脂肪总量,脂肪总量（不得与饱和脂肪、反式脂肪混淆）
+food.carbohydrate,MODIFIED,definition;measurement_basis;applicable_product_types,碳水化合物总量,碳水化合物总量（Total Carbohydrate 不等同 Net Carbs）
+food.total_sugars,MODIFIED,definition;measurement_basis;applicable_product_types,总糖含量（含天然糖与添加糖）,总糖含量（含天然糖与添加糖；糖成分名称不等于糖含量）
+food.sodium,MODIFIED,definition;measurement_basis;applicable_product_types,钠含量,钠含量（钠化合物名称不等于钠含量）
+food.allergen_statement,MODIFIED,definition;applicable_product_types,致敏原声明原文,致敏原声明原文（区分存在声明、可能含有与不含声明）
+food.storage_conditions,MODIFIED,definition;applicable_product_types,储存条件,储存条件（区分未开封与开封后储存）
+food.shelf_life,MODIFIED,definition;applicable_product_types,保质期或有效期表述,保质期限（与具体到期日期不可等同）
+food.origin_country,UNCHANGED,,,
+food.flavor,MODIFIED,definition;applicable_product_types,口味或风味描述（不证明含对应成分）,口味或风味描述（不得据此推断实际成分；牛奶风味等细分见 milk_flavor，不重复计分）
+food.packaging_type,UNCHANGED,,,
+food.form,MODIFIED,definition;applicable_product_types,物理形态（liquid/powder/solid 等以原文为准）,物理形态（Enum 允许值 liquid/powder/solid 等以原文为准，可扩展并登记）
+food.total_weight,MODIFIED,canonical_name;definition;applicable_product_types,总重量（是否含包装以原文为准）,总重量（仅接受明确包含包装的重量）
+food.added_sugars,MODIFIED,definition;measurement_basis;applicable_product_types,添加糖含量,添加糖含量（不能从添加糖配料推算含量）
+food.key_ingredient,MODIFIED,definition;applicable_product_types,关键成分（原文宣称的成分本身）,原文突出宣称的关键成分（商品成分本身）
+food.salt_content,MODIFIED,definition;measurement_basis;applicable_product_types,食盐含量（与钠含量按原文口径区分）,食盐定量含量（食盐作为配料不等于定量含量）
+food.caffeine_content,MODIFIED,definition;measurement_basis;applicable_product_types,咖啡因含量,咖啡因定量含量（声明见 caffeine_claim）
+food.sugar_claim,MODIFIED,definition;applicable_product_types,糖相关声明原文（无糖/低糖/无添加糖等宣称，不证明达标）,糖相关声明原文（无糖/低糖/无添加糖等宣称，不证明达标；与总糖、添加糖定量事实隔离）
+food.carbonation,UNCHANGED,,,
+food.milk_fat_content,MODIFIED,definition;measurement_basis;applicable_product_types,乳脂肪含量,乳脂肪含量（支持质量百分比等原始口径；不得与总脂肪等同）
+food.lactose,MODIFIED,definition;applicable_product_types,乳糖含量,乳糖定量含量（无乳糖声明不能直接赋值为 0g，声明见 lactose_claim）
+food.live_cultures,MODIFIED,definition;applicable_product_types,活菌声明或菌株原文,活菌声明或菌株及数量原文（区分一般益生菌宣称与明确活菌声明）
+food.milk_ingredient,MODIFIED,definition,含牛奶成分（配料中的乳成分）,含牛奶成分（配料中的乳成分证据；作为 Key Ingredient 子属性，不能由品牌词或品类名称直接推断）
+food.milk_flavor,MODIFIED,definition,牛奶风味宣称（不证明含牛奶成分）,牛奶风味宣称（作为 Flavor 子属性，不证明含牛奶成分，不与 Flavor 重复计分）
+food.oil_type,MODIFIED,definition;applicable_product_types,油脂种类原文,油脂种类原文（区分商品本身的油脂类型与配料中的油脂）
+food.pungency,UNCHANGED,,,
+food.sweetener_type,MODIFIED,definition;applicable_product_types,甜味剂种类原文,甜味剂种类原文（区分糖类成分与非糖甜味剂）
+food.grain_type,MODIFIED,definition,粮食品种原文（稻米/小麦/燕麦等）,粮食种类原文（与具体品种、加工形态及糙米等加工特征区分）
+food.preparation_method,MODIFIED,definition;applicable_product_types,冲泡或烹调方式原文,食用/冲泡/复水/烹调方式原文（区分各情形，以原文为准）
+food.net_content,ADDED,,,商品声明的净含量（上位概念；子类 net_mass/volume/net_count 按声明形式适用，不重复计分，不跨单位换算）
+food.net_count,ADDED,,,数量化净含量（单件数或组合包装数量）
+food.caffeine_claim,ADDED,,,咖啡因声明原文（如 caffeine free），不证明定量含量
+food.lactose_claim,ADDED,,,乳糖声明原文（如 lactose free），不证明定量含量
+food.fat_claim,ADDED,,,脂肪相关声明原文（低脂/无脂/无反式脂肪等），不证明定量含量
+food.dietary_claim,ADDED,,,类型化饮食声明原文（Halal/Gluten Free/Vegan 等）

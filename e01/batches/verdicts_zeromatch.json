@@ -1,0 +1,18 @@
+{
+ "food.manufacturer": {},
+ "food.total_fat": {},
+ "food.total_weight": {},
+ "food.added_sugars": {},
+ "food.salt_content": {},
+ "food.caffeine_content": {},
+ "food.carbonation": {},
+ "food.milk_fat_content": {},
+ "food.lactose": {},
+ "food.live_cultures": {},
+ "food.milk_flavor": {},
+ "food.preparation_method": {
+  "1360999954.VN": "nấu cháo cho bé",
+  "2862959639.SG": "需要炒",
+  "3206745077.SG": "冲饮"
+ }
+}

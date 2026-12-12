@@ -1,0 +1,27 @@
+{
+ "status": "READY",
+ "label_errors": [],
+ "kept_n": 150,
+ "kept_errors": 2,
+ "precision_point": 0.9866666666666667,
+ "wilson_lower": 0.952693091299634,
+ "passed": true,
+ "strata": {
+  "llm_kept": {
+   "n": 150,
+   "errors": 2
+  },
+  "llm_rejected": {
+   "n": 100,
+   "errors": 0
+  },
+  "rule_excluded": {
+   "n": 50,
+   "errors": 1
+  },
+  "not_hit": {
+   "n": 100,
+   "errors": 2
+  }
+ }
+}

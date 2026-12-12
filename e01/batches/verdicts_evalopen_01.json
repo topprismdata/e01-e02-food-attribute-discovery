@@ -1,0 +1,186 @@
+{
+ "1360999954.VN": {
+  "food.brand": "Hoa Nắng",
+  "food.net_mass": "Khối lượng tịnh : 1kg",
+  "food.origin_country": "Xuất xứ : Việt Nam",
+  "food.shelf_life": "HSD : 12 th&aacute;ng kể từ ng&agrave;y sản xuất",
+  "food.grain_type": "Gạo tấm",
+  "food.preparation_method": "nấu cháo cho bé"
+ },
+ "1392788557.PH": {
+  "food.net_mass": "50g",
+  "food.serving_size": "50g (1 serving)",
+  "food.net_count": "1 PACK = 1 MUG CAKE",
+  "food.flavor": "flavor=[Chocolate, Mocha, Vanilla]",
+  "food.packaging_type": "resealable pouch",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]",
+  "food.sugar_claim": "Sugar Free",
+  "food.dietary_claim": "Keto and Low Carb Approved",
+  "food.preparation_method": "Microwave-ready chocolate mug cake mix"
+ },
+ "1403154053.SG": {
+  "food.brand": "brand=[Living Planet]",
+  "food.net_mass": "3x500g",
+  "food.ingredients": "Ingredients Organic Tomatoes (83%) (Reconstituted Organic Tomato Puree, Organic Diced Tomatoes), Organic Vegetables (Onion, Carrot, Celery)",
+  "food.key_ingredient": "Organic Tomatoes (83%)",
+  "food.flavor": "Pasta Sauce Bolognese"
+ },
+ "1484985000.MY": {
+  "food.brand": "brand=[Milo]",
+  "food.net_mass": "4x23.5g",
+  "food.net_count": "Cereal Bar Multipack 4x23.5g",
+  "food.flavor": "unique taste of chocolate malt",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]",
+  "food.dietary_claim": "dietary_needs=[Halal]",
+  "food.form": "crispy cereal bar"
+ },
+ "1557733839.VN": {
+  "food.brand": "brand=[Yogourmet]",
+  "food.net_mass": "MEN KEFIR 1 gói nhỏ 3g",
+  "food.packaging_type": "HỘP 6 GÓI",
+  "food.preparation_method": "Hòa tan 3gr Kefir vào ly sữa nhỏ khuấy tan đều"
+ },
+ "1653791248.VN": {
+  "food.volume": "330ML",
+  "food.flavor": "Kombucha Dừa",
+  "food.form": "Kombucha là thức uống lên men"
+ },
+ "1694390766.PH": {
+  "food.brand": "EMBORG",
+  "food.net_mass": "300g",
+  "food.flavor": "seasoned with a mix of herbs and spices",
+  "food.key_ingredient": "soaked in oil seasoned with a mix of herbs and spices"
+ },
+ "2014881260.SG": {
+  "food.brand": "Brand: Arowana",
+  "food.net_mass": "Net content: 500g",
+  "food.origin_country": "Place of Origin: Mainland China/Anhui Province/Wuhu City",
+  "food.packaging_type": "Packing method: bagged",
+  "food.shelf_life": "Shelf life: 365 days",
+  "food.grain_type": "glutinous rice flour",
+  "food.form": "Flour type: glutinous rice flour",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]"
+ },
+ "2044205910.SG": {
+  "food.brand": "brand=[Mitte]",
+  "food.net_mass": "300g 30 g x 10 ea",
+  "food.net_count": "30 g x 10 ea",
+  "food.flavor": "Hot Chocolate Mild"
+ },
+ "2104729513.PH": {
+  "food.brand": "So Good",
+  "food.volume": "1L",
+  "food.flavor": "flavor=[Coffee]",
+  "food.packaging_type": "packaging_type=[Tetra Brik]"
+ },
+ "2116028836.PH": {
+  "food.brand": "brand=[Heinz]",
+  "food.net_mass": "580g",
+  "food.storage_conditions": "storage_type_gr=[Cupboard]"
+ },
+ "2147163409.SG": {
+  "food.brand": "Hunts",
+  "food.net_mass": "24oz 680g",
+  "food.key_ingredient": "A select blend of choice, chopped mushrooms",
+  "food.flavor": "Mushroom Pasta Sauce"
+ },
+ "2231397486.VN": {
+  "food.brand": "Zelachi",
+  "food.net_mass": "200g",
+  "food.ingredients": "Thành phần: Sữa thanh trùng, cream sữa (24%), muối, chất ổn định (E410,E412,E415), men.",
+  "food.milk_ingredient": "Sữa thanh trùng, cream sữa (24%)",
+  "food.preparation_method": "Dùng trực tiếp hay để chế biến thực phẩm",
+  "food.storage_conditions": "Không trữ đông"
+ },
+ "2297144606.SG": {
+  "food.brand": "Love Handle",
+  "food.dietary_claim": "Plant-based Mayonnaise",
+  "food.key_ingredient": "Concocted with sorcery from soy milk, miso and vegetable oil.",
+  "food.storage_conditions": "storage_guidelines=[Keep frozen, use within 8 weeks.]"
+ },
+ "2339527353.SG": {
+  "food.brand": "brand=[TASOGARE]",
+  "food.flavor": "Matcha instant coffee",
+  "food.form": "model=[Coffee liquid]",
+  "food.packaging_type": "solution capsule"
+ },
+ "2409900724.SG": {
+  "food.brand": "HADAY",
+  "food.volume": "230ml * 2 Bottles",
+  "food.packaging_type": "2 Bottles"
+ },
+ "2461613313.SG": {
+  "food.brand": "brand=[Nestle NAN]",
+  "food.flavor": "Milk_Formula_Flavor=[Vanilla]"
+ },
+ "2701389927.VN": {
+  "food.brand": "brand=[Chinsu]",
+  "food.net_mass": "Khối lượng 70g",
+  "food.form": "Gia vị hoàn chỉnh dạng xốT",
+  "food.ingredients": "Thành phần Đường, nước, nước mắm (cá, muối, nước) 208g/kg, dầu thực vật, tỏi, hành tím, dextroza, chất điều vị"
+ },
+ "2779263424.MY": {
+  "food.brand": "Runpeng",
+  "food.packaging_type": "Three Bottles",
+  "food.flavor": "Chaoshan Specialty Flavor"
+ },
+ "2839025409.VN": {
+  "food.brand": "Knorr",
+  "food.net_mass": "Chai 450G",
+  "food.packaging_type": "Combo 2 Chai",
+  "food.pungency": "Cay Đậm",
+  "food.flavor": "hương vị cay nồng, đậm đà"
+ },
+ "2878378525.SG": {
+  "food.brand": "brand=[Purigene]",
+  "food.net_mass": "2gx20s",
+  "food.net_count": "2gx20s",
+  "food.ingredients": "Ingredients Misai Kucing",
+  "food.storage_conditions": "Avoid direct sunlight. Keep in a cool and dry place."
+ },
+ "2951162340.VN": {
+  "food.brand": "brand=[OATSIDE]",
+  "food.volume": "hộp 1L - THÙNG 6 HỘP",
+  "food.packaging_type": "packaging_type=[Paper box]",
+  "food.shelf_life": "Expiry_Date=[12 Tháng]",
+  "food.origin_country": "country_origin_hb=[Thailand]",
+  "food.dietary_claim": "dietary_needs=[Vegan]",
+  "food.grain_type": "yến mạch"
+ },
+ "2989683204.PH": {
+  "food.brand": "WOWO",
+  "food.net_mass": "500G"
+ },
+ "3007033864.SG": {
+  "food.brand": "brand=[Alvas]",
+  "food.volume": "300ml",
+  "food.key_ingredient": "Made from the finest handpicked almonds",
+  "food.form": "300ml beverage"
+ },
+ "301154922.SG": {
+  "food.brand": "New Moon",
+  "food.net_mass": "2KG",
+  "food.grain_type": "Red Cargo Rice",
+  "food.origin_country": "country_origin_hb=[Thailand"
+ },
+ "314906781.SG": {
+  "food.brand": "Royal Family",
+  "food.ingredients": "Ingredients Maltose,sugar,glutinous rice,hydroxypropy,distarch",
+  "food.grain_type": "glutinous rice"
+ },
+ "3206745077.SG": {
+  "food.net_mass": "500g",
+  "food.form": "Jobs tears powder",
+  "food.grain_type": "薏仁粉",
+  "food.sugar_claim": "flavor=[红豆枸杞红枣薏米粉500g【含糖】, 红豆枸杞红枣薏米粉500g【无糖】]",
+  "food.preparation_method": "冲饮"
+ },
+ "3495326728.SG": {
+  "food.brand": "brand=[ZTP]",
+  "food.net_mass": "Net Weight: 2g x 30 tea bags",
+  "food.net_count": "30 tea bags",
+  "food.packaging_type": "30 tea bags",
+  "food.key_ingredient": "100% Pure Turmeric Tea",
+  "food.sugar_claim": "纯姜黄茶 (无糖)"
+ }
+}
