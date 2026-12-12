@@ -21,12 +21,12 @@
  "demo_status": "DEV_NOT_FORMAL",
  "evaluate_asserted": {
   "abstentions": 0,
-  "asserted_pred": 238,
-  "f1": 0.32312925170068024,
+  "asserted_pred": 214,
+  "f1": 0.33687943262411346,
   "format_failures": 0,
   "gold_pairs": 345,
   "gold_units": 350,
-  "precision": 0.39915966386554624,
+  "precision": 0.4439252336448598,
   "recall": 0.2714285714285714,
   "tp": 95
  },
@@ -55,13 +55,84 @@
   "gated_f1": 0.6061705989110708,
   "gated_precision": 0.8106796116504854,
   "gated_recall": 0.48405797101449277,
-  "kept": 238,
-  "rejected": 0,
-  "rejections_sample": [],
+  "kept": 214,
+  "rejected": 53,
+  "rejections_sample": [
+   {
+    "candidate_id": "EVA-14d2c26bbba6",
+    "fact_id": "FA-a6af65ca2ed85120",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-36b67e7a3a1e",
+    "fact_id": "FA-97c77f8f27d42b95",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-83e0cb99a57e",
+    "fact_id": "FA-cd029f9a2fefc76c",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-5cfa4c132511",
+    "fact_id": "FA-8a95f773ded90ba0",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-111030d48559",
+    "fact_id": "FA-b424323b01f3a585",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-5ca595eb48fb",
+    "fact_id": "FA-e6d3aa9ec13774ec",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-c4e1e5ad6eef",
+    "fact_id": "FA-ff5e1c1c2379b5c6",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-7c8713ed8145",
+    "fact_id": "FA-5d669105aac98023",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-cd1141a13a8c",
+    "fact_id": "FA-fe830dcb3cd7e8c8",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   },
+   {
+    "candidate_id": "EVA-5f7547dc56e7",
+    "fact_id": "FA-506c05d7c1e75597",
+    "reasons": [
+     "DUPLICATE_FACT"
+    ]
+   }
+  ],
   "tiers": {
-   "block": 0,
-   "publish": 238,
-   "review": 177
+   "block": 53,
+   "publish": 214,
+   "review": 148
   }
  },
  "gold_pairs": 345,

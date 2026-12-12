@@ -42,7 +42,7 @@ python3 -m unittest discover -s e02/tests
 - 配对层：TP=262 pred=352 gold=345，P=0.7443 R=0.7594 F1=0.7518
 - 值层：value TP=134，P=0.3807 R=0.3884 F1=0.3845
 - Bootstrap 95% CI：P [0.698, 0.789]，R [0.698, 0.818]，F1 [0.710, 0.790]
-- 门禁三态：PUBLISH 238 / REVIEW 177 / BLOCK 0；完整事实评分 TP=95 pred=238 gold_units=350，P=0.3992 R=0.2714 F1=0.3231；三臂封存 sealed_ok=true
+- 门禁三态：PUBLISH 214 / REVIEW 148 / BLOCK 53（语义去重）；完整事实评分 TP=95 pred=214 gold_units=350，P=0.4439 R=0.2714 F1=0.3369；三臂封存 sealed_ok=true
 - 品牌词典：12810 条，sha256=f8af1ba9…（完整哈希见 metrics.json 的 `brand_lexicon_sha256`）
 
 ## 已知差距（演示口径）

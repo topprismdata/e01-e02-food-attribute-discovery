@@ -145,9 +145,14 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
             if dim not in (None, "NONE", "UNKNOWN") and unit:
                 if DIMENSION_BY_UNIT.get(unit) != dim:
                     reasons.append("UNIT_DIMENSION_MISMATCH")
+        _nf_dup = normalize_fact(fact)
+        _bd = fact.get("basis") or {}
+        _vd = fact.get("value") if isinstance(fact.get("value"), dict) else {}
         dup_key = (fact.get("product_id"), fact.get("subject_id"), fact.get("attribute_id"),
-                   str(fact.get("normalized_value")), str(fact.get("raw_value")),
-                   tuple(fact.get("evidence_ids") or []))
+                   _bd.get("kind"), str(_bd.get("quantity")), _bd.get("unit"),
+                   fact.get("product_state"), fact.get("qualifier"),
+                   str(_nf_dup.get("normalized_value")),
+                   str(_vd.get("canonical_id") or _vd.get("entity_id") or ""))
         if dup_key in seen_keys:
             reasons.append("DUPLICATE_FACT")
         seen_keys.add(dup_key)
