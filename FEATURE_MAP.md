@@ -1,0 +1,45 @@
+# FEATURE_MAP — e01/e02 food-attribute discovery
+
+Index only. Read it, then open the file it names. Do not scan the tree.
+
+## Module entry points
+
+| Path | Owns | Open it when |
+| --- | --- | --- |
+| `e01/screening_audit.py` | 400+100 筛选标签与精密度门禁 | 筛选状态/门禁数值异常 |
+| `e01/cohort.py` | E01 家族分组与 pilot cohort | E01 划分争议 |
+| `e01/check_a1.py` | A1 八项收口检查 | 阶段门禁判定 |
+| `e02/src/ingest.py` | 确定性快照（两层哈希）+ 主体图 | 快照不一致/图校验 |
+| `e02/src/ontology.py` | REF-N→T04 本体适配与换算 | 本体版本/单位问题 |
+| `e02/src/contract_validator.py` + `e02/contracts/fact_schema.json` | 六对象契约与语义校验 | 契约拒绝误判 |
+| `e02/src/arm_a.py` | A 臂固定词典规则抽取 | 抽取召回/误检 |
+| `e02/src/arms_bc.py` | B/C 适配器（预算/重试/绑定） | 模型臂接口 |
+| `e02/src/run_arms.py` | 三臂执行与 SHA 封存 | 候选完整性 |
+| `e02/src/gate.py` | 确定性证据门禁（KT 映射） | 事实被拒原因 |
+| `e02/src/evaluate.py` | 最大匹配评分 + NA 规则 | 评分口径争议 |
+| `e02/src/stats_bootstrap.py` | 商品聚类 bootstrap 区间 | 指标不确定度 |
+| `e02/src/demo.py` | 一键演示（抽取→门禁→评分→报告） | 演示复现 |
+| `e02/src/manual_gen.py` | HTML 手册生成（读 metrics.json） | 手册数字同步 |
+| `e02/src/cohort.py` | E02 DEV/EVAL/STRESS 分流 | 正式数据划分 |
+
+## Data and solver contracts
+
+| Contract | Where it lives | Invariant |
+| --- | --- | --- |
+| 快照确定性 | snapshot_manifest.json | 同输入同 snapshot_id，双跑字节一致 |
+| REF-N 绑定 | reference_normative_freeze.json | 文件 sha256 与 freeze 一致才加载 |
+| 本体三层批准 | ontology bundle | DRAFT_UNAPPROVED ≠ 正式评价许可 |
+| 演示封存 | demo/run_manifest.json | 输出逐件 SHA 可验篡改 |
+| 正式门禁 | e01/check_a1.py | 8/8 前正式评价 HOLD |
+
+## Acceptance commands
+
+| Command | Checks |
+| --- | --- |
+| `python3 -m e02.src.verify_all` | compile + 全测试 + 演示确定性 + E01 SHA |
+| `python3 -m unittest discover -s e02/tests` | E02 全部单元/集成测试 |
+| `python3 -m e01.check_a1` | A1 八项收口（当前 6/8） |
+| `python3 -m e02.src.demo` | 一键演示与报告生成 |
+
+Run the acceptance command after any change that moves a published number.
+Numbers quoted in docs are regenerated from artifacts, never hand-edited.
