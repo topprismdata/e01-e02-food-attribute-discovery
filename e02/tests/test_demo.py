@@ -76,6 +76,22 @@ class TestDemoScoring(unittest.TestCase):
                 os.path.dirname(__file__), "..", "src", "*.py"))}
             self.assertEqual(set(man["code_sha256"].keys()), src_files)
 
+    def test_brand_lexicon_sha_recorded(self):
+        import hashlib, json, tempfile
+        from demo import run_demo
+        with tempfile.TemporaryDirectory() as td:
+            run_demo(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                     str(ROOT / "e01" / "reference_observable_evidence_final.jsonl"), td)
+            metrics = json.load(open(os.path.join(td, "metrics.json"), encoding="utf-8"))
+            kg = ROOT / "AutoPKG" / "data" / "lazada_autopkg_kg_nodes.csv"
+            if kg.exists():
+                expect = hashlib.sha256(kg.read_bytes()).hexdigest()
+                self.assertFalse(metrics["brand_lexicon_missing"])
+            else:
+                expect = None
+                self.assertTrue(metrics["brand_lexicon_missing"])
+            self.assertEqual(metrics["brand_lexicon_sha256"], expect)
+
     def test_demo_includes_executor_sealing(self):
         import tempfile
         from demo import run_demo

@@ -5,7 +5,7 @@
   "arms_bc.py": "21203712a8e596f6fce08693f115ab6b3b4ba2ca735a86b32cf997cf3cfc5281",
   "cohort.py": "03177346090785a19c74845035bf38e6481329ee14f5c3fb5e0274abe57309fc",
   "contract_validator.py": "e7a31f2efb8f4fc0d668c961f81596e1c619efc7e53866e642bf7c9ae2b462cb",
-  "demo.py": "02fc3f9e88243764c4354cd2c97349cfe6d61eef027fd186341fafffc3fe7224",
+  "demo.py": "3d99c78d53490f752cdcc71be48119cd0843de337d7be52d8ee0ee11aaec04c4",
   "evaluate.py": "c58e9ff3b5c782f79b6cbbd55edd4ffc88ad1854bbe239347f47cafeebe884f8",
   "evolution.py": "0e9f52092c317ba3a70b8adb97af48cdbb95bd7726862eb5a91f56fbcbc7bd18",
   "gate.py": "ae98b3234b330b78cd97d4f13be98b8babdfada8e3337b087ea1fa4c6c013ee0",
@@ -15,7 +15,7 @@
   "ontology.py": "398882d180af1e1741e34aa2dde133a9c61eadc5d76d4ad08a5d9583ef776da5",
   "review_queue.py": "61232262d02579041dd837b1f442cd640bfb9fcf9bff672cb1f399a2a0cd8572",
   "run_arms.py": "ae4c65528cba9f6173b0d92a63777b7ded449e3246918dceb0d29de859ee7118",
-  "stats_bootstrap.py": "596319b1106ac15eb452a251b1b926d5dda6952e6a929259188db20fd143e562",
+  "stats_bootstrap.py": "49bbe6b7d7b9fcc9f8c7bbffe377a9273c48a90ec2c01186163087a7fc5656af",
   "verify_all.py": "d644c6bb23ac4b2739ab26b0a9e528b73fd4a3d16f639dbf8b01244a106f732f"
  },
  "counts": {
@@ -39,7 +39,7 @@
   "evidence_arm_a.jsonl": "87eee2c11c1279cc9f71eb7605fbd615014ad61fb1ee92c208e296b05e72db97",
   "facts.jsonl": "1ad751ea3f3ddb4d2c57b196b840e3d449e4b6a55958a8d30ccb19674894d50e",
   "index.html": "5adb58c85e6cabdfc265638cdedee7bf15497d9697f94a062607734b51d0bf73",
-  "metrics.json": "777aa5e93ed3186968790fc1ef16cda4a7796385252468e0911c3a28bab7d756"
+  "metrics.json": "c550aade9b6ad2b8f2ebfab8d11901bc406c8994400156a585fff42f4cc6d5b7"
  },
  "ruleset_version": "arm-a-rules-v1",
  "snapshot_id": "84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff"

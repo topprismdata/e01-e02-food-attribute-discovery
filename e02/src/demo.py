@@ -175,6 +175,9 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
     }
     metrics["brand_lexicon_size"] = len(lexicon) if lexicon else 0
     metrics["brand_lexicon_missing"] = lexicon is None
+    metrics["brand_lexicon_sha256"] = (
+        hashlib.sha256(open(KG_NODES_PATH, "rb").read()).hexdigest()
+        if lexicon is not None else None)
     snapshot["snapshot_id"] = snapshot_id
     ex_manifest = run_executor(snapshot, attrs, out_dir=os.path.join(out_dir, "executor"),
                                brand_lexicon=lexicon)

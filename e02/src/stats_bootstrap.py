@@ -42,7 +42,7 @@ def bootstrap_ci(pred_pairs, gold_pairs, iterations=1000, seed=20261212):
 
 
 def rare_event_upper(k, n):
-    """Clopper-Pearson 95% upper bound for k events in n trials (None if n==0)."""
+    """One-sided 95% upper bound for k events in n trials (alpha=0.05 for all k; None if n==0)."""
     if n == 0:
         return None
     if k == 0:
@@ -53,11 +53,19 @@ def rare_event_upper(k, n):
     for _ in range(80):
         mid = (lo + hi) / 2
         cdf = sum(math.comb(n, i) * mid ** i * (1 - mid) ** (n - i) for i in range(k + 1))
-        if cdf > 0.025:
+        if cdf > 0.05:
             lo = mid
         else:
             hi = mid
     return hi
+
+
+def _f1_counts(tp, pred_n, gold_n):
+    prec = tp / pred_n if pred_n else 0.0
+    rec = tp / gold_n if gold_n else 0.0
+    if prec + rec == 0:
+        return 0.0
+    return 2 * prec * rec / (prec + rec)
 
 
 def _f1_of(pred, gold):
@@ -84,13 +92,18 @@ def paired_f1_diff_ci(pred_a, pred_b, gold, iterations=1000, seed=20261212):
     rng = random.Random(seed)
     diffs = []
     for _ in range(iterations):
-        pa, pb, pg = set(), set(), set()
+        ta = tb = pa = pb = gn = 0
         for _i in range(len(products)):
             pid = rng.choice(products)
-            pa.update((pid, a) for a in by_a.get(pid, set()))
-            pb.update((pid, a) for a in by_b.get(pid, set()))
-            pg.update((pid, a) for a in by_g.get(pid, set()))
-        diffs.append(_f1_of(pa, pg) - _f1_of(pb, pg))
+            ga = by_g.get(pid, set())
+            aa = by_a.get(pid, set())
+            bb = by_b.get(pid, set())
+            ta += len(aa & ga)
+            tb += len(bb & ga)
+            pa += len(aa)
+            pb += len(bb)
+            gn += len(ga)
+        diffs.append(_f1_counts(ta, pa, gn) - _f1_counts(tb, pb, gn))
     ordered = sorted(diffs)
     n = len(ordered)
     ci = [ordered[int(0.025 * n)], ordered[min(n - 1, int(0.975 * n))]]

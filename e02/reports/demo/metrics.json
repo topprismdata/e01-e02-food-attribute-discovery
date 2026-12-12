@@ -16,6 +16,7 @@
   "seed": 20261212
  },
  "brand_lexicon_missing": false,
+ "brand_lexicon_sha256": "f8af1ba9dd326cd68fccd4343f6ab310d8eb99fd88dda4138579f4acf32e45cd",
  "brand_lexicon_size": 12810,
  "demo_status": "DEV_NOT_FORMAL",
  "evaluate_asserted": {
