@@ -1,10 +1,11 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 from ontology import (load_ontology, adapt_ontology, scored_attribute_ids,
                       is_applicable, parent_of, children_of, build_adapter_report)
 
-REFN = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE = r"D:/projects/e01/reference_normative_freeze.json"
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 
 class TestScoring(unittest.TestCase):
     def setUp(self):

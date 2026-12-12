@@ -1,11 +1,12 @@
 import inspect, json, os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 from ingest import build_snapshot
 from ontology import load_ontology, adapt_ontology
 from arms_bc import ArmConfig, DemoLocalProvider, build_messages, run_arm
 
-REFN = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE = r"D:/projects/e01/reference_normative_freeze.json"
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 
 ROWS = [
     {"product_id": "P1.PH", "product_name": "Alpha Milk 500g",

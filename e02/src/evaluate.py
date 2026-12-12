@@ -4,10 +4,10 @@ from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import convert, scored_attribute_ids
+    from ontology import DIMENSION_BY_UNIT, convert, scored_attribute_ids
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import convert, scored_attribute_ids
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert, scored_attribute_ids
 
 _NUM_RE = re.compile(r"(\d+(?:\.\d+)?)\s*([A-Za-z%]+)?")
 _UNIT_NORM = {"g": "g", "kg": "kg", "mg": "mg", "ml": "mL", "l": "L",
@@ -30,6 +30,8 @@ def _first_number(text):
 
 
 def _compatible(fact, gold, attrs):
+    if fact.get("product_id") != gold.get("product_id"):
+        return False
     if fact.get("attribute_id") != gold.get("attribute_id"):
         return False
     if gold.get("subject_id") and fact.get("subject_id") != gold.get("subject_id"):
@@ -59,8 +61,6 @@ def _compatible(fact, gold, attrs):
         if t == "TEXT":
             return str(val.get("text") or "") == str(span or "")
     raw = fact.get("raw_value")
-    if raw is not None and span is not None and str(raw) == str(span):
-        return True
     fn_norm = fact.get("normalized_value")
     gn_norm = gold.get("normalized_value")
     if fn_norm is not None and gn_norm is not None:
@@ -68,9 +68,23 @@ def _compatible(fact, gold, attrs):
             return Decimal(str(fn_norm)) == Decimal(str(gn_norm))
         except (InvalidOperation, ValueError):
             return False
-    fn, fu = _first_number(raw)
+    if fn_norm is None and raw is not None and span is not None and str(raw) == str(span):
+        return True
     gn, gu = _first_number(span)
-    if fn is None or gn is None:
+    if gn is None:
+        return False
+    if fn_norm is not None:
+        if gu is not None and fact.get("unit"):
+            dim = DIMENSION_BY_UNIT.get(gu)
+            if dim is None:
+                return False
+            conv, _r = convert(str(gn), gu, fact["unit"], dim)
+            if conv is None:
+                return False
+            return Decimal(conv) == Decimal(str(fn_norm))
+        return gn == Decimal(str(fn_norm))
+    fn, fu = _first_number(raw)
+    if fn is None:
         return False
     if fu is not None and gu is not None and fu != gu:
         if attrs:
@@ -150,17 +164,29 @@ def evaluate_facts(facts, ref_rows, attrs=None):
             return ("NUM", str(n.normalize()), u)
         return ("TXT", str(row.get("source_span") or "").strip().lower())
 
+    def _gold_basis_key(row):
+        gb = row.get("basis")
+        if isinstance(gb, dict):
+            return (gb.get("kind"), str(gb.get("quantity")), gb.get("unit"))
+        low = str(row.get("source_span") or "").lower()
+        if "per 100" in low:
+            return ("PER_100G_OR_100ML", "100", "")
+        if "per serving" in low:
+            return ("PER_SERVING", "1", "serving")
+        return ("PER_PACKAGE", "1", "package")
+
     units_map = {}
     for r in gold:
-        key = (r["product_id"], r["attribute_id"], _gold_value_key(r))
+        key = (r["product_id"], r["attribute_id"], r.get("subject_id") or "",
+               _gold_basis_key(r), _gold_value_key(r))
         units_map.setdefault(key, []).append(r)
     unit_reps = []
-    for key in sorted(units_map, key=lambda k: (k[0], k[1], str(k[2]))):
+    for key in sorted(units_map, key=lambda k: (k[0], k[1], k[2], str(k[3]), str(k[4]))):
         rows_sorted = sorted(units_map[key],
                              key=lambda r: (str(r.get("source_span") or ""), r.get("span_start") or 0))
         unit_reps.append(rows_sorted[0])
     gold_units = len(unit_reps)
-    gold_pairs = len({(p, a) for p, a, _v in units_map})
+    gold_pairs = len({(k[0], k[1]) for k in units_map})
     left_sorted = sorted(asserted, key=lambda f: str(f.get("fact_id") or ""))
     tp = _max_matching_size(left_sorted, unit_reps, attrs)
     precision = tp / len(asserted) if asserted else None

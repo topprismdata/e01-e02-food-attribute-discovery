@@ -32,10 +32,13 @@ def family_key(row):
     return "-".join(toks) + "@" + _market(row.get("product_id") or "")
 
 
-def build_cohort(rows, seed=20261212, exclude_ids=None):
+def build_cohort(rows, seed=20261212, exclude_ids=None, history_rows=None):
     excluded = set(exclude_ids or [])
     excluded_contaminated = []
     token_sets = {row["product_id"]: set(_tokens(row)) for row in rows}
+    for hrow in history_rows or []:
+        excluded.add(hrow["product_id"])
+        token_sets.setdefault(hrow["product_id"], set()).update(_tokens(hrow))
     parent = {pid: pid for pid in token_sets}
 
     def find(x):
@@ -93,6 +96,7 @@ def main(argv=None):
     ap.add_argument("--snapshot-dir", default=r"D:/projects/e02/reports/snapshot_cohort80")
     ap.add_argument("--out", default=r"D:/projects/e02/reports/cohort_manifest_e02.json")
     ap.add_argument("--exclude-cohort", help="E01-style manifest JSON whose dev/eval ids are excluded wholesale")
+    ap.add_argument("--history-snapshot-dir", help="snapshot dir whose titles contaminate joined components")
     args = ap.parse_args(argv)
     titles = {}
     with open(os.path.join(args.snapshot_dir, "source_records.jsonl"), encoding="utf-8") as fh:
@@ -108,7 +112,18 @@ def main(argv=None):
             prior = json.load(fh)
         raw_ids = list(prior.get("dev", [])) + list(prior.get("eval", []))
         exclude_ids = {(x["product_id"] if isinstance(x, dict) else x) for x in raw_ids}
-    manifest = build_cohort(rows, exclude_ids=exclude_ids)
+    history_rows = None
+    if args.history_snapshot_dir:
+        htitles = {}
+        with open(os.path.join(args.history_snapshot_dir, "source_records.jsonl"), encoding="utf-8") as fh:
+            for line in fh:
+                if line.strip():
+                    rec = json.loads(line)
+                    if rec.get("source_field") == "title":
+                        htitles[rec["product_id"]] = rec["raw_text"]
+        history_rows = [{"product_id": pid, "product_name": htitles.get(pid, "")}
+                        for pid in sorted(htitles)]
+    manifest = build_cohort(rows, exclude_ids=exclude_ids, history_rows=history_rows)
     dev, ev, stress = set(manifest["dev"]), set(manifest["eval"]), set(manifest["stress"])
     assert not (dev & ev) and not (dev & stress) and not (ev & stress)
     os.makedirs(os.path.dirname(args.out), exist_ok=True)

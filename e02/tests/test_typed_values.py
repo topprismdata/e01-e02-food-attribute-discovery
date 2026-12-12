@@ -1,5 +1,8 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 from ingest import build_snapshot
 from ontology import load_ontology, adapt_ontology
 from arm_a import extract_facts
@@ -42,8 +45,8 @@ class TestTypedValues(unittest.TestCase):
 
     def test_arm_a_emits_typed_asserted_claims(self):
         attrs = adapt_ontology(load_ontology(
-            r"D:/projects/e01/reference_normative.jsonl",
-            r"D:/projects/e01/reference_normative_freeze.json"))
+            str(ROOT / "e01" / "reference_normative.jsonl"),
+            str(ROOT / "e01" / "reference_normative_freeze.json")))
         rows = [{"product_id": "P1.PH", "product_name": "Acme Strawberry Milk 500g",
                  "description": "Sugar Free drink", "specifications": "Ingredients: milk, sugar"}]
         facts, _ev, _log = extract_facts(build_snapshot(rows), attrs,
@@ -56,6 +59,28 @@ class TestTypedValues(unittest.TestCase):
         self.assertEqual(by_attr["food.ingredients"]["value"]["type"], "TEXT")
         for f in facts:
             self.assertEqual(validate_record(f, "candidate_fact"), [], f["fact_id"])
+
+    def test_ontology_type_mismatch(self):
+        from ontology import validate_typed_value
+        attrs = adapt_ontology(load_ontology(REFN, FREEZE))
+        prot = {"attribute_id": "food.protein", "normalized_value": None,
+                "value": {"type": "BOOLEAN", "value": True}}
+        self.assertIn("ONTOLOGY_TYPE_MISMATCH", validate_typed_value(prot, attrs))
+        brand = {"attribute_id": "food.brand", "normalized_value": "500",
+                 "value": {"type": "DECIMAL", "decimal": "500"}}
+        self.assertIn("ONTOLOGY_TYPE_MISMATCH", validate_typed_value(brand, attrs))
+        ok = {"attribute_id": "food.protein", "normalized_value": "3",
+              "value": {"type": "DECIMAL", "decimal": "3"}}
+        self.assertEqual(validate_typed_value(ok, attrs), [])
+
+    def test_generic_flavor_keyword_is_partial(self):
+        attrs = adapt_ontology(load_ontology(REFN, FREEZE))
+        rows = [{"product_id": "P1.PH", "product_name": "Milk Flavour Drink 500g",
+                 "description": "", "specifications": ""}]
+        facts, _ev, _log = extract_facts(build_snapshot(rows), attrs)
+        flavor = [f for f in facts if f["attribute_id"] == "food.flavor"]
+        self.assertTrue(flavor)
+        self.assertEqual(flavor[0]["status"], "PARTIAL")
 
 if __name__ == "__main__":
     unittest.main()

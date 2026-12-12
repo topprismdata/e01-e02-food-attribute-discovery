@@ -47,5 +47,16 @@ class TestCohort(unittest.TestCase):
         splits = {s for s in ("dev", "eval", "stress") if set(fam) & set(m[s])}
         self.assertEqual(len(splits), 1)
 
+    def test_history_joint_graph_excludes_variants(self):
+        rows = [
+            {"product_id": "N9.PH", "product_name": "Alpha Milk Chocolate Drink 500g"},
+            {"product_id": "N3.PH", "product_name": "Beta Tea Bags"},
+        ]
+        history = [{"product_id": "H1.PH", "product_name": "Alpha Milk Chocolate 250g"}]
+        m = build_cohort(rows, history_rows=history)
+        remaining = set(m["dev"]) | set(m["eval"]) | set(m["stress"])
+        self.assertEqual(remaining, {"N3.PH"})
+        self.assertIn("N9.PH", m["excluded_contaminated"])
+
 if __name__ == "__main__":
     unittest.main()

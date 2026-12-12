@@ -5,10 +5,10 @@ from decimal import Decimal, InvalidOperation
 
 try:
     from contract_validator import validate_record
-    from ontology import DIMENSION_BY_UNIT, convert
+    from ontology import DIMENSION_BY_UNIT, convert, validate_typed_value
 except ImportError:
     from e02.src.contract_validator import validate_record
-    from e02.src.ontology import DIMENSION_BY_UNIT, convert
+    from e02.src.ontology import DIMENSION_BY_UNIT, convert, validate_typed_value
 
 CLAIM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
                "food.lactose_claim", "food.dietary_claim"}
@@ -82,7 +82,10 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                         reasons.append("MILK_SOURCE_UNRESOLVED")
                 if attr in CLAIM_ATTRS and ("does not contain" in window or "不含" in window):
                     reasons.append("NEGATED_CLAIM")
-                if fact.get("normalized_value") is not None:
+                _eff = fact.get("normalized_value")
+                if _eff is None and isinstance(fact.get("value"), dict) and fact["value"].get("type") == "DECIMAL":
+                    _eff = fact["value"].get("decimal")
+                if _eff is not None:
                     _nm = re.search(r"(\d+(?:\.\d+)?)\s*([A-Za-z%]+)?", ev.get("quote") or "")
                     if _nm is not None:
                         _qn = Decimal(_nm.group(1))
@@ -100,7 +103,7 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                                 _expected = Decimal(_conv) if _conv is not None else None
                         else:
                             _expected = _qn
-                        if _expected is not None and _expected != Decimal(str(fact["normalized_value"])):
+                        if _expected is not None and _expected != Decimal(str(_eff)):
                             reasons.append("VALUE_UNSUPPORTED")
         if subj_by_id is not None:
             subj = subj_by_id.get(fact.get("subject_id"))
@@ -110,6 +113,8 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 reasons.append("SUBJECT_PRODUCT_MISMATCH")
             elif subj.get("subject_kind") != fact.get("subject_kind"):
                 reasons.append("SUBJECT_KIND_MISMATCH")
+        if attrs is not None and validate_typed_value(fact, attrs):
+            reasons.append("ONTOLOGY_TYPE_MISMATCH")
         if attrs is not None and fact.get("normalized_value") is not None:
             rec = attrs.get(fact.get("attribute_id")) or {}
             dim = rec.get("dimension")
@@ -147,3 +152,34 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
         for fid in sorted(conflict_ids):
             rejected.append({"fact_id": fid, "reasons": ["CONFLICT_VALUE"]})
     return kept, rejected
+
+
+def gate_tiers(facts, evidence_records, source_records, subjects=None, attrs=None):
+    kept, rejected = gate_facts(facts, evidence_records, source_records,
+                                subjects=subjects, attrs=attrs)
+    ev_by_id = {e["evidence_id"]: e for e in evidence_records}
+    src_by_id = {s["source_id"]: s for s in source_records}
+    publish = []
+    review = []
+    for fact in kept:
+        reasons = []
+        if fact.get("status") != "ASSERTED":
+            reasons.append("NOT_ASSERTED")
+        ev_ids = fact.get("evidence_ids") or []
+        ev = ev_by_id.get(ev_ids[0]) if ev_ids else None
+        if ev is not None:
+            src = src_by_id.get(ev.get("source_id"))
+            if src is not None and isinstance(ev.get("start"), int):
+                window = _window(src["raw_text"], ev["start"], ev["end"]).lower()
+                basis = fact.get("basis") or {}
+                if "per 100" in window and basis.get("kind") != "PER_100G_OR_100ML":
+                    reasons.append("BASIS_CONTEXT_AMBIGUOUS")
+                if "per serving" in window and basis.get("kind") == "PER_100G_OR_100ML":
+                    reasons.append("BASIS_CONTEXT_AMBIGUOUS")
+                if fact.get("normalized_value") is not None and re.search(r"\d", ev.get("quote") or "") is None:
+                    reasons.append("NUMERIC_SUPPORT_UNPARSEABLE")
+        if reasons:
+            review.append({"fact": fact, "reasons": sorted(set(reasons))})
+        else:
+            publish.append(fact)
+    return {"publish": publish, "review": review, "block": rejected}

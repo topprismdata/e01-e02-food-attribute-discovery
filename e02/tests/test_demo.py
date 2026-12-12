@@ -1,12 +1,13 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 from ingest import build_snapshot
 from ontology import load_ontology, adapt_ontology
 from arm_a import extract_facts
 from demo import score_facts
 
-REFN = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE = r"D:/projects/e01/reference_normative_freeze.json"
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 
 class TestDemoScoring(unittest.TestCase):
     def setUp(self):
@@ -50,12 +51,12 @@ class TestDemoScoring(unittest.TestCase):
         import tempfile
         from demo import run_demo
         with tempfile.TemporaryDirectory() as td:
-            run_demo(r"D:/projects/e02/reports/snapshot_cohort80",
-                     r"D:/projects/e01/reference_observable_evidence_final.jsonl", td)
+            run_demo(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                     str(ROOT / "e01" / "reference_observable_evidence_final.jsonl"), td)
             page = open(os.path.join(td, "index.html"), encoding="utf-8").read()
             self.assertIn("DEV_NOT_FORMAL", page)
             import json as _j
-            snap_id = _j.load(open(r"D:/projects/e02/reports/snapshot_cohort80/snapshot_manifest.json",
+            snap_id = _j.load(open(str(ROOT / "e02" / "reports" / "snapshot_cohort80" / "snapshot_manifest.json"),
                                    encoding="utf-8"))["snapshot_id"]
             self.assertIn(snap_id[:8], page)
 
@@ -63,8 +64,8 @@ class TestDemoScoring(unittest.TestCase):
         import hashlib, json, tempfile
         from demo import run_demo
         with tempfile.TemporaryDirectory() as td:
-            run_demo(r"D:/projects/e02/reports/snapshot_cohort80",
-                     r"D:/projects/e01/reference_observable_evidence_final.jsonl", td)
+            run_demo(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                     str(ROOT / "e01" / "reference_observable_evidence_final.jsonl"), td)
             man = json.load(open(os.path.join(td, "run_manifest.json"), encoding="utf-8"))
             self.assertEqual(man["demo_status"], "DEV_NOT_FORMAL")
             facts_path = os.path.join(td, "facts.jsonl")
@@ -81,8 +82,8 @@ class TestDemoScoring(unittest.TestCase):
         from run_arms import verify_sealed
         import json as _json
         with tempfile.TemporaryDirectory() as td:
-            run_demo(r"D:/projects/e02/reports/snapshot_cohort80",
-                     r"D:/projects/e01/reference_observable_evidence_final.jsonl", td)
+            run_demo(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                     str(ROOT / "e01" / "reference_observable_evidence_final.jsonl"), td)
             ex_dir = os.path.join(td, "executor")
             man = _json.load(open(os.path.join(ex_dir, "run_manifest.json"), encoding="utf-8"))
             self.assertTrue(verify_sealed(man, ex_dir))

@@ -162,6 +162,27 @@ def adapt_ontology(bundle):
             for aid, entry in sorted(bundle["attributes"].items())}
 
 
+def validate_typed_value(fact, attrs):
+    """Ontology-level check: typed value kind must fit the attribute data_type."""
+    val = fact.get("value")
+    if val is None:
+        return []
+    rec = attrs.get(fact.get("attribute_id")) or {}
+    data_type = rec.get("value_type")
+    allowed = {
+        "Decimal": {"DECIMAL"},
+        "Integer": {"DECIMAL"},
+        "Text": {"TEXT", "ENUM", "ENTITY_REF"},
+        "Enum": {"ENUM"},
+    }
+    t = val.get("type") if isinstance(val, dict) else None
+    if data_type in allowed:
+        return [] if t in allowed[data_type] else ["ONTOLOGY_TYPE_MISMATCH"]
+    if t in ("BOOLEAN", "RANGE", "SET"):
+        return ["ONTOLOGY_TYPE_MISMATCH"]
+    return []
+
+
 CONVERSION_FACTORS = {
     "mass": {"mg": Decimal("0.001"), "g": Decimal("1"), "kg": Decimal("1000")},
     "volume": {"mL": Decimal("1"), "L": Decimal("1000")},

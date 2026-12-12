@@ -113,12 +113,20 @@ class _FakeMatch:
 
 CLAIM_ENUM_ATTRS = {"food.sugar_claim", "food.fat_claim", "food.caffeine_claim",
                     "food.lactose_claim", "food.dietary_claim",
-                    "food.flavor", "food.milk_flavor"}
+                    "food.flavor", "food.milk_flavor", "food.form"}
+
+
+FLAVOR_TOKENS = {"strawberry", "chocolate", "vanilla", "coffee", "mango", "lemon",
+                 "grape", "apple", "banana", "cheese", "curry", "matcha",
+                 "caramel", "coconut", "taro", "melon", "peach", "orange",
+                 "lychee", "pandan"}
 
 
 def _claim_value(attr_id, match):
     text = match.group(0)
     slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-") or "present"
+    if attr_id in ("food.flavor", "food.milk_flavor") and slug not in FLAVOR_TOKENS:
+        return {"type": "TEXT", "text": text}
     if attr_id in CLAIM_ENUM_ATTRS:
         return {"type": "ENUM", "canonical_id": slug}
     return {"type": "TEXT", "text": text}
@@ -161,7 +169,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "discovery_method": "arm_a:" + RULESET_VERSION,
             "source_group": "snapshot",
         })
-        status = "ASSERTED" if normalized is not None or value is not None else "PARTIAL"
+        complete_typed = value is not None and value.get("type") != "TEXT"
+        status = "ASSERTED" if normalized is not None or complete_typed else "PARTIAL"
         facts.append({
             "schema_version": "e02-draft-0.1",
             "created_version": RULESET_VERSION,
@@ -185,7 +194,7 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "source_assertor": "arm_a",
             "valid_time": None,
             "status": status,
-            "unknown_reasons": [] if value is not None else reasons,
+            "unknown_reasons": [] if status == "ASSERTED" else (reasons or ["PARTIAL_TYPED_VALUE"]),
             "value": value,
             "evidence_links": [{"evidence_id": evid, "relation": "SUPPORTS"}],
         })

@@ -1,12 +1,13 @@
 import copy, os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 from ingest import build_snapshot
 from ontology import load_ontology, adapt_ontology
 from arm_a import extract_facts
 from evaluate import evaluate_facts
 
-REFN = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE = r"D:/projects/e01/reference_normative_freeze.json"
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 
 def setup_facts(rows):
     attrs = adapt_ontology(load_ontology(REFN, FREEZE))
@@ -101,6 +102,55 @@ class TestEvaluate(unittest.TestCase):
         m = evaluate_facts(facts, ref, self.attrs)
         self.assertGreaterEqual(m["abstentions"], 1)
         self.assertEqual(m["asserted_pred"], 2)
+
+    def test_cross_product_swap_no_match(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred_b = copy.deepcopy(net)
+        pred_b["fact_id"] = "FA-P2"
+        pred_b["product_id"] = "P2.PH"
+        pred_b["subject_id"] = "P2.PH:PRODUCT"
+        pred_b["normalized_value"] = "999"
+        pred_b["value"] = {"type": "DECIMAL", "decimal": "999"}
+        ref = [
+            {"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "999g"},
+            {"product_id": "P2.PH", "attribute_id": "food.net_mass", "source_span": "500g"},
+        ]
+        m = evaluate_facts([net, pred_b], ref, self.attrs)
+        self.assertEqual(m["tp"], 0)
+
+    def test_same_value_different_subjects_are_two_units(self):
+        _a, facts = setup_facts([{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                                  "description": "", "specifications": "Protein 3.2g per 100g"}])
+        prot = [f for f in facts if f["attribute_id"] == "food.protein"][0]
+        gold_a = dict(prot); gold_a["subject_id"] = "P1.PH:PKG_A"
+        gold_b = dict(prot); gold_b["subject_id"] = "P1.PH:PKG_B"
+        pred_a = dict(prot); pred_a["subject_id"] = "P1.PH:PKG_A"
+        pred_b = dict(prot); pred_b["fact_id"] = "FX-B"; pred_b["subject_id"] = "P1.PH:PKG_B"
+        m = evaluate_facts([pred_a, pred_b], [gold_a, gold_b], self.attrs)
+        self.assertEqual(m["gold_units"], 2)
+        self.assertEqual(m["tp"], 2)
+
+    def test_same_value_different_basis_are_two_units(self):
+        _a, facts = setup_facts([{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                                  "description": "", "specifications": "Protein 3.2g per 100g"}])
+        prot = [f for f in facts if f["attribute_id"] == "food.protein"][0]
+        gold_a = dict(prot)
+        gold_b = dict(prot)
+        gold_b["basis"] = {"kind": "PER_SERVING", "quantity": "1", "unit": "serving"}
+        pred_a = dict(prot)
+        pred_b = dict(prot); pred_b["fact_id"] = "FX-B"
+        pred_b["basis"] = {"kind": "PER_SERVING", "quantity": "1", "unit": "serving"}
+        m = evaluate_facts([pred_a, pred_b], [gold_a, gold_b], self.attrs)
+        self.assertEqual(m["gold_units"], 2)
+        self.assertEqual(m["tp"], 2)
+
+    def test_raw_correct_but_normalized_wrong_no_match(self):
+        net = [copy.deepcopy(f) for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        net["normalized_value"] = "600"
+        net["value"] = {"type": "DECIMAL", "decimal": "600"}
+        ref = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        m = evaluate_facts([net], ref, self.attrs)
+        self.assertEqual(m["tp"], 0)
 
 if __name__ == "__main__":
     unittest.main()

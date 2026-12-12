@@ -1,12 +1,13 @@
 import copy, json, os, sys, unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+ROOT = __import__("pathlib").Path(__file__).resolve().parents[2]
 from ingest import build_snapshot
 from ontology import load_ontology, adapt_ontology
 from arm_a import extract_facts
-from gate import gate_facts
+from gate import gate_facts, gate_tiers
 
-REFN = r"D:/projects/e01/reference_normative.jsonl"
-FREEZE = r"D:/projects/e01/reference_normative_freeze.json"
+REFN = str(ROOT / "e01" / "reference_normative.jsonl")
+FREEZE = str(ROOT / "e01" / "reference_normative_freeze.json")
 
 def extract(rows):
     attrs = adapt_ontology(load_ontology(REFN, FREEZE))
@@ -179,6 +180,36 @@ class TestGateSemantic(unittest.TestCase):
         kept, rejected = gate_facts(tampered, ev, snap["source_records"],
                                     subjects=snap["subjects"], attrs=attrs)
         self.assertTrue(any("MILK_SOURCE" in str(r["reasons"]) for r in rejected))
+
+    def test_e2_typed_decimal_cannot_bypass(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                 "description": "", "specifications": "Protein 3g"}]
+        snap, attrs, facts, ev = extract(rows)
+        tampered = copy.deepcopy(facts)
+        for f in tampered:
+            if f["attribute_id"] == "food.protein":
+                f["normalized_value"] = None
+                f["value"] = {"type": "DECIMAL", "decimal": "30"}
+        kept, rejected = gate_facts(tampered, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        self.assertTrue(any("VALUE_UNSUPPORTED" in str(r["reasons"]) for r in rejected))
+
+    def test_gate_tiers_publish_review_block(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk 500g",
+                 "description": "Sugar Free drink", "specifications": "Ingredients: milk, sugar"}]
+        snap, attrs, facts, ev = extract(rows)
+        ev_bad = copy.deepcopy(ev)
+        sugar = [f for f in facts if f["attribute_id"] == "food.sugar_claim"][0]
+        for e in ev_bad:
+            if e["evidence_id"] == sugar["evidence_ids"][0]:
+                e["quote"] = "tampered"
+        tiers = gate_tiers(facts, ev_bad, snap["source_records"],
+                           subjects=snap["subjects"], attrs=attrs)
+        publish_attrs = {f["attribute_id"] for f in tiers["publish"]}
+        review_attrs = {r["fact"]["attribute_id"] for r in tiers["review"]}
+        self.assertIn("food.net_mass", publish_attrs)
+        self.assertIn("food.ingredients", review_attrs)
+        self.assertTrue(tiers["block"])
 
 if __name__ == "__main__":
     unittest.main()

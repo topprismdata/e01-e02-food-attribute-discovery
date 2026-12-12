@@ -8,7 +8,7 @@ import os
 
 try:
     from arm_a import extract_facts
-    from gate import gate_facts
+    from gate import gate_facts, gate_tiers
     from ontology import adapt_ontology, load_ontology, scored_attribute_ids
     from run_arms import run_executor, verify_sealed
     from evaluate import evaluate_facts
@@ -16,7 +16,7 @@ try:
     from stats_bootstrap import bootstrap_ci
 except ImportError:  # package run as e02.src.demo
     from e02.src.arm_a import extract_facts
-    from e02.src.gate import gate_facts
+    from e02.src.gate import gate_facts, gate_tiers
     from e02.src.ontology import adapt_ontology, load_ontology, scored_attribute_ids
     from e02.src.run_arms import run_executor, verify_sealed
     from e02.src.evaluate import evaluate_facts
@@ -150,12 +150,16 @@ def run_demo(snapshot_dir, ref_evidence_path, out_dir):
     facts, evidence, log = extract_facts(snapshot, attrs, brand_lexicon=lexicon)
     ref_rows = _load_jsonl(ref_evidence_path)
     metrics = score_facts(facts, ref_rows)
-    gated, rejected = gate_facts(facts, evidence, snapshot["source_records"],
-                                 subjects=snapshot["subjects"], attrs=attrs)
+    tiers = gate_tiers(facts, evidence, snapshot["source_records"],
+                       subjects=snapshot["subjects"], attrs=attrs)
+    gated = tiers["publish"]
+    rejected = tiers["block"]
     gated_metrics = score_facts(gated, ref_rows)
     metrics["gate"] = {
         "kept": len(gated),
         "rejected": len(rejected),
+        "tiers": {"publish": len(tiers["publish"]), "review": len(tiers["review"]),
+                  "block": len(tiers["block"])},
         "gated_precision": gated_metrics["precision"],
         "gated_recall": gated_metrics["recall"],
         "gated_f1": gated_metrics["f1"],
