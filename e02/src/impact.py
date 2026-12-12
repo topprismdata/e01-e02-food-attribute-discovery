@@ -1,0 +1,113 @@
+"""E02-F T21 dependency impact analysis: closure, incremental vs full oracle, channel view."""
+try:
+    from ontology import STRUCTURAL_PARENTS, children_of, parent_of, scored_attribute_ids
+except ImportError:
+    from e02.src.ontology import STRUCTURAL_PARENTS, children_of, parent_of, scored_attribute_ids
+
+
+def dependency_closure(attrs, changed_ids, constraints=None):
+    closure = set(changed_ids)
+    partners = {}
+    for c in constraints or []:
+        partners.setdefault(c["source_attribute_id"], set()).add(c["target_attribute_id"])
+        partners.setdefault(c["target_attribute_id"], set()).add(c["source_attribute_id"])
+    queue = list(changed_ids)
+    seen = set(changed_ids)
+    while queue:
+        aid = queue.pop()
+        neighbours = set(partners.get(aid, set()))
+        parent = parent_of(aid)
+        if parent:
+            neighbours.add(parent)
+        neighbours.update(children_of(aid))
+        for nb in neighbours:
+            if nb not in seen:
+                seen.add(nb)
+                closure.add(nb)
+                queue.append(nb)
+    return sorted(closure)
+
+
+def _structural_parents(attrs):
+    from_records = {
+        aid for aid, rec in (attrs or {}).items()
+        if ((rec.get("state_policy") or {}).get("scoring_policy") == "STRUCTURAL_ONLY")
+    }
+    return set(STRUCTURAL_PARENTS) | from_records
+
+
+def oracle_scored(attrs, facts_by_product):
+    """Independent full recomputation (does not call ontology.scored_attribute_ids)."""
+    structural = _structural_parents(attrs)
+    out = {}
+    for pid in sorted(facts_by_product):
+        attrs_seen = {f["attribute_id"] for f in facts_by_product[pid]}
+        out[pid] = sorted(a for a in attrs_seen if a not in structural)
+    return out
+
+
+def production_scored(facts_by_product):
+    out = {}
+    for pid in sorted(facts_by_product):
+        attr_list = [f["attribute_id"] for f in facts_by_product[pid]]
+        out[pid] = sorted(set(scored_attribute_ids(attr_list)))
+    return out
+
+
+def build_channel_view(scored_by_product, facts_by_product):
+    view = {}
+    for pid in sorted(scored_by_product):
+        by_attr = {}
+        for f in sorted(facts_by_product.get(pid, []), key=lambda x: str(x.get("fact_id") or "")):
+            by_attr.setdefault(f["attribute_id"], f.get("normalized_value"))
+        view[pid] = {aid: by_attr.get(aid) for aid in scored_by_product[pid]}
+    return view
+
+
+def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constraints=None):
+    all_ids = set(attrs_before) | set(attrs_after)
+    changed = sorted(aid for aid in all_ids if attrs_before.get(aid) != attrs_after.get(aid))
+    closure = dependency_closure(attrs_after, changed, constraints)
+    changed_set = set(changed)
+    affected = []
+    for product in products:
+        pid = product["product_id"]
+        ptype = product.get("product_type")
+        fact_attrs = {f["attribute_id"] for f in facts_by_product.get(pid, [])}
+        hit = False
+        for aid in closure:
+            before_app = aid in attrs_before and ptype in (attrs_before[aid].get("applicability") or [])
+            after_app = aid in attrs_after and ptype in (attrs_after[aid].get("applicability") or [])
+            if before_app != after_app:
+                hit = True
+                break
+        if not hit and fact_attrs & changed_set:
+            hit = True
+        if hit:
+            affected.append(pid)
+    oracle = oracle_scored(attrs_after, facts_by_product)
+    previous = oracle_scored(attrs_before, facts_by_product)
+    incremental = dict(previous)
+    prod_after = production_scored(facts_by_product)
+    for pid in affected:
+        incremental[pid] = prod_after.get(pid, [])
+    channel_before = build_channel_view(previous, facts_by_product)
+    channel_after = build_channel_view(oracle, facts_by_product)
+    channel_changed = sorted(
+        pid for pid in set(channel_before) | set(channel_after)
+        if channel_before.get(pid) != channel_after.get(pid))
+    return {
+        "changed_attrs": changed,
+        "closure": closure,
+        "affected_product_ids": sorted(affected),
+        "oracle_scored": oracle,
+        "incremental_scored": incremental,
+        "incremental_equals_full": incremental == oracle,
+        "channel_changed_products": channel_changed,
+        "channel_before": channel_before,
+        "channel_after": channel_after,
+        "change_evidence": {
+            "changed_attrs": changed,
+            "affected_product_count": len(affected),
+        },
+    }

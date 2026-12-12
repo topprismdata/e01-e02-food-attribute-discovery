@@ -1,0 +1,70 @@
+import copy, os, sys, unittest
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
+from impact import analyze_impact, build_channel_view, dependency_closure
+
+def rec(aid, types, policy=None):
+    r = {"attribute_id": aid, "applicability": types, "version": "v1",
+         "definition": aid, "state_policy": policy or {}}
+    return r
+
+def attrs_before():
+    return {
+        "food.net_content": rec("food.net_content", ["dairy"], {"scoring_policy": "STRUCTURAL_ONLY"}),
+        "food.net_mass": rec("food.net_mass", ["dairy"]),
+        "food.volume": rec("food.volume", ["dairy"]),
+        "food.net_count": rec("food.net_count", ["dairy"]),
+        "food.brand": rec("food.brand", ["dairy", "snack_candy"]),
+        "food.total_weight": rec("food.total_weight", ["dairy"]),
+    }
+
+class TestImpact(unittest.TestCase):
+    def test_kt15_applicability_expansion_includes_new_products(self):
+        before = attrs_before()
+        after = copy.deepcopy(before)
+        after["food.net_mass"]["applicability"] = ["dairy", "snack_candy"]
+        after["food.net_mass"]["version"] = "v2"
+        products = [
+            {"product_id": "P1", "product_type": "dairy"},
+            {"product_id": "P2", "product_type": "snack_candy"},
+            {"product_id": "P3", "product_type": "beverage"},
+        ]
+        facts = {"P1": [{"attribute_id": "food.net_mass", "normalized_value": "500"}],
+                 "P2": [], "P3": [{"attribute_id": "food.net_content", "normalized_value": None}]}
+        report = analyze_impact(before, after, products, facts)
+        self.assertIn("P2", report["affected_product_ids"])
+        self.assertNotIn("P3", report["affected_product_ids"])
+        self.assertIn("food.net_content", report["closure"])
+        self.assertIn("food.volume", report["closure"])
+
+    def test_kt23_incremental_equals_full_oracle(self):
+        before = attrs_before()
+        after = copy.deepcopy(before)
+        after["food.net_mass"]["applicability"] = ["dairy", "snack_candy"]
+        after["food.net_mass"]["version"] = "v2"
+        products = [
+            {"product_id": "P1", "product_type": "dairy"},
+            {"product_id": "P2", "product_type": "snack_candy"},
+        ]
+        facts = {"P1": [{"attribute_id": "food.net_mass", "normalized_value": "500"},
+                        {"attribute_id": "food.net_content", "normalized_value": None}],
+                 "P2": [{"attribute_id": "food.net_mass", "normalized_value": "250"}]}
+        report = analyze_impact(before, after, products, facts)
+        self.assertTrue(report["incremental_equals_full"])
+        self.assertEqual(report["oracle_scored"], report["incremental_scored"])
+
+    def test_dependency_closure_via_constraints(self):
+        attrs = attrs_before()
+        closure = dependency_closure(attrs, ["food.total_weight"],
+                                     constraints=[{"source_attribute_id": "food.net_mass",
+                                                   "target_attribute_id": "food.total_weight"}])
+        self.assertIn("food.net_mass", closure)
+        self.assertIn("food.net_content", closure)
+
+    def test_channel_view_from_scored(self):
+        scored = {"P1": ["food.net_mass"]}
+        facts = {"P1": [{"attribute_id": "food.net_mass", "normalized_value": "500"}]}
+        view = build_channel_view(scored, facts)
+        self.assertEqual(view["P1"]["food.net_mass"], "500")
+
+if __name__ == "__main__":
+    unittest.main()
