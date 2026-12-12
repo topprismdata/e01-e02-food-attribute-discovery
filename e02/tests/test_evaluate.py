@@ -193,5 +193,12 @@ class TestEvaluate(unittest.TestCase):
                  "source_span": "500g", "normalized_value": "500"}]
         self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
 
+    def test_legacy_normalized_without_unit_vs_unit_span_no_match(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["normalized_value"] = "500"; pred["unit"] = None; pred["value"] = None
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
+
 if __name__ == "__main__":
     unittest.main()

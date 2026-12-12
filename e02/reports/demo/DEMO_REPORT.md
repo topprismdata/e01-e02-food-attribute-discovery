@@ -5,13 +5,13 @@ Formal evaluation remains HOLD (REF-N expert review + owner signoff pending). De
 - snapshot_id: 84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff
 - ruleset: arm-a-rules-v1
 - facts: 415 (partial: 172)
-- gate tiers: publish 232 review 177 block 6 (gated P=0.8100 R=0.4696 F1=0.5945)
+- gate tiers: publish 238 review 177 block 0 (gated P=0.8107 R=0.4841 F1=0.6062)
 - TP=262 pred_pairs=352 gold_pairs=345
 - precision=0.7443 recall=0.7594 F1=0.7518
 - value-level: TP=134 P=0.3807 R=0.3884 F1=0.3845
 - bootstrap CI (1000x product-cluster): P [0.698, 0.789] R [0.698, 0.818] F1 [0.710, 0.790]
 - executor sealing: A facts=415 B facts=0 C facts=0 sealed_ok=True
-- review queue (blind): total=221 FP=38 FN=183 (verdict/reviewer/minutes intentionally empty)
+- review queue (blind): total=217 FP=39 FN=178 (verdict/reviewer/minutes intentionally empty)
 
 | attribute | tp | pred | gold | precision | recall |
 |---|---|---|---|---|---|

@@ -181,6 +181,8 @@ def run_arm(snapshot, attrs, provider, config):
                 ("%s|%s|%s|%d" % (pid, attr_id, evid, _serial)).encode("utf-8")).hexdigest()[:16])
             _sem_body = json.dumps([pid, item.get("subject_id"), attr_id, item.get("basis"),
                                     item.get("value"), item.get("normalized_value"),
+                                    item.get("unit"), item.get("qualifier"),
+                                    attrs[attr_id].get("version"),
                                     item.get("product_state")],
                                    sort_keys=True, ensure_ascii=False, default=str)
             _sem = hashlib.sha256(_sem_body.encode("utf-8")).hexdigest()[:16]
@@ -191,7 +193,9 @@ def run_arm(snapshot, attrs, provider, config):
                 "recorded_time": IMPORT_RECORDED_TIME,
                 "source_ref": "snapshot:%s" % pid,
                 "fact_id": "F%s-%s" % (config.arm, hashlib.sha256(
-                    ("%s|%s|%s" % (pid, attr_id, evid)).encode("utf-8")).hexdigest()[:16]),
+                    ("%s|%s|%s|%s|%s|%d" % (pid, item.get("subject_id"), attr_id,
+                                            json.dumps(item.get("basis"), sort_keys=True, default=str),
+                                            item.get("normalized_value"), _serial)).encode("utf-8")).hexdigest()[:16]),
                 "candidate_id": _cand,
                 "semantic_fact_key": _sem,
                 "product_id": pid,

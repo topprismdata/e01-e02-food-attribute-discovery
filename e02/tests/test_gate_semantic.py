@@ -286,5 +286,58 @@ class TestGateSemantic(unittest.TestCase):
                                     subjects=snap["subjects"], attrs=attrs)
         self.assertIn(prot["fact_id"], {r["fact_id"] for r in rejected})
 
+    def test_negation_in_other_field_does_not_block_halal(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Drink",
+                 "description": "", "specifications": "organic=[No], dietary_needs=[Halal]"}]
+        snap, attrs, facts, ev = extract(rows)
+        kept, rejected = gate_facts(facts, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        halal_rej = [r for r in rejected if r["fact_id"] in {f["fact_id"] for f in facts
+                                                             if f["attribute_id"] == "food.dietary_claim"}]
+        self.assertEqual([r for r in halal_rej if "NEGATED_CLAIM" in r["reasons"]], [])
+
+    def test_negation_far_before_brand_does_not_block(self):
+        rows = [{"product_id": "P1.PH", "product_name": "LCIF No Sugar Added Drink 500g",
+                 "description": "", "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        kept, rejected = gate_facts(facts, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        brand_rej = [r for r in rejected if "NEGATED_CLAIM" in r["reasons"]
+                     and r["fact_id"] in {f["fact_id"] for f in facts if f["attribute_id"] == "food.brand"}]
+        self.assertEqual(brand_rej, [])
+
+    def test_conflict_rejections_carry_candidate_identity(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk 500g and 600g",
+                 "description": "", "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        base = [f for f in facts if f["attribute_id"] == "food.net_mass"][0]
+        title_rec = [r for r in snap["source_records"] if r["source_field"] == "title"][0]
+        start = title_rec["raw_text"].index("500g")
+        ev2 = dict(ev[0]); ev2["evidence_id"] = "EV-ID2"
+        ev2["start"] = start; ev2["end"] = start + len("500g"); ev2["quote"] = "500g"
+        dup = copy.deepcopy(base)
+        dup["candidate_id"] = "CAND-TEST-2"
+        dup["normalized_value"] = None
+        dup["value"] = {"type": "DECIMAL", "decimal": "500"}
+        dup["evidence_ids"] = ["EV-ID2"]
+        dup["evidence_links"] = [{"evidence_id": "EV-ID2", "relation": "SUPPORTS"}]
+        kept, rejected = gate_facts(facts + [dup], list(ev) + [ev2], snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        cand_ids = {r.get("candidate_id") for r in rejected if "CONFLICT_VALUE" in r["reasons"]}
+        self.assertEqual(cand_ids, {base["candidate_id"], "CAND-TEST-2"})
+
+    def test_negation_before_measurement_does_not_block_brand(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Chia Pudding No Sugar Added 50g LCIF",
+                 "description": "", "specifications": ""}]
+        snap = build_snapshot(rows)
+        attrs = adapt_ontology(load_ontology(REFN, FREEZE))
+        facts, ev, _log = extract_facts(snap, attrs, brand_lexicon={"LCIF"})
+        kept, rejected = gate_facts(facts, ev, snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        brand_ids = {f["fact_id"] for f in facts if f["value"] and f["value"].get("entity_id") == "LCIF"}
+        self.assertTrue(brand_ids)
+        self.assertEqual([r for r in rejected if r["fact_id"] in brand_ids
+                          and "NEGATED_CLAIM" in r["reasons"]], [])
+
 if __name__ == "__main__":
     unittest.main()

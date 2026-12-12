@@ -131,6 +131,8 @@ def _compatible(fact, gold, attrs):
             if conv is None:
                 return False
             return Decimal(conv) == Decimal(str(fn_norm))
+        if gu is not None and not fact.get("unit"):
+            return False
         return gn == Decimal(str(fn_norm))
     fn, fu = _first_number(raw)
     if fn is None:

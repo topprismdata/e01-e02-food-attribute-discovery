@@ -137,6 +137,7 @@ class TestArmsBC(unittest.TestCase):
         self.assertNotEqual(result["facts"][0]["candidate_id"], result["facts"][1]["candidate_id"])
         self.assertNotEqual(result["facts"][0]["semantic_fact_key"],
                             result["facts"][1]["semantic_fact_key"])
+        self.assertNotEqual(result["facts"][0]["fact_id"], result["facts"][1]["fact_id"])
 
     def test_missing_occurrence_with_repeated_quote_rejected(self):
         rows = [{"product_id": "P1.PH", "product_name": "Milk 500g pack 500g",

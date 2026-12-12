@@ -335,21 +335,6 @@
   "verdict": null
  },
  {
-  "attribute_id": "food.dietary_claim",
-  "candidate_fact": null,
-  "kind": "FALSE_NEGATIVE",
-  "minutes": null,
-  "product_id": "1484985000.MY",
-  "product_texts": {
-   "description": "Find the unique taste of chocolate malt from Nestlé® MILO® breakfast cereals in a delicious and crispy cereal bar. Giving you the energy to go further with wholesome goodness of Nestlé® MILO®. • Made with Wholegrain • High in B Vitamins (B2,B3,B6,B9,B5) • High in Calcium and Iron • Source of Fibre and Protein",
-   "specifications": "{flavor=[Chocolate], storage_type_gr=[Cupboard], model=[NESTLE Official Store-12454199], brand=[Milo], organic=[No], dietary_needs=[Halal]}",
-   "title": "NESTLE MILO Chocolate Cereal Bar Multipack 4x23.5g"
-  },
-  "reviewer": null,
-  "task_id": "RQ-ab787afd27e0",
-  "verdict": null
- },
- {
   "attribute_id": "food.storage_conditions",
   "candidate_fact": null,
   "kind": "FALSE_NEGATIVE",
@@ -685,21 +670,6 @@
   "verdict": null
  },
  {
-  "attribute_id": "food.dietary_claim",
-  "candidate_fact": null,
-  "kind": "FALSE_NEGATIVE",
-  "minutes": null,
-  "product_id": "1912749036.PH",
-  "product_texts": {
-   "description": "𝗙𝗶𝗲𝘀𝘁𝗮 𝗖𝗼𝗰𝗼𝗻𝘂𝘁 𝗠𝗶𝗹𝗸 𝗣𝗼𝘄𝗱𝗲𝗿 Discover the Secret to Delicious Cooking with Fiesta – The Original Instant Gata Powder! ✅ Made from 100% Fresh Coconut ✅ Pure, Creamy, and Naturally Flavorful — just like freshly squeezed unang piga gata! 𝗪𝗵𝘆 𝗖𝗵𝗼𝗼𝘀𝗲 𝗙𝗶𝗲𝘀𝘁𝗮 𝗖𝗼𝗰𝗼𝗻𝘂𝘁 𝗠𝗶𝗹𝗸 𝗣𝗼𝘄𝗱𝗲𝗿? • Ingredients: Coconut Milk, Maltodextrin, Sodium Caseinate ➤ Contains food allergens: Coconut and Milk Protein • Rich creamy gata taste with the freshness of real coconuts • Instant gata in seconds – just dissolve in warm water • Long shelf life – no refrigeration needed • Convenient and easy to store • FDA Registration No.: FR-4000009717266 𝗣𝗲𝗿𝗳𝗲𝗰𝘁 𝗳𝗼𝗿: • Traditional Filipino favorites like: ➤ Adobo sa Gata, Ginataang Gulay, Bicol Express, Chicken Curry, Laing • Filipino desserts such as: ➤ Ice Cream, Yogurt, Maja Blanca, Biko, Ginataang Bilo-Bilo • Sauces and coconut-based beverages • Bakery and pastry recipes 𝗧𝗿𝘆 𝗧𝗵𝗶𝘀 𝗥𝗲𝗰𝗶𝗽𝗲: 𝗖𝗵𝗶𝗰𝗸𝗲𝗻 𝗔𝗱𝗼𝗯𝗼 𝘀𝗮 𝗚𝗮𝘁𝗮 Ingredients: • 2 tbsp Fiesta Romantika Coconut Cooking Oil • 800g chicken • 8 cloves of garlic, crushed • 6 bay leaves • 2 tsp whole black peppercorns • 1⁄2 cup vinegar • 1⁄4 cup soy sauce • 1 cup Fiesta Coconut Milk Powder • 1.5 tbsp brown sugar • Optional: Chicken bouillon cube Preparation: 1. In a big pot, heat oil. Add in chicken and fry for about 2-3 minutes. 2. Pour in soy sauce and vinegar and bring to a simmer. 3. Add in Fiesta coconut milk garlic, bay leaves and peppercorns. 4. Simmer until chicken is tender, about 20-25 minutes. 5. Add in chicken cube and brown sugar. 6. Cook until sauce reduces to desired thickness. Serve hot.",
-   "specifications": "{color_family=[White], pack_type=[Single], brand=[Fiesta], package_content=[Fiesta Coconut Milk Powder 40 grams], organic=[No], dietary_needs=[Halal], packaging_type=[Pouch]}",
-   "title": "Fiesta Coconut Milk Powder 40g | The Original Instant Gata"
-  },
-  "reviewer": null,
-  "task_id": "RQ-a3c547ad5846",
-  "verdict": null
- },
- {
   "attribute_id": "food.flavor",
   "candidate_fact": {
    "fact_id": "FA-75c388a75dbdd6fd",
@@ -887,21 +857,6 @@
   },
   "reviewer": null,
   "task_id": "RQ-6dc188eebaf9",
-  "verdict": null
- },
- {
-  "attribute_id": "food.dietary_claim",
-  "candidate_fact": null,
-  "kind": "FALSE_NEGATIVE",
-  "minutes": null,
-  "product_id": "2116028836.PH",
-  "product_texts": {
-   "description": "null",
-   "specifications": "{storage_type_gr=[Cupboard], pack_type=[Single], brand=[Heinz], Types_Of_Condiments=[Barbecue Sauce], package_content=[(TTHEE)Heinz Barbecue Sauce Chicken & Ribs- 580g], organic=[No], dietary_needs=[Halal], packaging_type=[Plastic bottles]}",
-   "title": "(TTHEE)Heinz Barbecue Sauce Chicken & Ribs - 580g"
-  },
-  "reviewer": null,
-  "task_id": "RQ-04d0ec655e47",
   "verdict": null
  },
  {
@@ -1767,21 +1722,6 @@
   },
   "reviewer": null,
   "task_id": "RQ-d1428ddb1b26",
-  "verdict": null
- },
- {
-  "attribute_id": "food.dietary_claim",
-  "candidate_fact": null,
-  "kind": "FALSE_NEGATIVE",
-  "minutes": null,
-  "product_id": "3470522713.SG",
-  "product_texts": {
-   "description": "Brand : EUROPOMELLA FROZEN BREADED MOZZARELLA CHEESE STICK 1KG. Singapore-based Phoon Huat Pte Ltd, founded in 1947, has grown into one of Singapore’s leading food suppliers. Specialising in manufacturing and supply of quality baking ingredients, tools and services for food services, consumer retail, artisan, and industrial bakeries.",
-   "specifications": "{brand=[RedMan], organic=[No], dietary_needs=[Gluten Free]}",
-   "title": "Frozen Breaded Mozzarella Cheese Stick 1Kg/EUROPOMELLA"
-  },
-  "reviewer": null,
-  "task_id": "RQ-72d75786c3b1",
   "verdict": null
  },
  {
@@ -3045,21 +2985,6 @@
   "verdict": null
  },
  {
-  "attribute_id": "food.caffeine_claim",
-  "candidate_fact": null,
-  "kind": "FALSE_NEGATIVE",
-  "minutes": null,
-  "product_id": "767944585.ID",
-  "product_texts": {
-   "description": "null",
-   "specifications": "{color_family=[Fluorescent Yellow], pack_type=[Single], Types_of_noodles=[Stick Noodle], packaging_type=[Bag], storage_type_gr=[Cupboard], country_origin_hb=[Indonesia], brand=[GL], organic=[No], dietary_needs=[Caffeine Free, Cholesterol Free, Gluten Free, HALAL, Low Sodium, Saturated Fat Free, Sugar Free, Trans fat Free]}",
-   "title": "Mie Medan GOMAK / Mie Lidi Kuning 1kg"
-  },
-  "reviewer": null,
-  "task_id": "RQ-8097f4af8702",
-  "verdict": null
- },
- {
   "attribute_id": "food.storage_conditions",
   "candidate_fact": null,
   "kind": "FALSE_NEGATIVE",
@@ -3407,6 +3332,26 @@
   },
   "reviewer": null,
   "task_id": "RQ-ff916212ccdf",
+  "verdict": null
+ },
+ {
+  "attribute_id": "food.brand",
+  "candidate_fact": {
+   "fact_id": "FA-cc9cacbb8daf5098",
+   "normalized_value": null,
+   "raw_value": "LCIF",
+   "status": "ASSERTED"
+  },
+  "kind": "FALSE_POSITIVE",
+  "minutes": null,
+  "product_id": "901910023.PH",
+  "product_texts": {
+   "description": "Welcome to LCIF (Let&#x27;s Get Back in Shape), your one-stop shop for healthy goodies designed to support low-carb, keto diets, and individuals with diabetes. At LCIF, we understand the importance of nourishing your body with wholesome ingredients while maintaining your desired lifestyle. We take pride in offering a wide range of premium products, including flour alternatives, nutritious juices, high-quality nuts, and chia seeds. Our carefully curated selection is crafted to cater to the unique dietary requirements of those following low-carb and keto regimens, as well as individuals managing diabetes. With a strong focus on quality, we source only the finest ingredients to ensure that every product delivers exceptional taste and maximum nutritional benefits. We prioritize the needs of our customers, providing them with healthy and delicious options to help them achieve their wellness goals. At LCIF, we believe that eating well should never mean sacrificing flavor or satisfaction. Our team of dedicated experts is passionate about creating innovative and tasty solutions that empower you to make positive choices for your health. We are committed to your well-being and strive to inspire and support you on your journey to a healthier lifestyle. Join us at LCIF and discover a world of nutritious delights that not only promote well-being but also indulge your taste buds. Take the first step towards a healthier you with our range of products designed to make healthy living easier, tastier, and more enjoyable. Let&#x27;s Get Back in Shape together!",
+   "specifications": "{storage_type_gr=[Cupboard], model=[lcif], organic=[Yes], packaging_type=[Sachet], dietary_needs=[Cholesterol Free, Healthier Choice, Low Fat, Low Sodium, Low Sugar, Saturated Fat Free]}",
+   "title": "Chia Seeds Chocolate Pudding Low Carb No Sugar Added 50g LCIF Lets Get Back in Shape Keto Friendly Diabetic Friedly"
+  },
+  "reviewer": null,
+  "task_id": "RQ-56ac301186a9",
   "verdict": null
  },
  {

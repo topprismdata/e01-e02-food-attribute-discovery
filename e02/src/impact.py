@@ -1,8 +1,8 @@
 """E02-F T21 dependency impact analysis: closure, incremental vs full oracle, channel view."""
 try:
-    from ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, parent_of, scored_attribute_ids
+    from ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, normalize_fact, parent_of, scored_attribute_ids
 except ImportError:
-    from e02.src.ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, parent_of, scored_attribute_ids
+    from e02.src.ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, normalize_fact, parent_of, scored_attribute_ids
 
 
 def dependency_closure(attrs, changed_ids, constraints=None):
@@ -68,8 +68,10 @@ def migrate_facts(facts_by_product, attrs_before, attrs_after):
     verified = True
     for pid, facts in (facts_by_product or {}).items():
         for f in facts:
-            if f.get("normalized_value") is None:
+            _nf = normalize_fact(f)
+            if _nf.get("normalized_value") is None:
                 continue
+            f = _nf
             aid = f.get("attribute_id")
             ub = (attrs_before.get(aid) or {}).get("canonical_unit")
             ua = (attrs_after.get(aid) or {}).get("canonical_unit")
@@ -99,11 +101,14 @@ def republish_facts(facts_by_product, attrs_before, attrs_after):
     for pid, facts in (facts_by_product or {}).items():
         for f in facts:
             aid = f.get("attribute_id")
-            pol_b = (attrs_before.get(aid) or {}).get("state_policy") or (attrs_before.get(aid) or {}).get("evidence_policy")
-            pol_a = (attrs_after.get(aid) or {}).get("state_policy") or (attrs_after.get(aid) or {}).get("evidence_policy")
-            if pol_b == pol_a:
+            sp_b = (attrs_before.get(aid) or {}).get("state_policy")
+            sp_a = (attrs_after.get(aid) or {}).get("state_policy")
+            ep_b = (attrs_before.get(aid) or {}).get("evidence_policy")
+            ep_a = (attrs_after.get(aid) or {}).get("evidence_policy")
+            if sp_b == sp_a and ep_b == ep_a:
                 continue
-            status_after = "REVIEW" if ((pol_a or {}).get("publish") == "review_all") else f.get("status")
+            status_after = "REVIEW" if (((sp_a or {}).get("publish") == "review_all")
+                                        or ((ep_a or {}).get("publish") == "review_all")) else f.get("status")
             out.append({"product_id": pid, "fact_id": f.get("fact_id"), "attribute_id": aid,
                         "status_before": f.get("status"), "status_after": status_after})
             if status_after != f.get("status"):
@@ -167,7 +172,25 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
     migrated, migration_verified = migrate_facts(facts_by_product, attrs_before, attrs_after)
     republished, publishability_changed = republish_facts(facts_by_product, attrs_before, attrs_after)
     channel_before = build_channel_view(previous, facts_by_product)
-    channel_after = build_channel_view(oracle, facts_by_product)
+    _mig_by_fact = {(m["product_id"], m["fact_id"]): m for m in migrated}
+    _repub_by_fact = {(r["product_id"], r["fact_id"]): r for r in republished}
+    facts_after_view = {}
+    for _pid, _fl in (facts_by_product or {}).items():
+        _view = []
+        for _f in _fl:
+            _g = dict(_f)
+            _m = _mig_by_fact.get((_pid, _f.get("fact_id")))
+            if _m:
+                _g["normalized_value"] = _m["to_value"]
+                _g["unit"] = _m["to_unit"]
+                if isinstance(_g.get("value"), dict) and _g["value"].get("type") == "DECIMAL":
+                    _g["value"] = dict(_g["value"], decimal=_m["to_value"])
+            _r = _repub_by_fact.get((_pid, _f.get("fact_id")))
+            if _r:
+                _g["status"] = _r["status_after"]
+            _view.append(_g)
+        facts_after_view[_pid] = _view
+    channel_after = build_channel_view(oracle, facts_after_view)
     channel_changed = sorted(
         pid for pid in set(channel_before) | set(channel_after)
         if channel_before.get(pid) != channel_after.get(pid))

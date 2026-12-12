@@ -87,8 +87,17 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                 if _gval.get("type") in ("ENUM", "ENTITY_REF") and _gcanon:
                     _gtoks = [t for t in re.sub(r"[^a-z0-9]+", " ", str(_gcanon).lower()).split() if t]
                     _gpos = window.find(_gtoks[0]) if _gtoks else -1
-                    if _gpos >= 0 and re.search(r"\b(not|no|never|without)\b[^.]{0,40}$", window[:_gpos].strip()):
-                        reasons.append("NEGATED_CLAIM")
+                    if _gpos >= 0:
+                        _pre = window[:_gpos]
+                        _seg_start = max(_pre.rfind(c) for c in ",.;)\n[]")
+                        _seg = _pre[_seg_start + 1:] if _seg_start >= 0 else _pre
+                        _seg_toks = [t for t in re.sub(r"[^a-z0-9']+", " ", _seg.lower()).split() if t]
+                        _meas_idx = [i for i, t in enumerate(_seg_toks)
+                                     if re.fullmatch(r"\d+(?:\.\d+)?(?:g|ml|mg|kg|l|oz|pcs|ct)", t)]
+                        if _meas_idx:
+                            _seg_toks = _seg_toks[_meas_idx[-1] + 1:]
+                        if _seg_toks and re.search(r"\b(not|no|never|without)\b", " ".join(_seg_toks[-4:])):
+                            reasons.append("NEGATED_CLAIM")
                 _eff = fact.get("normalized_value")
                 if _eff is None and isinstance(fact.get("value"), dict) and fact["value"].get("type") == "DECIMAL":
                     _eff = fact["value"].get("decimal")
@@ -143,7 +152,9 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
             reasons.append("DUPLICATE_FACT")
         seen_keys.add(dup_key)
         if reasons:
-            rejected.append({"fact_id": fact.get("fact_id"), "reasons": sorted(set(reasons))})
+            rejected.append({"fact_id": fact.get("fact_id"),
+                             "candidate_id": fact.get("candidate_id"),
+                             "reasons": sorted(set(reasons))})
         else:
             kept.append(fact)
     groups = {}
@@ -155,17 +166,19 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                    _b.get("kind"), str(_b.get("quantity")), _b.get("unit"),
                    f.get("product_state"))
             groups.setdefault(key, []).append(f)
-    conflict_ids = set()
+    conflict_members = []
     for key, members in groups.items():
         values = {_decimal_or_none(normalize_fact(f)["normalized_value"]) for f in members}
         values.discard(None)
         if len(values) > 1:
-            for f in members:
-                conflict_ids.add(f["fact_id"])
-    if conflict_ids:
-        kept = [f for f in kept if f["fact_id"] not in conflict_ids]
-        for fid in sorted(conflict_ids):
-            rejected.append({"fact_id": fid, "reasons": ["CONFLICT_VALUE"]})
+            conflict_members.extend(members)
+    if conflict_members:
+        _drop = {id(f) for f in conflict_members}
+        kept = [f for f in kept if id(f) not in _drop]
+        for f in conflict_members:
+            rejected.append({"fact_id": f.get("fact_id"),
+                             "candidate_id": f.get("candidate_id"),
+                             "reasons": ["CONFLICT_VALUE"]})
     return kept, rejected
 
 

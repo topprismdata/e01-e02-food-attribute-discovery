@@ -21,14 +21,14 @@
  "demo_status": "DEV_NOT_FORMAL",
  "evaluate_asserted": {
   "abstentions": 0,
-  "asserted_pred": 232,
-  "f1": 0.3092783505154639,
+  "asserted_pred": 238,
+  "f1": 0.32312925170068024,
   "format_failures": 0,
   "gold_pairs": 345,
   "gold_units": 350,
-  "precision": 0.3879310344827586,
-  "recall": 0.2571428571428571,
-  "tp": 90
+  "precision": 0.39915966386554624,
+  "recall": 0.2714285714285714,
+  "tp": 95
  },
  "executor": {
   "arms": {
@@ -52,52 +52,15 @@
  },
  "f1": 0.7517934002869441,
  "gate": {
-  "gated_f1": 0.5944954128440367,
-  "gated_precision": 0.81,
-  "gated_recall": 0.46956521739130436,
-  "kept": 232,
-  "rejected": 6,
-  "rejections_sample": [
-   {
-    "fact_id": "FA-fc1653f83f0f715c",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   },
-   {
-    "fact_id": "FA-1f1da16470792415",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   },
-   {
-    "fact_id": "FA-49ab0be2be6aa2fc",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   },
-   {
-    "fact_id": "FA-6f320de387fe70af",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   },
-   {
-    "fact_id": "FA-5a0d7aaad9990328",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   },
-   {
-    "fact_id": "FA-cc9cacbb8daf5098",
-    "reasons": [
-     "NEGATED_CLAIM"
-    ]
-   }
-  ],
+  "gated_f1": 0.6061705989110708,
+  "gated_precision": 0.8106796116504854,
+  "gated_recall": 0.48405797101449277,
+  "kept": 238,
+  "rejected": 0,
+  "rejections_sample": [],
   "tiers": {
-   "block": 6,
-   "publish": 232,
+   "block": 0,
+   "publish": 238,
    "review": 177
   }
  },
@@ -339,9 +302,9 @@
  "pred_pairs": 352,
  "recall": 0.7594202898550725,
  "review_queue": {
-  "false_negative": 183,
-  "false_positive": 38,
-  "total": 221
+  "false_negative": 178,
+  "false_positive": 39,
+  "total": 217
  },
  "ruleset_version": "arm-a-rules-v1",
  "snapshot_id": "84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff",
