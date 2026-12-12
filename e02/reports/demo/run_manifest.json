@@ -1,15 +1,15 @@
 {
  "code_sha256": {
   "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "arm_a.py": "9abf1f829ed0648f2cc5a4f195bb182b1993a5bb31f68c2fea88cd1be2a460ef",
-  "arms_bc.py": "f121c386858fcb28182ffeec53613e02b23102a30331de7ef9f297623f5ac0dc",
+  "arm_a.py": "1c5e1499d51f754830fe5fa6a1146bb7df27940062399a1582de01a906c1ae9d",
+  "arms_bc.py": "1176145b016b7b4ec957105ba0b26cef1f6e2ea10b80ba706bf94c8f1a0de2dc",
   "cohort.py": "03177346090785a19c74845035bf38e6481329ee14f5c3fb5e0274abe57309fc",
-  "contract_validator.py": "e7a31f2efb8f4fc0d668c961f81596e1c619efc7e53866e642bf7c9ae2b462cb",
+  "contract_validator.py": "f7f0c12cd88a67a82ff3bd1c4bff022b606d5d8aec91f9465529d3cc85b2b32a",
   "demo.py": "5e27d339bb364e5139ad7013de6b204ff9ab580e663bb860a45454c003c85d90",
-  "evaluate.py": "012912a943895c316686ac5a84486ab04bb0ec9f28b726c73256add19213e1f6",
-  "evolution.py": "7bfafe52d53edb9bbe87c23e088d2421bb75f7ea877b3b9efb656a08eaf18334",
-  "gate.py": "76a71386009f4573a37efd9cb2e8beb99c5577ad1d677f53ebd58dec7c014d59",
-  "impact.py": "ad88649dc16a2db089a09b12506ac1812c0adfe7c45f13f5690ca8f70f55ddab",
+  "evaluate.py": "21a7542810d8e9903527c507ad9d9160481df8416f35583eda0fdcdf5d2162fd",
+  "evolution.py": "01ac7895879d0070a496f67a6313c118c1a0d9594742b0e9e659e7a2c0e77db5",
+  "gate.py": "223659cdd30069cc382ace32ff34a3cb75df2446a7cb2a9c3d6c4eaf56f89715",
+  "impact.py": "ea399bcc9f6c7650883867e41d7cbac9766a4ddd38ffdcb99aec5fc9ca6475b4",
   "ingest.py": "9ef0680d3667904618af8b5ccf3173b56bfa5e3c3d8fb55888ba70f960b657c7",
   "manual_gen.py": "275799b0e4f62b8ac19ae625d21c7f86ee5902af0ea362fcfd1143c6790964d3",
   "ontology.py": "d1e7e11c3f798881423d5311135b9bcad77207a67eeb801023de6a3eb86c2ea6",
@@ -19,10 +19,10 @@
   "verify_all.py": "d644c6bb23ac4b2739ab26b0a9e528b73fd4a3d16f639dbf8b01244a106f732f"
  },
  "counts": {
-  "block": 0,
+  "block": 6,
   "evidence": 415,
   "facts": 415,
-  "publish": 238,
+  "publish": 232,
   "review": 177
  },
  "demo_status": "DEV_NOT_FORMAL",
@@ -36,11 +36,11 @@
  },
  "ontology_bundle_sha256": "92cdbb1326a51ec512fc462cbd10919ac8af4b7af0253717705ff7cc5adb08c7",
  "outputs_sha256": {
-  "DEMO_REPORT.md": "f94464c784b673b641dd415e31afc0ac93434d0aa533101d034e76f28cbf60a6",
+  "DEMO_REPORT.md": "07349af3ece293ea4f351e5b6d3eee6cfbb163d537744b2fac2d7a838ca3cd92",
   "evidence_arm_a.jsonl": "87eee2c11c1279cc9f71eb7605fbd615014ad61fb1ee92c208e296b05e72db97",
-  "facts.jsonl": "1ad751ea3f3ddb4d2c57b196b840e3d449e4b6a55958a8d30ccb19674894d50e",
+  "facts.jsonl": "7fa42e5eec8452d16bf8f232e32e63a58f9b3796237f6cdc987e91e290cf3de7",
   "index.html": "5adb58c85e6cabdfc265638cdedee7bf15497d9697f94a062607734b51d0bf73",
-  "metrics.json": "50960eeb95b2db840fcc4273ca306de48e86453c4883ded6416a23fcf9620179"
+  "metrics.json": "91784f645cf5ec08d0687d4b5e3e0d3da5f6d99a74e6dba231c9e144c66a3edb"
  },
  "ruleset_version": "arm-a-rules-v1",
  "snapshot_id": "84f88137ee1979bce86d1ee2570fc0d66879c142b6781c03a75a471611715aff"

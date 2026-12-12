@@ -249,5 +249,42 @@ class TestGateSemantic(unittest.TestCase):
         self.assertIn("CONFLICT_VALUE", rej.get(base["fact_id"], []))
         self.assertIn("CONFLICT_VALUE", rej.get("FA-TYPED", []))
 
+    def test_negated_flavor_cannot_publish(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Drink",
+                 "description": "This product does not have a strawberry flavor",
+                 "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        tiers = gate_tiers(facts, ev, snap["source_records"],
+                           subjects=snap["subjects"], attrs=attrs)
+        self.assertNotIn("food.flavor", {f["attribute_id"] for f in tiers["publish"]})
+
+    def test_variant_available_flavor_goes_to_review(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Drink",
+                 "description": "Mango juice, also available in strawberry",
+                 "specifications": ""}]
+        snap, attrs, facts, ev = extract(rows)
+        tiers = gate_tiers(facts, ev, snap["source_records"],
+                           subjects=snap["subjects"], attrs=attrs)
+        self.assertNotIn("food.flavor", {f["attribute_id"] for f in tiers["publish"]})
+        self.assertIn("food.flavor", {r["fact"]["attribute_id"] for r in tiers["review"]})
+
+    def test_carb_evidence_cannot_support_protein(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Alpha Milk",
+                 "description": "", "specifications": "Protein 3g Carbohydrate: 3g"}]
+        snap, attrs, facts, ev = extract(rows)
+        prot = [f for f in facts if f["attribute_id"] == "food.protein"][0]
+        spec_rec = [r for r in snap["source_records"] if r["source_field"] == "specifications"][0]
+        start = spec_rec["raw_text"].index("Carbohydrate: 3g")
+        ev2 = dict(ev[0]); ev2["evidence_id"] = "EV-CARB"
+        ev2["start"] = start; ev2["end"] = start + len("Carbohydrate: 3g"); ev2["quote"] = "Carbohydrate: 3g"
+        tampered = copy.deepcopy(facts)
+        for f in tampered:
+            if f["attribute_id"] == "food.protein":
+                f["evidence_ids"] = ["EV-CARB"]
+                f["evidence_links"] = [{"evidence_id": "EV-CARB", "relation": "SUPPORTS"}]
+        kept, rejected = gate_facts(tampered, list(ev) + [ev2], snap["source_records"],
+                                    subjects=snap["subjects"], attrs=attrs)
+        self.assertIn(prot["fact_id"], {r["fact_id"] for r in rejected})
+
 if __name__ == "__main__":
     unittest.main()

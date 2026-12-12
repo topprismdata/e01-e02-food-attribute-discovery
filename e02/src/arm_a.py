@@ -169,6 +169,12 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "discovery_method": "arm_a:" + RULESET_VERSION,
             "source_group": "snapshot",
         })
+        _basis = _basis_for(srec["raw_text"], match)
+        _cand = _ids(pid, "candidate", "%s|%s|%s" % (pid, attr_id, evid))
+        _sem_body = __import__("json").dumps(
+            [pid, "%s:PRODUCT" % pid, attr_id, _basis, value, normalized, "UNKNOWN"],
+            sort_keys=True, ensure_ascii=False, default=str)
+        _sem = __import__("hashlib").sha256(_sem_body.encode("utf-8")).hexdigest()[:16]
         complete_typed = value is not None and value.get("type") != "TEXT"
         status = "ASSERTED" if normalized is not None or complete_typed else "PARTIAL"
         facts.append({
@@ -177,6 +183,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "recorded_time": IMPORT_RECORDED_TIME,
             "source_ref": "snapshot:%s" % pid,
             "fact_id": _ids(pid, "fact", "%s|%s|%s|%d|%d|%s" % (pid, attr_id, field, match.start(), match.end(), quote)),
+            "candidate_id": _cand,
+            "semantic_fact_key": _sem,
             "product_id": pid,
             "subject_id": "%s:PRODUCT" % pid,
             "subject_kind": "PRODUCT",
@@ -185,7 +193,7 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "raw_value": quote,
             "normalized_value": normalized,
             "unit": unit_out,
-            "basis": _basis_for(srec["raw_text"], match),
+            "basis": _basis,
             "product_state": "UNKNOWN",
             "qualifier": "EXACT",
             "assertion_kind": "SOURCE",

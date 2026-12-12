@@ -78,5 +78,35 @@ class TestImpact(unittest.TestCase):
         self.assertIn("P1", report["semantic_changed_products"])
         self.assertTrue(report["semantic_equals_full"])
 
+    def test_unit_migration_recomputes_fact_values(self):
+        before = attrs_before()
+        before["food.net_mass"]["canonical_unit"] = "g"
+        after = copy.deepcopy(before)
+        after["food.net_mass"]["canonical_unit"] = "kg"
+        after["food.net_mass"]["version"] = "v2"
+        products = [{"product_id": "P1", "product_type": "dairy"}]
+        facts = {"P1": [{"fact_id": "F1", "attribute_id": "food.net_mass",
+                         "normalized_value": "500", "unit": "g", "status": "ASSERTED"}]}
+        report = analyze_impact(before, after, products, facts)
+        self.assertTrue(report["migration_verified"])
+        mig = [m for m in report["migrated_facts"] if m["attribute_id"] == "food.net_mass"]
+        self.assertEqual(len(mig), 1)
+        self.assertEqual(mig[0]["to_value"], "0.5")
+        self.assertEqual(mig[0]["to_unit"], "kg")
+        self.assertEqual(report["semantic_metadata_impact_coverage"],
+                         report["semantic_equals_full"])
+
+    def test_policy_change_republishes_facts_to_review(self):
+        before = attrs_before()
+        after = copy.deepcopy(before)
+        after["food.net_mass"]["state_policy"] = {"publish": "review_all"}
+        products = [{"product_id": "P1", "product_type": "dairy"}]
+        facts = {"P1": [{"fact_id": "F1", "attribute_id": "food.net_mass",
+                         "normalized_value": "500", "unit": "g", "status": "ASSERTED"}]}
+        report = analyze_impact(before, after, products, facts)
+        self.assertIn("P1", report["publishability_changed_products"])
+        repub = [f for f in report["republished_facts"] if f["attribute_id"] == "food.net_mass"]
+        self.assertEqual(repub[0]["status_after"], "REVIEW")
+
 if __name__ == "__main__":
     unittest.main()

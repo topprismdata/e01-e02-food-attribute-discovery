@@ -43,6 +43,8 @@ def _numeric_equal(fn, fu, gn, gu):
         gd = Decimal(str(gn))
     except (InvalidOperation, ValueError):
         return False
+    if gu is not None and fu is None:
+        return False
     if fu is None or gu is None:
         return fd == gd
     if fu == gu:
@@ -103,6 +105,15 @@ def _compatible(fact, gold, attrs):
     _eff_fn = fn_norm
     if _eff_fn is None and isinstance(val, dict) and val.get("type") == "DECIMAL":
         _eff_fn = val.get("decimal")
+    _typed_dec = val.get("decimal") if isinstance(val, dict) and val.get("type") == "DECIMAL" else None
+    if _typed_dec is not None:
+        if gn_norm is not None:
+            return _numeric_equal(_typed_dec, fact.get("unit"), gn_norm,
+                                  gold.get("unit") or _first_number(span)[1])
+        _gn2, _gu2 = _first_number(span)
+        if _gn2 is None:
+            return False
+        return _numeric_equal(_typed_dec, fact.get("unit"), _gn2, _gu2)
     if _eff_fn is not None and gn_norm is not None:
         _gu = gold.get("unit") or _first_number(span)[1]
         return _numeric_equal(_eff_fn, fact.get("unit"), gn_norm, _gu)

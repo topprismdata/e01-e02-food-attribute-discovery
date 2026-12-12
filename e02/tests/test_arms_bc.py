@@ -128,6 +128,25 @@ class TestArmsBC(unittest.TestCase):
         self.assertEqual(result["raw_outputs"][0]["product_id"], "P1.PH")
         self.assertIn("food.net_mass", result["raw_outputs"][0]["raw_out"])
 
+    def test_candidate_ids_unique_per_proposition(self):
+        item2 = full_item()
+        item2["basis"] = {"kind": "PER_SERVING", "quantity": "1", "unit": "serving"}
+        result = run_arm(self.snap, self.attrs,
+                         FakeProvider(payload=[full_item(), item2]), ArmConfig(arm="B"))
+        self.assertEqual(len(result["facts"]), 2)
+        self.assertNotEqual(result["facts"][0]["candidate_id"], result["facts"][1]["candidate_id"])
+        self.assertNotEqual(result["facts"][0]["semantic_fact_key"],
+                            result["facts"][1]["semantic_fact_key"])
+
+    def test_missing_occurrence_with_repeated_quote_rejected(self):
+        rows = [{"product_id": "P1.PH", "product_name": "Milk 500g pack 500g",
+                 "description": "", "specifications": ""}]
+        snap = build_snapshot(rows)
+        item = full_item(evidence={"source_field": "title", "quote": "500g"})
+        result = run_arm(snap, self.attrs, FakeProvider(payload=[item]), ArmConfig(arm="B"))
+        self.assertEqual(result["facts"], [])
+        self.assertEqual(result["rejected"][0]["reason"], "UNBOUND_RAW_VALUE")
+
     def test_demo_provider_empty_output_is_valid(self):
         result = run_arm(self.snap, self.attrs, DemoLocalProvider(), ArmConfig(arm="C"))
         self.assertEqual(result["facts"], [])

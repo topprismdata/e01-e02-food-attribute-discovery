@@ -118,8 +118,10 @@ def apply_proposal(attrs, proposal, current_sha):
     actual_sha = attrs_sha256(attrs)
     if actual_sha != proposal.get("based_on_sha") or current_sha != actual_sha:
         return {"ok": False, "reason": "CAS_MISMATCH"}
-    _approved_hash = proposal.get("approved_proposal_hash") or proposal.get("proposal_hash")
-    if _approved_hash is not None and _approved_hash != _proposal_hash(proposal):
+    _approved_hash = proposal.get("approved_proposal_hash")
+    if not _approved_hash:
+        return {"ok": False, "reason": "PROPOSAL_HASH_MISSING"}
+    if _approved_hash != _proposal_hash(proposal):
         return {"ok": False, "reason": "PROPOSAL_HASH_MISMATCH"}
     new_attrs = copy.deepcopy(attrs)
     kind = proposal.get("kind")
@@ -163,8 +165,12 @@ def rollback_proposal(proposal, approver, current_attrs=None):
         return {"ok": False, "reason": "APPROVER_REQUIRED", "proposal": prop}
     if prop.get("status") != "APPLIED":
         return {"ok": False, "reason": "INVALID_STATE", "proposal": prop}
-    if current_attrs is not None and attrs_sha256(current_attrs) != prop.get("applied_sha"):
+    if current_attrs is None:
+        return {"ok": False, "reason": "CURRENT_STATE_REQUIRED", "proposal": prop}
+    if attrs_sha256(current_attrs) != prop.get("applied_sha"):
         return {"ok": False, "reason": "ROLLBACK_STALE_STATE", "proposal": prop}
+    if "_rollback_attrs" in prop and attrs_sha256(prop["_rollback_attrs"]) != prop.get("preimage_sha"):
+        return {"ok": False, "reason": "ROLLBACK_SNAPSHOT_TAMPERED", "proposal": prop}
     if "_rollback_attrs" not in prop:
         return {"ok": False, "reason": "ROLLBACK_SNAPSHOT_MISSING", "proposal": prop}
     restored = copy.deepcopy(prop["_rollback_attrs"])

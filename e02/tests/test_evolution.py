@@ -68,7 +68,7 @@ class TestEvolution(unittest.TestCase):
         self.assertTrue(applied["ok"], applied)
         self.assertEqual(applied["attrs"]["food.net_mass"]["version"], "v2")
         self.assertEqual(self.attrs["food.net_mass"]["version"], "v1")
-        rolled = rollback_proposal(applied["proposal"], "carol")
+        rolled = rollback_proposal(applied["proposal"], "carol", current_attrs=applied["attrs"])
         self.assertTrue(rolled["ok"], rolled)
         self.assertEqual(rolled["attrs"], self.attrs)
 
@@ -120,6 +120,32 @@ class TestEvolution(unittest.TestCase):
         rolled = rollback_proposal(applied["proposal"], "carol", current_attrs=current)
         self.assertFalse(rolled["ok"])
         self.assertEqual(rolled["reason"], "ROLLBACK_STALE_STATE")
+
+    def test_missing_approval_hash_rejected(self):
+        approved = self._approved_modify()
+        approved.pop("approved_proposal_hash", None)
+        approved.pop("proposal_hash", None)
+        result = apply_proposal(self.attrs, approved, self.sha)
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["reason"], "PROPOSAL_HASH_MISSING")
+
+    def test_rollback_without_current_state_rejected(self):
+        approved = self._approved_modify()
+        applied = apply_proposal(self.attrs, approved, self.sha)
+        self.assertTrue(applied["ok"], applied)
+        rolled = rollback_proposal(applied["proposal"], "carol")
+        self.assertFalse(rolled["ok"])
+        self.assertEqual(rolled["reason"], "CURRENT_STATE_REQUIRED")
+
+    def test_tampered_rollback_snapshot_rejected(self):
+        approved = self._approved_modify()
+        applied = apply_proposal(self.attrs, approved, self.sha)
+        self.assertTrue(applied["ok"], applied)
+        prop = copy.deepcopy(applied["proposal"])
+        prop["_rollback_attrs"]["food.net_mass"]["definition"] = "evil"
+        rolled = rollback_proposal(prop, "carol", current_attrs=applied["attrs"])
+        self.assertFalse(rolled["ok"])
+        self.assertEqual(rolled["reason"], "ROLLBACK_SNAPSHOT_TAMPERED")
 
 if __name__ == "__main__":
     unittest.main()

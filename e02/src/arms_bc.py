@@ -62,6 +62,7 @@ def run_arm(snapshot, attrs, provider, config):
     failures = []
     rejected = []
     raw_outputs = []
+    candidate_serial = {}
     calls = 0
     retries = 0
     for product in snapshot.get("products", []):
@@ -140,6 +141,8 @@ def run_arm(snapshot, attrs, provider, config):
                 rejected.append({"product_id": pid, "attribute_id": attr_id, "reason": "UNBOUND_RAW_VALUE"})
                 continue
             _occ = ev_model.get("occurrence", 0)
+            if "occurrence" not in ev_model and srec["raw_text"].count(ev_quote) != 1:
+                _occ = -1
             if isinstance(_occ, bool) or not isinstance(_occ, int) or _occ != abs(_occ):
                 _occ = -1
             qidx = -1
@@ -171,6 +174,16 @@ def run_arm(snapshot, attrs, provider, config):
                 "discovery_method": "arm_%s:%s" % (config.arm.lower(), config.model_id),
                 "source_group": "snapshot",
             }
+            _skey = (pid, attr_id, evid)
+            _serial = candidate_serial.get(_skey, 0)
+            candidate_serial[_skey] = _serial + 1
+            _cand = "CAND-%s-%s" % (config.arm, hashlib.sha256(
+                ("%s|%s|%s|%d" % (pid, attr_id, evid, _serial)).encode("utf-8")).hexdigest()[:16])
+            _sem_body = json.dumps([pid, item.get("subject_id"), attr_id, item.get("basis"),
+                                    item.get("value"), item.get("normalized_value"),
+                                    item.get("product_state")],
+                                   sort_keys=True, ensure_ascii=False, default=str)
+            _sem = hashlib.sha256(_sem_body.encode("utf-8")).hexdigest()[:16]
             status_value = item.get("status")
             fact = {
                 "schema_version": "e02-draft-0.1",
@@ -179,6 +192,8 @@ def run_arm(snapshot, attrs, provider, config):
                 "source_ref": "snapshot:%s" % pid,
                 "fact_id": "F%s-%s" % (config.arm, hashlib.sha256(
                     ("%s|%s|%s" % (pid, attr_id, evid)).encode("utf-8")).hexdigest()[:16]),
+                "candidate_id": _cand,
+                "semantic_fact_key": _sem,
                 "product_id": pid,
                 "subject_id": item.get("subject_id"),
                 "subject_kind": item.get("subject_kind"),

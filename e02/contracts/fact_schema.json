@@ -151,6 +151,8 @@
         "recorded_time": {"type": "string"},
         "source_ref": {"type": "string"},
         "fact_id": {"type": "string"},
+        "candidate_id": {"type": "string"},
+        "semantic_fact_key": {"type": "string"},
         "product_id": {"type": "string"},
         "subject_id": {"type": "string"},
         "subject_kind": {"enum": ["PRODUCT", "VARIANT", "PACKAGE", "INGREDIENT"]},

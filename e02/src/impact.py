@@ -1,8 +1,8 @@
 """E02-F T21 dependency impact analysis: closure, incremental vs full oracle, channel view."""
 try:
-    from ontology import STRUCTURAL_PARENTS, children_of, parent_of, scored_attribute_ids
+    from ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, parent_of, scored_attribute_ids
 except ImportError:
-    from e02.src.ontology import STRUCTURAL_PARENTS, children_of, parent_of, scored_attribute_ids
+    from e02.src.ontology import DIMENSION_BY_UNIT, STRUCTURAL_PARENTS, children_of, convert, parent_of, scored_attribute_ids
 
 
 def dependency_closure(attrs, changed_ids, constraints=None):
@@ -61,6 +61,56 @@ def oracle_semantic(attrs, facts_by_product):
             for pid, aids in scored.items()}
 
 
+def migrate_facts(facts_by_product, attrs_before, attrs_after):
+    """Independent value-migration path: recompute normalized values under the after-state units."""
+    from decimal import Decimal
+    migrated = []
+    verified = True
+    for pid, facts in (facts_by_product or {}).items():
+        for f in facts:
+            if f.get("normalized_value") is None:
+                continue
+            aid = f.get("attribute_id")
+            ub = (attrs_before.get(aid) or {}).get("canonical_unit")
+            ua = (attrs_after.get(aid) or {}).get("canonical_unit")
+            if not ub or not ua or ub == ua:
+                continue
+            dim = DIMENSION_BY_UNIT.get(ua) or DIMENSION_BY_UNIT.get(ub)
+            if dim is None:
+                verified = False
+                continue
+            conv, err = convert(str(f["normalized_value"]), ub, ua, dim)
+            if conv is None:
+                verified = False
+                continue
+            back, _e2 = convert(str(conv), ua, ub, dim)
+            if back is None or Decimal(str(back)) != Decimal(str(f["normalized_value"])):
+                verified = False
+            migrated.append({"product_id": pid, "fact_id": f.get("fact_id"),
+                             "attribute_id": aid, "from_value": str(f["normalized_value"]),
+                             "to_value": str(conv), "to_unit": ua})
+    return migrated, verified
+
+
+def republish_facts(facts_by_product, attrs_before, attrs_after):
+    """Independent publishability path: evidence/state policy changes re-adjudicate fact status."""
+    out = []
+    changed = set()
+    for pid, facts in (facts_by_product or {}).items():
+        for f in facts:
+            aid = f.get("attribute_id")
+            pol_b = (attrs_before.get(aid) or {}).get("state_policy") or (attrs_before.get(aid) or {}).get("evidence_policy")
+            pol_a = (attrs_after.get(aid) or {}).get("state_policy") or (attrs_after.get(aid) or {}).get("evidence_policy")
+            if pol_b == pol_a:
+                continue
+            status_after = "REVIEW" if ((pol_a or {}).get("publish") == "review_all") else f.get("status")
+            out.append({"product_id": pid, "fact_id": f.get("fact_id"), "attribute_id": aid,
+                        "status_before": f.get("status"), "status_after": status_after})
+            if status_after != f.get("status"):
+                changed.add(pid)
+    return out, sorted(changed)
+
+
 def production_scored(facts_by_product):
     out = {}
     for pid in sorted(facts_by_product):
@@ -114,6 +164,8 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
     semantic_changed = sorted(
         pid for pid in set(sem_before) | set(sem_after)
         if sem_before.get(pid) != sem_after.get(pid))
+    migrated, migration_verified = migrate_facts(facts_by_product, attrs_before, attrs_after)
+    republished, publishability_changed = republish_facts(facts_by_product, attrs_before, attrs_after)
     channel_before = build_channel_view(previous, facts_by_product)
     channel_after = build_channel_view(oracle, facts_by_product)
     channel_changed = sorted(
@@ -129,6 +181,11 @@ def analyze_impact(attrs_before, attrs_after, products, facts_by_product, constr
         "semantic_oracle": sem_after,
         "semantic_incremental": sem_incremental,
         "semantic_equals_full": sem_incremental == sem_after,
+        "semantic_metadata_impact_coverage": sem_incremental == sem_after,
+        "migrated_facts": migrated,
+        "migration_verified": migration_verified,
+        "republished_facts": republished,
+        "publishability_changed_products": publishability_changed,
         "semantic_changed_products": semantic_changed,
         "channel_changed_products": channel_changed,
         "channel_before": channel_before,

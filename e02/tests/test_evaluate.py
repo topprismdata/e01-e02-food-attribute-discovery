@@ -176,5 +176,22 @@ class TestEvaluate(unittest.TestCase):
         gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g", "normalized_value": "500"}]
         self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
 
+    def test_typed_decimal_overrides_raw_text(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["raw_value"] = "500g"; pred["normalized_value"] = None
+        pred["unit"] = "g"; pred["value"] = {"type": "DECIMAL", "decimal": "600"}
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass", "source_span": "500g"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
+
+    def test_missing_pred_unit_against_unit_gold_no_match(self):
+        net = [f for f in self.facts if f["attribute_id"] == "food.net_mass"][0]
+        pred = copy.deepcopy(net)
+        pred["normalized_value"] = "500"; pred["unit"] = None
+        pred["value"] = {"type": "DECIMAL", "decimal": "500"}
+        gold = [{"product_id": "P1.PH", "attribute_id": "food.net_mass",
+                 "source_span": "500g", "normalized_value": "500"}]
+        self.assertEqual(evaluate_facts([pred], gold, self.attrs)["tp"], 0)
+
 if __name__ == "__main__":
     unittest.main()

@@ -82,6 +82,13 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                         reasons.append("MILK_SOURCE_UNRESOLVED")
                 if attr in CLAIM_ATTRS and ("does not contain" in window or "不含" in window):
                     reasons.append("NEGATED_CLAIM")
+                _gval = fact.get("value") if isinstance(fact.get("value"), dict) else {}
+                _gcanon = _gval.get("canonical_id") or _gval.get("entity_id") or ""
+                if _gval.get("type") in ("ENUM", "ENTITY_REF") and _gcanon:
+                    _gtoks = [t for t in re.sub(r"[^a-z0-9]+", " ", str(_gcanon).lower()).split() if t]
+                    _gpos = window.find(_gtoks[0]) if _gtoks else -1
+                    if _gpos >= 0 and re.search(r"\b(not|no|never|without)\b[^.]{0,40}$", window[:_gpos].strip()):
+                        reasons.append("NEGATED_CLAIM")
                 _eff = fact.get("normalized_value")
                 if _eff is None and isinstance(fact.get("value"), dict) and fact["value"].get("type") == "DECIMAL":
                     _eff = fact["value"].get("decimal")
@@ -105,6 +112,13 @@ def gate_facts(facts, evidence_records, source_records, subjects=None, attrs=Non
                             _expected = _qn
                         if _expected is not None and _expected != Decimal(str(_eff)):
                             reasons.append("VALUE_UNSUPPORTED")
+                    _kw_map = {"food.protein": ("protein",), "food.carbohydrate": ("carbohydrate", "carb"),
+                               "food.total_sugars": ("sugar",), "food.added_sugars": ("added sugar",),
+                               "food.sodium": ("sodium",), "food.energy": ("energy", "kcal", "kj"),
+                               "food.dietary_fiber": ("fiber", "fibre")}
+                    _kws = _kw_map.get(attr)
+                    if _kws and not any(_k in (ev.get("quote") or "").lower() for _k in _kws):
+                        reasons.append("VALUE_UNSUPPORTED")
         if subj_by_id is not None:
             subj = subj_by_id.get(fact.get("subject_id"))
             if subj is None:
@@ -179,6 +193,8 @@ def gate_tiers(facts, evidence_records, source_records, subjects=None, attrs=Non
                     reasons.append("BASIS_CONTEXT_AMBIGUOUS")
                 if fact.get("normalized_value") is not None and re.search(r"\d", ev.get("quote") or "") is None:
                     reasons.append("NUMERIC_SUPPORT_UNPARSEABLE")
+                if re.search(r"also available in|also comes in|also sold as|other (flavors|flavours|variants)", window):
+                    reasons.append("VARIANT_CONTEXT_AMBIGUOUS")
                 _val = fact.get("value") if isinstance(fact.get("value"), dict) else {}
                 _canon = _val.get("canonical_id") or _val.get("entity_id") or ""
                 if _val.get("type") in ("ENUM", "ENTITY_REF") and _canon:
