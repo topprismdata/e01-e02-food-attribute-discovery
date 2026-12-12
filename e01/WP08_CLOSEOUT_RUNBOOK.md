@@ -1,15 +1,10 @@
 # WP08 收口运行手册（外部输入到位后一次执行）
 
-前置状态：机制层已由 GPT-008 关闭（R003-04b CLOSED_SCOPED），测试 71/71，check_a1 为 5/8。
-剩余三项外部输入全部到位后，在 D:/projects 下按序执行，不得跳步。
+前置状态（实测刷新）：机制层已由 GPT-008 关闭（R003-04b CLOSED_SCOPED），e01 测试 81/81，check_a1 为 6/8——仅剩 reference_valid（REF-N expert_review=PENDING）与 signoff（g1_signoff.json 缺失）两项真人输入未关闭。
+剩余两项外部输入全部到位后，在 D:/projects 下按序执行，不得跳步。
 
-## 输入 1：筛选边界裁决（WP03）
-- 工单：ADJUDICATION_WORKSHEET.md（保留集 22 条非 INCLUDE + 32 条分歧）。
-- 先定边界品类政策（婴儿配方/食用油是否计入目标类），再逐条填 adjudicated_state。
-- 应用后重跑：
-  - python3 -m e01.screening_audit validate-labels
-  - python3 -m e01.screening_audit gate
-- 期望：precision_gate passed=true（errors 计数以 gate 输出为准，不预填结论）。
+## 已完成：筛选边界裁决（WP03）
+- screening_gate 已 PASS（check_a1 实测：results=36927，precision_gate passed=true），本节不再执行；仅当后续标签变更时按原命令复验：`python3 -m e01.screening_audit validate-labels` 与 `gate`，errors 计数以 gate 输出为准，不预填结论。
 
 ## 输入 2：双表人工/专家复核（R003-04c / R003-06）
 - REF-O：reference_observable_human_review.csv 逐条填 human_decision（351 条）。
