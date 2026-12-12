@@ -4,7 +4,7 @@
 
 - [ ] 42 条属性的十二字段齐备（实测 `reference_normative.jsonl` = 42 行，`expert_review` 当前 PENDING），definition 语义准确（重点：Total Sugars 对 Added Sugars、Sodium 对 Salt Content 的口径区分）
 - [ ] 数值型属性 unit 与 measurement_basis 与来源字段一致（USDA/OFF/GS1 词汇核对）
-- [ ] not_equivalent_to 五对困难语义（Brand-Manufacturer、Net Mass-Total Weight、Total Sugars-Added Sugars、Sodium-Salt Content、Flavor-Key Ingredient、Milk Ingredient-Milk Flavor）双向登记无误
+- [ ] not_equivalent_to 六对困难语义（Brand-Manufacturer、Net Mass-Total Weight、Total Sugars-Added Sugars、Sodium-Salt Content、Flavor-Key Ingredient、Milk Ingredient-Milk Flavor）双向登记无误（机器预检：六对均已双向登记，2026-12-12 实测）
 - [ ] requirement_level（必需/条件适用/扩展）标注合理，低价值属性不硬凑数量
 - [ ] 复核无误后把 `expert_review` 改为 `COMPLETE`（改任何条目须同步更新该文件中 sha256 字段为新文件哈希）
 
