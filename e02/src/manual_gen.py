@@ -131,10 +131,11 @@ def build_manual(metrics, out_path):
 
 
 def main():
-    metrics_path = r"D:/projects/e02/reports/demo/metrics.json"
+    _root = __import__("pathlib").Path(__file__).resolve().parents[2]
+    metrics_path = str(_root / "e02" / "reports" / "demo" / "metrics.json")
     with open(metrics_path, encoding="utf-8") as fh:
         metrics = json.load(fh)
-    out_path = r"D:/projects/e02/DEMO_MANUAL.html"
+    out_path = str(_root / "e02" / "DEMO_MANUAL.html")
     build_manual(metrics, out_path)
     print("manual written:", out_path)
     return 0

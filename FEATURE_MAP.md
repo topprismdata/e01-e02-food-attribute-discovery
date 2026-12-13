@@ -21,6 +21,12 @@ Index only. Read it, then open the file it names. Do not scan the tree.
 | `e02/src/demo.py` | 一键演示（抽取→门禁→评分→报告） | 演示复现 |
 | `e02/src/manual_gen.py` | HTML 手册生成（读 metrics.json） | 手册数字同步 |
 | `e02/src/cohort.py` | E02 DEV/EVAL/STRESS 分流 | 正式数据划分 |
+| `e02/src/evolution.py` | 本体变更提案/审批/回滚（哈希绑定） | 变更授权争议 |
+| `e02/src/impact.py` | 影响分析：依赖闭包+迁移+重发布+渠道视图 | 演进影响争议 |
+| `e02/src/review_queue.py` | T22-lite 盲审队列（FP/FN byproduct） | 人工复核队列 |
+| `e02/src/evaluate_ref_o_compat.py` | REF-O 历史兼容评分入口（别名） | 历史回归口径 |
+| `e02/src/evaluate_ref_f.py` | REF-F 正式结构化评分入口（拒载不完整金标） | 正式评价口径 |
+| `e02/src/verify_all.py` | 总验收编排（compile+全测+确定性+E01 SHA） | 一键复核 |
 
 ## Data and solver contracts
 

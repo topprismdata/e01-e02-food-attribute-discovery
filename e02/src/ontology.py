@@ -331,8 +331,9 @@ def main():
         from contract_validator import validate_record
     except ImportError:
         from e02.src.contract_validator import validate_record
-    refn = r"D:/projects/e01/reference_normative.jsonl"
-    freeze = r"D:/projects/e01/reference_normative_freeze.json"
+    _root = __import__("pathlib").Path(__file__).resolve().parents[2]
+    refn = str(_root / "e01" / "reference_normative.jsonl")
+    freeze = str(_root / "e01" / "reference_normative_freeze.json")
     bundle = load_ontology(refn, freeze)
     attrs = adapt_ontology(bundle)
     failures = {}
@@ -344,7 +345,7 @@ def main():
         print("adapted records failing T04 validation:", failures)
         return 1
     report = build_adapter_report(bundle, attrs)
-    out_path = r"D:/projects/e02/reports/ontology_adapter_report.json"
+    out_path = str(_root / "e02" / "reports" / "ontology_adapter_report.json")
     import os
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     with open(out_path, "w", encoding="utf-8", newline="\n") as fh:

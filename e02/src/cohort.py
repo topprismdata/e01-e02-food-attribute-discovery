@@ -93,8 +93,9 @@ def build_cohort(rows, seed=20261212, exclude_ids=None, history_rows=None):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description="E02-F cohort manifest builder")
-    ap.add_argument("--snapshot-dir", default=r"D:/projects/e02/reports/snapshot_cohort80")
-    ap.add_argument("--out", default=r"D:/projects/e02/reports/cohort_manifest_e02.json")
+    _root = __import__("pathlib").Path(__file__).resolve().parents[2]
+    ap.add_argument("--snapshot-dir", default=str(_root / "e02" / "reports" / "snapshot_cohort80"))
+    ap.add_argument("--out", default=str(_root / "e02" / "reports" / "cohort_manifest_e02.json"))
     ap.add_argument("--exclude-cohort", help="E01-style manifest JSON whose dev/eval ids are excluded wholesale")
     ap.add_argument("--history-snapshot-dir", help="snapshot dir whose titles contaminate joined components")
     args = ap.parse_args(argv)
