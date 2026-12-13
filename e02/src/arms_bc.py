@@ -27,6 +27,38 @@ class ArmConfig:
         self.view = view or ("minimal" if arm == "B" else "full")
 
 
+class LocalCompatProvider:
+    """OpenAI-compatible provider restricted to localhost endpoints (T02 local default).
+
+    Non-local base URLs are refused at construction so real product text can
+    never leave the machine through this path. Transport is injectable for tests.
+    """
+
+    def __init__(self, base_url="http://127.0.0.1:8080/v1", model="local",
+                 timeout=180, transport=None):
+        from urllib.parse import urlparse
+        host = (urlparse(base_url).hostname or "").lower()
+        if host not in ("127.0.0.1", "localhost", "::1"):
+            raise ValueError("LOCAL_ONLY endpoint required, got host %r" % host)
+        self.base_url = base_url.rstrip("/")
+        self.model = model
+        self.timeout = timeout
+        self.transport = transport or self._http_transport
+
+    def _http_transport(self, url, payload, timeout):
+        import urllib.request
+        req = urllib.request.Request(
+            url, data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"}, method="POST")
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+
+    def __call__(self, messages):
+        payload = {"model": self.model, "messages": messages, "temperature": 0}
+        resp = self.transport(self.base_url + "/chat/completions", payload, self.timeout)
+        return resp["choices"][0]["message"]["content"]
+
+
 class DemoLocalProvider:
     """Deterministic local stub: valid empty extraction, no external calls."""
 

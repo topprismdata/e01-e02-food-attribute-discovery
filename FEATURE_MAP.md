@@ -27,6 +27,7 @@ Index only. Read it, then open the file it names. Do not scan the tree.
 | `e02/src/evaluate_ref_o_compat.py` | REF-O 历史兼容评分入口（别名） | 历史回归口径 |
 | `e02/src/evaluate_ref_f.py` | REF-F 正式结构化评分入口（拒载不完整金标） | 正式评价口径 |
 | `e02/src/verify_all.py` | 总验收编排（compile+全测+确定性+E01 SHA） | 一键复核 |
+| `e02/src/dev_run.py` | 真实模型 DEV 运行器（B/C 封存 + D 派生，DEV_NOT_FORMAL） | DEV 实验复现 |
 
 ## Data and solver contracts
 
