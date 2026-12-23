@@ -49,6 +49,48 @@ class TestDevProvider(unittest.TestCase):
             self.assertTrue(report["sealed_ok"])
             self.assertTrue(os.path.exists(os.path.join(td, "arm_d_manifest.json")))
             self.assertTrue(os.path.exists(os.path.join(td, "arm_d_facts.jsonl")))
+            self.assertEqual(report["ref_f_status"], "NOT_AVAILABLE")
+            self.assertIsNone(report["scores_ref_f_formal"])
+            self.assertEqual(report["family_clusters"]["n_products"], 1)
+            self.assertEqual(report["family_clusters"]["n_families"], 1)
+            self.assertIn("C_minus_B", report["stats_diagnostic_ref_o"])
+            self.assertIn("D_minus_C", report["stats_diagnostic_ref_o"])
+
+    def test_run_dev_ref_f_requires_structured_gold(self):
+        provider = LocalCompatProvider(transport=_FakeTransport())
+        with tempfile.TemporaryDirectory() as td:
+            bad = os.path.join(td, "ref_o_gold.jsonl")
+            with open(bad, "w", encoding="utf-8") as fh:
+                fh.write(json.dumps({"product_id": "1360999954.VN",
+                                     "attribute_id": "food.net_mass",
+                                     "source_span": "500g",
+                                     "normalized_value": "500"}) + "\n")
+            with self.assertRaises(ValueError):
+                run_dev(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                        os.path.join(td, "out"), provider, limit=1,
+                        ref_f_gold_path=bad)
+
+    def test_run_dev_ref_f_scores_structured_gold(self):
+        provider = LocalCompatProvider(transport=_FakeTransport())
+        with tempfile.TemporaryDirectory() as td:
+            good = os.path.join(td, "ref_f_gold.jsonl")
+            with open(good, "w", encoding="utf-8") as fh:
+                fh.write(json.dumps({
+                    "product_id": "1360999954.VN",
+                    "subject_id": "1360999954.VN:PRODUCT",
+                    "attribute_id": "food.net_mass",
+                    "normalized_value": "500", "unit": "g",
+                    "basis": {"kind": "PER_PACKAGE", "quantity": "1",
+                              "unit": "package"},
+                    "qualifier": "EXACT", "assertion_kind": "SOURCE",
+                    "attribute_version": "v1", "source_span": "500g"
+                }) + "\n")
+            report = run_dev(str(ROOT / "e02" / "reports" / "snapshot_cohort80"),
+                             os.path.join(td, "out"), provider, limit=1,
+                             ref_f_gold_path=good)
+            self.assertEqual(report["ref_f_status"], "SCORED")
+            self.assertEqual(report["scores_ref_f_formal"]["B"]["gold_pairs"], 1)
+            self.assertEqual(report["scores_ref_f_formal"]["D"]["gold_pairs"], 1)
 
 
 if __name__ == "__main__":
