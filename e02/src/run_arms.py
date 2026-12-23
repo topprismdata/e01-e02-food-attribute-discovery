@@ -65,7 +65,13 @@ def run_executor(snapshot, attrs, providers=None, out_dir=None, brand_lexicon=No
     return manifest
 
 
-def verify_sealed(manifest, out_dir, expected_arms=("A", "B", "C")):
+def verify_sealed(manifest, out_dir, expected_arms=("A", "B", "C"),
+                  expected_manifest_sha256=None):
+    if expected_manifest_sha256 is not None:
+        _body = json.dumps(manifest, sort_keys=True, separators=(",", ":"),
+                           ensure_ascii=False).encode("utf-8")
+        if __import__("hashlib").sha256(_body).hexdigest() != expected_manifest_sha256:
+            return False
     arms = manifest.get("arms", {})
     if set(arms.keys()) != set(expected_arms):
         return False

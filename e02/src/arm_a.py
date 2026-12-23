@@ -21,6 +21,7 @@ NUMERIC_RULES = [
     ("food.net_mass", ("title",), r"(\d+(?:\.\d+)?)\s*(g|kg)\s*$"),
     ("food.net_mass", ALLF, r"(\d+)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(g|kg|mg)", "multipack"),
     ("food.net_mass", ("title",), r"(\d+(?:\.\d+)?)\s*(g|kg|mg)\b"),
+    ("food.volume", ALLF, r"(\d+)\s*[x×*]\s*(\d+(?:\.\d+)?)\s*(mL|L)", "multipack"),
     ("food.volume", ALLF, r"(?:net volume|volume)[^0-9]{0,20}(\d+(?:\.\d+)?)\s*(mL|L)",),
     ("food.volume", ("title",), r"(\d+(?:\.\d+)?)\s*(mL|L)\s*$"),
     ("food.volume", ("title",), r"(\d+(?:\.\d+)?)\s*(mL|L)\b"),
@@ -146,7 +147,8 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             if parts:
                 brand_index.setdefault(parts[0], []).append(str(name))
 
-    def emit(pid, field, attr_id, match, normalized, unit_out, reasons, value=None):
+    def emit(pid, field, attr_id, match, normalized, unit_out, reasons, value=None,
+             assertion_kind="SOURCE", derivation_ref=None):
         key = (pid, attr_id, field)
         if key in seen:
             return
@@ -196,9 +198,9 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
             "basis": _basis,
             "product_state": "UNKNOWN",
             "qualifier": "EXACT",
-            "assertion_kind": "SOURCE",
+            "assertion_kind": assertion_kind,
             "evidence_ids": [evid],
-            "derivation_ref": None,
+            "derivation_ref": derivation_ref,
             "source_assertor": "arm_a",
             "valid_time": None,
             "status": status,
@@ -229,9 +231,12 @@ def extract_facts(snapshot, attrs, brand_lexicon=None):
                     conv_mp, reason_mp = (convert(total, unit_norm, canonical_mp,
                                                   attrs[attr_id].get("dimension"))
                                           if canonical_mp else (None, "NO_CANONICAL_UNIT"))
+                    _mp_ref = "multipack:%s x %s %s = %s %s" % (
+                        m.group(1), m.group(2), m.group(3), conv_mp, canonical_mp)
                     emit(pid, field, attr_id, m, conv_mp, canonical_mp,
                          [] if conv_mp else [reason_mp or "UNIT_UNKNOWN"],
-                         value={"type": "DECIMAL", "decimal": conv_mp} if conv_mp else None)
+                         value={"type": "DECIMAL", "decimal": conv_mp} if conv_mp else None,
+                         assertion_kind="COMPUTED", derivation_ref=_mp_ref)
                     continue
                 value = m.group(1)
                 unit_raw = m.group(2) if m.lastindex and m.lastindex >= 2 else None

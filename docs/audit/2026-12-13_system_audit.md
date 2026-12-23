@@ -32,7 +32,7 @@
 | E02 T04–T06 契约/快照/本体 | 完成 | T04/T05/T06 task_result.json + 测试 |
 | E02 T07–T11 抽取/模型臂/执行器/门禁/评分 | 完成（演示口径） | demo 指标 TP262/P0.7443/R0.7594/F1 0.7518；executor 三臂封存 verify_sealed |
 | E02 T13/T14/T20/T21/T22-lite | 完成 | cohort 联合建图、标注指南、evolution/impact/review_queue |
-| KT01–KT25 验收负控 | 18/25 在测试名中显式引用 | 缺显式命名：KT06 KT07 KT10 KT12 KT22 KT24 KT25（多由 NF/R4/G 系列测试功能覆盖，命名缺失列为可追溯性缺口） |
+| KT01–KT25 验收负控 | 25/25 在测试名中显式引用（2026-12-24 补记） | 新增 `e02/tests/test_kt_acceptance.py` 覆盖 KT06（双基准列与交换值拒绝）、KT07（48×220mL=10560mL COMPUTED 事实+袋/箱不同主体）、KT10（quote/span/hash/product 篡改拦截）、KT12（关键词无数字支持入 REVIEW）、KT22（冻结后改产物+刷新 manifest 哈希仍被外部锚点拒绝）、KT24（零事件非退化单侧上界）、KT25（部分失败重试保留样本并计成本） |
 | NF01–NF12 冻结负控 | 完成 | test_canonical_ir.py 13 测试全绿（见 pstack V1） |
 | REF-F 正式评分入口 | 完成（模块就绪） | evaluate_ref_f 拒载 REF-O 式金标（NF12 测试） |
 
