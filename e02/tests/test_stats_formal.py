@@ -5,6 +5,7 @@ from stats_formal import (
     unsafe_rate_diff_ci,
     relative_risk_reduction,
     non_inferiority_ok,
+    load_cohort_clusters,
 )
 
 
@@ -85,18 +86,68 @@ class TestStratifiedFormalStats(unittest.TestCase):
         self.assertAlmostEqual(out["point_diff"], out["diff_ci"][0], places=12)
 
     def test_one_sided_bonferroni_alpha(self):
-        gold = _pairs("P1", ["a"]) | _pairs("P2", ["a"])
-        pred_a = set(gold)
-        pred_b = _pairs("P2", ["a"])
-        out = stratified_f1_diff_ci(pred_a, pred_b, gold,
-                                    families={"P1": "F1", "P2": "F2"},
+        # every family has the same positive A-B gap -> lower bound must be > 0
+        gold = set()
+        pred_a = set()
+        pred_b = set()
+        families = {}
+        for i in (1, 2, 3, 4):
+            pid = "P%d" % i
+            gold |= _pairs(pid, ["a", "b"])
+            pred_a |= _pairs(pid, ["a", "b"])
+            pred_b |= _pairs(pid, ["a"])
+            families[pid] = "F%d" % i
+        out = stratified_f1_diff_ci(pred_a, pred_b, gold, families=families,
                                     iterations=200, seed=11, alpha=0.025)
         self.assertEqual(out["alpha"], 0.025)
         self.assertLessEqual(out["one_sided_lower"], out["one_sided_upper"])
-        self.assertGreater(out["one_sided_upper"], 0.0)
+        self.assertGreater(out["one_sided_lower"], 0.0)
+        self.assertGreater(out["point_diff"], 0.0)
         # two-sided CI uses alpha/2 tails; one-sided bounds use alpha / 1-alpha
         self.assertLessEqual(out["diff_ci"][0], out["one_sided_lower"])
         self.assertLessEqual(out["one_sided_upper"], out["diff_ci"][1])
+
+    def test_manifest_loader_reads_families_and_strata(self):
+        import json
+        manifest = os.path.join(os.path.dirname(__file__), "..", "reports",
+                                "cohort_manifest_e02.json")
+        families, strata = load_cohort_clusters(manifest)
+        self.assertEqual(len(families), 80)
+        self.assertEqual(len(set(families.values())), 80)
+        self.assertEqual(sorted(set(strata.values())), ["dev", "eval", "stress"])
+        with open(manifest, encoding="utf-8") as fh:
+            raw = json.load(fh)
+        product_stratum = {pid: s for s in ("dev", "eval", "stress")
+                           for pid in raw[s]}
+        by_fam = {}
+        for pid, fam in families.items():
+            self.assertIn(fam, strata)
+            by_fam.setdefault(fam, set()).add(product_stratum[pid])
+        self.assertTrue(all(len(s) == 1 for s in by_fam.values()))
+
+    def test_manifest_loader_rejects_family_split_across_strata(self):
+        import tempfile, json
+        manifest = {"dev": ["P1"], "eval": ["P2"], "stress": [],
+                    "families": {"F1": ["P1", "P2"]}}
+        with tempfile.TemporaryDirectory() as td:
+            path = os.path.join(td, "manifest.json")
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(manifest, fh)
+            with self.assertRaises(ValueError) as ctx:
+                load_cohort_clusters(path)
+            self.assertIn("FAMILY_SPLIT_ACROSS_STRATA", str(ctx.exception))
+
+    def test_manifest_loader_rejects_product_in_two_families(self):
+        import tempfile, json
+        manifest = {"dev": ["P1"], "eval": ["P2"], "stress": [],
+                    "families": {"F1": ["P1"], "F2": ["P1", "P2"]}}
+        with tempfile.TemporaryDirectory() as td:
+            path = os.path.join(td, "manifest.json")
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(manifest, fh)
+            with self.assertRaises(ValueError) as ctx:
+                load_cohort_clusters(path)
+            self.assertIn("PRODUCT_IN_MULTIPLE_FAMILIES", str(ctx.exception))
 
     def test_risk_diff_and_zero_relative_none(self):
         ca = {"P1": (0, 10), "P2": (1, 10)}

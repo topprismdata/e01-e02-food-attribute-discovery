@@ -8,7 +8,54 @@ Protocol requirements (01_protocol.md §5):
   and non-inferiority gates;
 - C risk = 0 -> relative risk reduction is NA, never "100% improvement".
 """
+import json
 import random
+
+
+def load_cohort_clusters(manifest_path):
+    """Load (families, strata) from a cohort manifest.
+
+    families: product_id -> family representative id
+    strata:   family representative id -> stratum (dev/eval/stress)
+
+    Reads e02/reports/cohort_manifest_*.json, NOT snapshot products.jsonl
+    (whose family_id fields are null and would silently degrade to
+    product-level resampling). Fails loudly when:
+    - a family spans more than one stratum (cohort contract: family-never-split);
+    - a product is assigned to more than one family;
+    - a stratified product has no family assignment.
+    """
+    with open(manifest_path, encoding="utf-8") as fh:
+        manifest = json.load(fh)
+    stratum_by_product = {}
+    for stratum in ("dev", "eval", "stress"):
+        for pid in manifest.get(stratum, []) or []:
+            if pid in stratum_by_product:
+                raise ValueError("PRODUCT_IN_MULTIPLE_STRATA: %s" % pid)
+            stratum_by_product[pid] = stratum
+    families_raw = manifest.get("families") or {}
+    families = {}
+    fam_stratum = {}
+    for rep, members in families_raw.items():
+        if isinstance(members, dict):
+            members = members.get("members", [])
+        members = list(members)
+        for pid in members:
+            if pid in families:
+                raise ValueError("PRODUCT_IN_MULTIPLE_FAMILIES: %s" % pid)
+            families[pid] = rep
+        seen = sorted({stratum_by_product[pid] for pid in members
+                       if pid in stratum_by_product})
+        if len(seen) > 1:
+            raise ValueError("FAMILY_SPLIT_ACROSS_STRATA: %s -> %s" % (rep, seen))
+        if seen:
+            fam_stratum[rep] = seen[0]
+    missing = sorted(set(stratum_by_product) - set(families))
+    if missing:
+        raise ValueError("COHORT_PRODUCT_WITHOUT_FAMILY: %s" % missing[0])
+    families_out = {pid: fam for pid, fam in families.items()
+                    if pid in stratum_by_product}
+    return families_out, fam_stratum
 
 
 def _quantile(ordered, p):
