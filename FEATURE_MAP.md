@@ -17,7 +17,8 @@ Index only. Read it, then open the file it names. Do not scan the tree.
 | `e02/src/run_arms.py` | 三臂执行与 SHA 封存 | 候选完整性 |
 | `e02/src/gate.py` | 确定性证据门禁 E0–E2 + PUBLISH/REVIEW/BLOCK 三态（KT 映射） | 事实裁决与拒绝原因 |
 | `e02/src/evaluate.py` | 最大匹配评分 + NA 规则 | 评分口径争议 |
-| `e02/src/stats_bootstrap.py` | 商品聚类 bootstrap + 配对差分（加权）+ 罕见事件单侧上界 | 指标不确定度 |
+| `e02/src/stats_bootstrap.py` | 商品聚类 bootstrap + 配对差分（加权）+ 罕见事件单侧上界 | 演示指标不确定度 |
+| `e02/src/stats_formal.py` | 正式分层家族聚类配对 bootstrap（F1 差/风险差、NA 零分母、单侧 Bonferroni 界、非劣性、相对风险 NA） | 正式实验统计推断 |
 | `e02/src/demo.py` | 一键演示（抽取→门禁→评分→报告） | 演示复现 |
 | `e02/src/manual_gen.py` | HTML 手册生成（读 metrics.json） | 手册数字同步 |
 | `e02/src/cohort.py` | E02 DEV/EVAL/STRESS 分流 | 正式数据划分 |
