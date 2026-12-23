@@ -1,23 +1,26 @@
 {
  "code_sha256": {
   "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "arm_a.py": "1c5e1499d51f754830fe5fa6a1146bb7df27940062399a1582de01a906c1ae9d",
-  "arms_bc.py": "99f9ec46df816f450ed7eaf29c01d9d69db8b7960fdd2d5a5f22f3f1a1203843",
-  "cohort.py": "03177346090785a19c74845035bf38e6481329ee14f5c3fb5e0274abe57309fc",
+  "arm_a.py": "4143e320efaff4daf6461baf33846b5dad77653a2a8f90c536cfc4a9ca125b70",
+  "arms_bc.py": "8fb0780864d02977d1ac98e2b921d4949d4dad0cffefb8ba481edabff9ae0ca1",
+  "cohort.py": "8feb2e622fab64257f53ea02892ad74b8ffc12140a37d608dc2249da0c92ecf7",
   "contract_validator.py": "e506203c41ef43f2c9242eb635e0a53cce5b2e28a11ab5d086e0f84734f020df",
   "demo.py": "5e27d339bb364e5139ad7013de6b204ff9ab580e663bb860a45454c003c85d90",
+  "dev_run.py": "7581bb66590fa6fea0eee8163818e30e2a0eaf0c541b5e176cc14d1f1f0b995d",
   "evaluate.py": "1de6071570c6e0d40dc81a8ef2ac324331f56a161523338069f276ef6a500ec1",
   "evaluate_ref_f.py": "84e545f7429a284888e437edfcda6a66a1b96ca78e44ab0d0e1e4769bc23330b",
   "evaluate_ref_o_compat.py": "69235c561e6d95f819a2422dad0df77ccc0d97ce97189d8858915a5787861765",
   "evolution.py": "8ba91facae7a932a056c34a49fd542d1a5286ed3719334f46c01b4f55797ae7f",
+  "formal_gates.py": "30025259166ff63cdf19cababbb8d4f67eb78c68e023345da6fa85ab350db490",
   "gate.py": "9c430e30c5bb93045dade9c73499c16935d7ab23d496da0a946ab303d84fd6be",
   "impact.py": "e090f97dae6d42af8717fb27524e06e74819729e860ba0d594175af1c91436c4",
   "ingest.py": "9ef0680d3667904618af8b5ccf3173b56bfa5e3c3d8fb55888ba70f960b657c7",
-  "manual_gen.py": "275799b0e4f62b8ac19ae625d21c7f86ee5902af0ea362fcfd1143c6790964d3",
-  "ontology.py": "30cfc271f79d3c3f670dd8ccdbf75d8a1519ac0ad2e5fde2141746f30e07c820",
+  "manual_gen.py": "58bf0f293bc212b4e9d97661914dae536713f529c27e15a324c4937edd1b19b4",
+  "ontology.py": "4bc9a902807ba9ff08e1c7de626d97a0d14b8b68917c299bbcfc59e0e5fee2d8",
   "review_queue.py": "61232262d02579041dd837b1f442cd640bfb9fcf9bff672cb1f399a2a0cd8572",
-  "run_arms.py": "6ea8fe53d0bf1bd946064fcbaa000be178925014abf97dc52bf120cbcfd817f5",
+  "run_arms.py": "02cd73bc7d5953cc9e2daa5bd1b7a6a43a6f03c09bf7411cdc3d8d89c9d6573a",
   "stats_bootstrap.py": "49bbe6b7d7b9fcc9f8c7bbffe377a9273c48a90ec2c01186163087a7fc5656af",
+  "stats_formal.py": "ee46abd2fdef7fb9594206ae98c6371b21ed2ed52e8232b34fc3e7885f294fa9",
   "verify_all.py": "d644c6bb23ac4b2739ab26b0a9e528b73fd4a3d16f639dbf8b01244a106f732f"
  },
  "counts": {
@@ -40,7 +43,7 @@
  "outputs_sha256": {
   "DEMO_REPORT.md": "113f8c8efb1c803d3c34eb2e20342d885d8c5b6358cb54f8150c90d2a166c143",
   "evidence_arm_a.jsonl": "87eee2c11c1279cc9f71eb7605fbd615014ad61fb1ee92c208e296b05e72db97",
-  "facts.jsonl": "886a9a4630d4fdeaf73b8f59dd12537f54f78336c38484e0aabad63358ea81b9",
+  "facts.jsonl": "875ef05e8e80b4e8f92c9b438817ada13fb609217dd754d43461daac9338cae3",
   "index.html": "5adb58c85e6cabdfc265638cdedee7bf15497d9697f94a062607734b51d0bf73",
   "metrics.json": "80599803ea4c9a503796dce3221f18d9fd1181267d636963b7690902154dcad9"
  },
