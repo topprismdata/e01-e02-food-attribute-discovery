@@ -17,7 +17,9 @@ class TestFormalGates(unittest.TestCase):
     def test_all_gates_pass(self):
         out = evaluate_formal_gates(**_passing_kwargs())
         self.assertTrue(out["all_pass"], out)
+        self.assertEqual(out["decision"], "PASS")
         self.assertTrue(all(g["pass"] for g in out["gates"].values()))
+        self.assertTrue(all(g["status"] == "PASS" for g in out["gates"].values()))
 
     def test_f1_point_below_5pp_fails_even_with_positive_lower(self):
         kw = _passing_kwargs()
@@ -25,6 +27,8 @@ class TestFormalGates(unittest.TestCase):
         out = evaluate_formal_gates(**kw)
         self.assertFalse(out["all_pass"])
         self.assertFalse(out["gates"]["cb_f1_superiority"]["pass"])
+        self.assertEqual(out["gates"]["cb_f1_superiority"]["status"], "FAIL")
+        self.assertEqual(out["decision"], "FAIL")
 
     def test_f1_lower_not_above_zero_fails(self):
         kw = _passing_kwargs()
@@ -55,8 +59,10 @@ class TestFormalGates(unittest.TestCase):
         gate = out["gates"]["relative_risk_reduction"]
         self.assertIsNone(gate["relative_reduction"])
         self.assertFalse(gate["pass"])
+        self.assertEqual(gate["status"], "NOT_EVALUABLE")
         self.assertEqual(gate["reason"], "UNDECIDABLE_RELATIVE_RISK")
         self.assertFalse(out["all_pass"])
+        self.assertEqual(out["decision"], "NOT_EVALUABLE")
 
     def test_d_precision_lower_bound_gate(self):
         kw = _passing_kwargs()
@@ -82,6 +88,20 @@ class TestFormalGates(unittest.TestCase):
         out = evaluate_formal_gates(**kw)
         self.assertFalse(out["all_pass"])
         self.assertFalse(out["gates"]["d_precision"]["pass"])
+        self.assertEqual(out["gates"]["d_precision"]["status"], "NOT_EVALUABLE")
+        self.assertEqual(out["decision"], "NOT_EVALUABLE")
+
+    def test_failed_gate_overrides_not_evaluable_as_fail(self):
+        kw = _passing_kwargs()
+        kw["c_risk"] = 0.0
+        kw["d_risk"] = 0.0
+        kw["d_precision_lower_95"] = 0.94
+        out = evaluate_formal_gates(**kw)
+        self.assertEqual(out["gates"]["relative_risk_reduction"]["status"],
+                         "NOT_EVALUABLE")
+        self.assertEqual(out["gates"]["d_precision"]["status"], "FAIL")
+        self.assertEqual(out["decision"], "FAIL")
+        self.assertFalse(out["all_pass"])
 
 
 if __name__ == "__main__":

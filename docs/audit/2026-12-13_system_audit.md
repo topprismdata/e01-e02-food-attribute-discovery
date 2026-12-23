@@ -43,7 +43,7 @@
 | REF-F 独立标注数据集 | 不存在 | 评分器就绪，无数据；正式评价分母不可得 |
 | 真实模型提供方与运行 | 已接线（待授权运行，2026-12-23 补记） | `LocalCompatProvider`（仅 localhost）+ `dev_run`（REF-O 诊断/REF-F 严格评分/cohort 家族/正式统计）；此前误启本地 llama 已停止，实际运行等用户授权端点 |
 | 正式分层家族统计引擎 | 已实现（2026-12-23 补记） | `e02/src/stats_formal.py`：分层家族聚类配对 bootstrap、零分母 NA、单侧 Bonferroni 界、非劣性闸门、C 风险=0 相对改善 NA；负控 8 项在 `test_stats_formal.py` |
-| 协议 §5 正式判定闸门 | 已实现（2026-12-23 补记） | `e02/src/formal_gates.py`：联合交集（C−B +5pp/单侧界>0、C−D 风险下界>0、相对风险≥50%、D 精确率下界≥95%、D 风险上界≤2%、D 召回损失下界≥−3pp；NA 闭合失败）；负控 10 项在 `test_formal_gates.py` |
+| 协议 §5 正式判定闸门 | 已实现（2026-12-23 补记） | `e02/src/formal_gates.py`：三值 PASS/FAIL/NOT_EVALUABLE 联合交集（C−B +5pp/单侧界>0、C−D 风险下界>0、相对风险≥50%（C=0 为 NOT_EVALUABLE）、D 精确率下界≥95%、D 风险上界≤2%、D 召回损失下界≥−3pp，全用保守界）；负控 11 项在 `test_formal_gates.py` |
 | 正式 cohort | 空（按设计） | E01 历史池全污染排除，dev/eval/stress = 0/0/0；待新样本池 |
 | 开放世界属性发现实验 | 未实现 | EXP04 演进（新增/合并/细分）模块存在；“隐藏属性再发现”受控实验未建 |
 | 下游 PXM/SKU Library 消费 | 未实现 | 协议明确排除于当前阶段；channel view 仅为内部视图契约 |
