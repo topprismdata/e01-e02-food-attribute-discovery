@@ -14,7 +14,7 @@
 ## 第一轮：系统设计与架构
 
 - 模块规模：`e02/src` 22 个源码文件（含 `__init__.py`，即 21 个入口模块）共 4202 行；`e02/tests` 36 个测试文件，`e01/tests` 9 个；无 TODO/FIXME/NotImplemented（grep 实测 0）。
-- FEATURE_MAP 路由：`e02/src` 的 21 个入口模块均有 FEATURE_MAP 行；`e01/` 18 个源码文件在本轮补登 15 行后全部登记；无未登记模块。
+- FEATURE_MAP 路由：`e02/src` 的 21 个入口模块均有 FEATURE_MAP 行；`e01/` 19 个源码文件在本轮补登 16 行后全部登记；无未登记模块。
 - 管线链仍为 `build_snapshot → extract_facts → run_executor → gate_tiers → evaluate_facts → bootstrap_ci → build_review_queue → verify_sealed`；`demo/run_manifest.json` 的 `code_sha256` 含 22 个源码文件键（含 `__init__.py`），执行封存在 `executor/run_manifest.json`（`status=SEALED_DEMO` + 三臂逐产物 SHA）。
 - 正式判定层新增/已接线：
   - `e02/src/stats_formal.py`：分层家族聚类配对 bootstrap、零分母 NA、单侧 Bonferroni 界、非劣性、相对风险 NA。
