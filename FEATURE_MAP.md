@@ -9,6 +9,22 @@ Index only. Read it, then open the file it names. Do not scan the tree.
 | `e01/screening_audit.py` | 400+100 筛选标签与精密度门禁 | 筛选状态/门禁数值异常 |
 | `e01/cohort.py` | E01 家族分组与 pilot cohort | E01 划分争议 |
 | `e01/check_a1.py` | A1 八项收口检查 | 阶段门禁判定 |
+| `e01/manifest.py` | 源清单锁与 SHA256SUMS 检查点 | WP01 清单缺失/哈希不符 |
+| `e01/dataset_audit.py` | WP01 数据集审计输出（manifest/频次/audit JSON） | 数据审计结果争议 |
+| `e01/screening.py` | WP02/WP03 筛选协议校验 | 筛选状态异常 |
+| `e01/reference.py` | REF-N/REF-O schema 校验与 freeze 哈希 | 引用集 schema/冻结争议 |
+| `e01/build_refo.py` | WP06 REF-O 构建（关键词观察） | REF-O 溯源争议 |
+| `e01/build_refo_v2.py` | WP06 REF-O v2（E1 证据门控） | REF-O 证据口径争议 |
+| `e01/finalize_refo.py` | 应用 REF-O v2 语义确认裁决 | REF-O 冻结状态争议 |
+| `e01/merge_supplements.py` | 合并补充证据进最终 REF-O | 补充证据争议 |
+| `e01/patch_refn_v2.py` | 应用 REF-N v1→v2 修正 | REF-N 版本争议 |
+| `e01/apply_adjudication.py` | 应用负责人确认的裁决 | 标注裁决争议 |
+| `e01/apply_expert_review.py` | REF-N 具名专家复核校验/落盘 | 专家复核状态争议 |
+| `e01/apply_ref_confirmation.py` | REF-O 人工复核校验/冻结 | REF-O 复核状态争议 |
+| `e01/apply_signoff.py` | 生成 g1_signoff.json（负责人授权） | G1 签核状态争议 |
+| `e01/reconcile_c007.py` | C007 去重/反证/分母对账 | C007 对账差异 |
+| `e01/evaluation.py` | M01–M08 指标与显式分母 | 指标口径争议 |
+| `e01/discovery_runner.py` | WP07 门控属性发现运行器（需 G1/B10b 冻结） | 正式运行门禁争议 |
 | `e02/src/ingest.py` | 确定性快照（两层哈希）+ 主体图 | 快照不一致/图校验 |
 | `e02/src/ontology.py` | REF-N→T04 本体适配与换算 | 本体版本/单位问题 |
 | `e02/src/contract_validator.py` + `e02/contracts/fact_schema.json` | 六对象契约与语义校验 | 契约拒绝误判 |
